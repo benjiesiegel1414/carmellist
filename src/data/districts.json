@@ -1,0 +1,348 @@
+{
+ "arts-and-design-district": {
+  "name": "Arts & Design District",
+  "area": "Arts & Design District",
+  "schema": "Place",
+  "street": "",
+  "zip": "46032",
+  "checked": "2026-12-27",
+  "glance": [
+   [
+    "Where",
+    "Main Street and Range Line Road, Carmel, IN 46032"
+   ],
+   [
+    "District info line",
+    "<a href=\"tel:3175712787\">(317) 571-2787</a>"
+   ],
+   [
+    "Parking",
+    "Free public lots, garages and street spaces; follow posted time limits"
+   ],
+   [
+    "Getting there",
+    "On the Monon Greenway at Main Street"
+   ],
+   [
+    "Known for",
+    "Galleries, design showrooms, public sculpture and Main Street dining"
+   ],
+   [
+    "Hours",
+    "Each shop, gallery and restaurant keeps its own hours"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Carmel Arts & Design District: official site",
+    "url": "https://carmelartsanddesign.com/"
+   },
+   {
+    "name": "Carmel Arts & Design District: galleries and studios",
+    "url": "https://carmelartsanddesign.com/galleries-studios/"
+   },
+   {
+    "name": "City of Carmel: design and style in Carmel's districts",
+    "url": "https://www.carmel.in.gov/our-city/experience/attractions/design-style-in-carmel"
+   },
+   {
+    "name": "Indiana Arts Commission: Carmel cultural district",
+    "url": "https://secure.in.gov/arts/programs-and-services/partners/cultural-districts/carmel"
+   },
+   {
+    "name": "Visit Hamilton County: Carmel Arts & Design District",
+    "url": "https://visithamiltoncounty.com/cities/carmel/things-to-do/arts-and-design-district"
+   }
+  ],
+  "hubLabel": "Overview",
+  "hub": {
+   "title": "Carmel Arts & Design District Guide: Restaurants, Galleries, Shops & Parking",
+   "meta": "A local guide to the Carmel Arts & Design District in Carmel, IN: Main Street restaurants, art galleries, shops, the Indiana Design Center, free parking and things to do.",
+   "h1": "Carmel Arts & Design District: The Complete Guide",
+   "sub": "Where to eat, browse art, shop and park around Main Street and Range Line Road in Old Town Carmel.",
+   "faqs": [
+    {
+     "q": "Where is the Carmel Arts & Design District?",
+     "a": "The district is centered on Main Street and Range Line Road in Old Town Carmel, IN 46032. The Monon Greenway crosses Main Street in the middle of the district."
+    },
+    {
+     "q": "Is parking free in the Arts & Design District?",
+     "a": "Yes. Public parking is free in the district's lots and garages and on the street. Some lots and street spaces have posted time limits, so check the signs. See our <a href=\"/arts-and-design-district/parking/\">parking guide</a>."
+    },
+    {
+     "q": "What is the Arts & Design District known for?",
+     "a": "Art galleries, interior design showrooms at the Indiana Design Center, locally owned shops, life-size sculptures by J. Seward Johnson along the sidewalks and a long row of restaurants on Main Street."
+    },
+    {
+     "q": "Can I walk from the Arts & Design District to Carmel City Center?",
+     "a": "Yes. Follow the Monon Greenway south from Main Street through Midtown and Monon Boulevard to reach Carmel City Center and the Palladium on foot or by bike."
+    }
+   ]
+  },
+  "pages": [
+   {
+    "slug": "restaurants",
+    "label": "Restaurants",
+    "title": "Carmel Arts & Design District Restaurants: Where to Eat on Main Street",
+    "meta": "Restaurants in the Carmel Arts & Design District with hours and phone numbers: steakhouses, Italian, Mediterranean, pizza, burgers, coffee, bakeries and tasting rooms on and around Main Street.",
+    "h1": "Arts & Design District Restaurants: Where to Eat on Main Street",
+    "sub": "Dinner spots, casual favorites, coffee, bakeries and tasting rooms in the district, with hours and phone numbers.",
+    "faqs": [
+     {
+      "q": "What kinds of restaurants are in the Arts & Design District?",
+      "a": "Our directory lists steakhouses, seafood, Italian, Spanish, Mediterranean, Greek, Thai, Southern and American restaurants in the district, plus pizza, burgers, an Irish pub, coffee shops, bakeries, a winery tasting room and a cider taproom."
+     },
+     {
+      "q": "Do I need a reservation for dinner on Main Street?",
+      "a": "For Friday and Saturday dinner it is a good idea to book ahead at the sit-down restaurants. Casual spots generally seat walk-ins. Check each listing for the restaurant's own booking details."
+     },
+     {
+      "q": "Where do I park for dinner in the district?",
+      "a": "Use the free public garages and lots near Main Street and walk. Our <a href=\"/arts-and-design-district/parking/\">parking guide</a> lists the main options."
+     }
+    ]
+   },
+   {
+    "slug": "shopping",
+    "label": "Shopping and galleries",
+    "title": "Carmel Arts & Design District Shops and Art Galleries",
+    "meta": "Shops and art galleries in the Carmel Arts & Design District: the Indiana Design Center, gift shops, boutiques, a record store, a butcher shop and galleries on Main Street and Range Line Road.",
+    "h1": "Arts & Design District Shops and Galleries",
+    "sub": "Galleries, design showrooms, gift shops and specialty food stores around Main Street and Range Line Road.",
+    "faqs": [
+     {
+      "q": "What art galleries are in the Arts & Design District?",
+      "a": "Galleries in our directory include CCA Gallery, Art on Main Gallery & Gifts, Soori Gallery, Kuaba Gallery, Indiana Artisan Gifts & Gallery and the Carmel Arts Council Children's Art Gallery."
+     },
+     {
+      "q": "Is the Indiana Design Center open to the public?",
+      "a": "Yes. The first-floor retail showrooms at the Indiana Design Center, 200 S. Range Line Road, are open to the public, so you do not need a designer to walk in. Showroom hours vary, so call ahead."
+     },
+     {
+      "q": "When are the shops open?",
+      "a": "Every shop and gallery sets its own hours, and some close on Sunday or Monday. Check the individual listing before you go."
+     }
+    ]
+   },
+   {
+    "slug": "things-to-do",
+    "label": "Things to do",
+    "title": "Things to Do in the Carmel Arts & Design District",
+    "meta": "Things to do in the Carmel Arts & Design District: gallery hopping, the J. Seward Johnson sculptures, two small museums, the Monon Greenway, Meadowlark Park and Meet Me on Main.",
+    "h1": "Things to Do in the Arts & Design District",
+    "sub": "Galleries, public art, two small museums, the Monon Greenway and district events.",
+    "faqs": [
+     {
+      "q": "What is Meet Me on Main?",
+      "a": "Meet Me on Main is a recurring Saturday evening event in the district with gallery openings, live music and special offers from shops and restaurants. Check the district's event calendar for the next date."
+     },
+     {
+      "q": "Is the Arts & Design District good for kids?",
+      "a": "Yes. Families like the Museum of Miniature Houses, the tiny Children's Art Gallery, the sculptures along the sidewalks, Meadowlark Park's playground and a ride on the Monon Greenway."
+     },
+     {
+      "q": "Are there museums in the district?",
+      "a": "Yes. The Museum of Miniature Houses and Other Collections is on East Main Street, and the Carmel Clay History Museum sits beside the Monon Greenway one block south of Main Street."
+     }
+    ]
+   },
+   {
+    "slug": "parking",
+    "label": "Parking and getting there",
+    "title": "Carmel Arts & Design District Parking: Free Garages, Lots and Tips",
+    "meta": "Where to park in the Carmel Arts & Design District: the Sophia Square garage, the Indiana Design Center garage, the Carmel Lions Club lot and street parking, plus getting there by the Monon Greenway.",
+    "h1": "Arts & Design District Parking and Getting There",
+    "sub": "Free garages, lots and street parking near Main Street, and how to arrive by trail.",
+    "faqs": [
+     {
+      "q": "Where is the best place to park in the Arts & Design District?",
+      "a": "The city points visitors to the Carmel Lions Club lot at 141 E. Main St., the Sophia Square garage (enter from 1st Avenue NW), the Indiana Design Center garage at 200 S. Range Line Road and on-street spaces."
+     },
+     {
+      "q": "How much parking is there?",
+      "a": "The district's parking guide counts roughly 1,000 public parking spaces and 15 bike racks across the district."
+     },
+     {
+      "q": "Are there time limits?",
+      "a": "Some public lots and street spaces have posted time limits, including three-hour lots. Underground garages include both public and private spaces, so follow the posted signs."
+     }
+    ]
+   }
+  ]
+ },
+ "carmel-city-center": {
+  "name": "Carmel City Center",
+  "area": "Carmel City Center",
+  "schema": "ShoppingCenter",
+  "street": "720 S Rangeline Rd",
+  "zip": "46032",
+  "checked": "2026-12-27",
+  "glance": [
+   [
+    "Address",
+    "720 S Rangeline Rd, Carmel, IN 46032"
+   ],
+   [
+    "Phone",
+    "<a href=\"tel:8668928990\">(866) 892-8990</a>"
+   ],
+   [
+    "Parking",
+    "Free: street, plaza level, underground garage and the Veterans Way garage"
+   ],
+   [
+    "Getting there",
+    "Southwest corner of Range Line Road and City Center Drive, on the Monon Greenway"
+   ],
+   [
+    "Next door",
+    "The Palladium and the Center for the Performing Arts"
+   ],
+   [
+    "Hours",
+    "Each shop and restaurant keeps its own hours"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Carmel City Center: official site",
+    "url": "https://carmelcitycenter.com/"
+   },
+   {
+    "name": "Carmel City Center: visit and parking",
+    "url": "https://carmelcitycenter.com/visit"
+   },
+   {
+    "name": "Carmel Redevelopment: City Center Phase II and the Veterans Way Garage",
+    "url": "https://choosecarmelin.com/redevelopment-projects/carmel-city-center/phase-ii"
+   },
+   {
+    "name": "Visit Hamilton County: Carmel City Center",
+    "url": "https://www.visithamiltoncounty.com/cities/carmel/carmel-city-center"
+   },
+   {
+    "name": "City of Carmel: design and style in Carmel's districts",
+    "url": "https://www.carmel.in.gov/our-city/experience/attractions/design-style-in-carmel"
+   }
+  ],
+  "hubLabel": "Overview",
+  "hub": {
+   "title": "Carmel City Center Guide: Restaurants, Shops, Parking & the Palladium",
+   "meta": "A local guide to Carmel City Center in Carmel, IN: restaurants, independently owned shops, free parking, the Palladium, Carter Green, the farmers market and the Christkindlmarkt.",
+   "h1": "Carmel City Center: The Complete Guide",
+   "sub": "Where to eat, shop, park and catch a show at Range Line Road and City Center Drive.",
+   "faqs": [
+    {
+     "q": "Where is Carmel City Center?",
+     "a": "Carmel City Center is at the southwest corner of Range Line Road and City Center Drive, at 720 S Rangeline Rd, Carmel, IN 46032. It sits on the Monon Greenway next to the Center for the Performing Arts."
+    },
+    {
+     "q": "Is parking free at Carmel City Center?",
+     "a": "Yes. Free parking is available on the street, on the plaza level off City Center Drive, in the underground garage and in the Veterans Way garage. See our <a href=\"/carmel-city-center/parking/\">parking guide</a>."
+    },
+    {
+     "q": "What is at Carmel City Center?",
+     "a": "Independently owned shops, restaurants, residences and offices, plus Hotel Carmichael. The Palladium concert hall, the Tarkington and the Studio Theater are next door around Carter Green."
+    },
+    {
+     "q": "What happens at Carter Green?",
+     "a": "Carter Green, the lawn beside the Palladium, hosts the Carmel Farmers Market on Saturday mornings from May through September, the Carmel Christkindlmarkt from late November through December 24 and The Ice at Carter Green skating rink in winter."
+    }
+   ]
+  },
+  "pages": [
+   {
+    "slug": "restaurants",
+    "label": "Restaurants",
+    "title": "Carmel City Center Restaurants: Where to Eat Near the Palladium",
+    "meta": "Restaurants at and around Carmel City Center with hours and phone numbers: small plates, seafood, steak, sushi, brunch, ice cream and a brewery taproom near the Palladium.",
+    "h1": "Carmel City Center Restaurants: Where to Eat",
+    "sub": "Dinner before a show, brunch, dessert and casual spots in and around City Center, with hours and phone numbers.",
+    "faqs": [
+     {
+      "q": "Where can I eat before a show at the Palladium?",
+      "a": "Restaurants within a short walk of the Palladium include divvy, Salt at Carmel City Center, Charred Steakhouse & Bourbon Bar, Eggshell Bistro, Hanami Sushi & Sake Bar and Vivante Restaurant & Bar inside Hotel Carmichael. Book ahead on show nights."
+     },
+     {
+      "q": "Is there dessert or ice cream at Carmel City Center?",
+      "a": "Yes. Graeter's Ice Cream and The Cake Bake Shop by Gwendolyn Rogers are both on South Range Line Road at City Center."
+     },
+     {
+      "q": "Where do I park for dinner?",
+      "a": "Free parking is available on the street, on the plaza level, in the underground garage and in the Veterans Way garage. See our <a href=\"/carmel-city-center/parking/\">parking guide</a>."
+     }
+    ]
+   },
+   {
+    "slug": "shopping",
+    "label": "Shopping",
+    "title": "Carmel City Center Shops: Boutiques, Gifts and Local Stores",
+    "meta": "Shops at Carmel City Center in Carmel, IN: independently owned boutiques, a classic toy store, gift shops, home decor and more along Hanover Place, Veterans Way and Range Line Road.",
+    "h1": "Carmel City Center Shops: The Shopping Guide",
+    "sub": "Independently owned boutiques, gift shops and specialty stores, with tips on hours and parking.",
+    "faqs": [
+     {
+      "q": "What kinds of shops are at Carmel City Center?",
+      "a": "The mix leans local: women's and children's boutiques, a classic toy store, gift shops, home decor, a bath and body shop and a Polish pottery store, among others."
+     },
+     {
+      "q": "Are the shops open on Sunday?",
+      "a": "It depends on the shop. Many boutiques are closed on Sunday or Monday, so check the individual listing or call before you go."
+     },
+     {
+      "q": "Where are the shops located?",
+      "a": "Most storefronts line Hanover Place, Veterans Way and Range Line Road, all within a short walk of each other."
+     }
+    ]
+   },
+   {
+    "slug": "things-to-do",
+    "label": "Things to do",
+    "title": "Things to Do at Carmel City Center: Palladium, Carter Green and More",
+    "meta": "Things to do at Carmel City Center: concerts at the Palladium, Civic Theatre, Actors Theatre of Indiana, Feinstein's cabaret, the Carmel Farmers Market, the Christkindlmarkt and ice skating at Carter Green.",
+    "h1": "Things to Do at Carmel City Center",
+    "sub": "Concerts, theater, the farmers market, the Christkindlmarkt and winter skating around Carter Green.",
+    "faqs": [
+     {
+      "q": "How big is the Palladium?",
+      "a": "The Palladium is a 1,600-seat concert hall. The Center for the Performing Arts campus also includes the 500-seat Tarkington theater and a 200-seat black box Studio Theater."
+     },
+     {
+      "q": "When is the Carmel Farmers Market?",
+      "a": "The summer market runs Saturday mornings from May through September at Carter Green. A winter market runs on Saturdays from mid October through March at an indoor location on 3rd Avenue SW."
+     },
+     {
+      "q": "When is the Carmel Christkindlmarkt?",
+      "a": "The market runs from late November through December 24 at Carter Green. Admission is free. Check the market's schedule for exact dates and hours each year."
+     },
+     {
+      "q": "Can I tour the Palladium?",
+      "a": "Yes. Free public tours are offered on the second and fourth Tuesdays of each month at 10:30am, with advance sign-up."
+     }
+    ]
+   },
+   {
+    "slug": "parking",
+    "label": "Parking and getting there",
+    "title": "Carmel City Center Parking: Free Garages, Plaza Level and Tips",
+    "meta": "Where to park at Carmel City Center: free street parking, the plaza level off City Center Drive, the underground garage off Range Line Road and the 735-space Veterans Way garage.",
+    "h1": "Carmel City Center Parking and Getting There",
+    "sub": "Free street, plaza, underground and garage parking, plus directions and trail access.",
+    "faqs": [
+     {
+      "q": "Is the Veterans Way garage free?",
+      "a": "Yes. The Veterans Way garage is a free public parking garage with 735 spaces on the south end of Carmel City Center. It opened in September 2017."
+     },
+     {
+      "q": "How do I get into the underground garage?",
+      "a": "From Range Line Road, use the entrance at the south end of the building. The underground garage can also be reached from City Center Drive."
+     },
+     {
+      "q": "Where do I park for a show at the Palladium?",
+      "a": "The Center for the Performing Arts points guests to free parking in nearby city garages, and valet service is offered before Center Presents shows at the Palladium. Arrive early on busy nights."
+     }
+    ]
+   }
+  ]
+ }
+}
