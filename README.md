@@ -10,6 +10,7 @@ The local guide to Carmel, Indiana: restaurants, things to do, events, jobs and 
   - `src/data/service-guides.json` hiring guides shown on the service pages
   - `src/data/jobs.json` always-hiring local employers, `src/data/jobs-paid.json` paid job posts
   - `src/data/events.json` events calendar
+  - `src/photos/` + `src/data/photo-credits.json` real-place photos and their credits
   - `src/data/posts.json` + `src/content/blog/<slug>.html` blog posts (metadata, FAQs, sources + article body)
   - `src/assets/` styles, scripts, `config.js` (form endpoint and GA4 ID, both currently empty; forms fall back to email)
 - **Submissions**: forms fall back to a pre-filled email to hello@carmellist.com until a Google Apps Script endpoint (`tools/apps-script.gs`) is deployed and set in `config.js` (same pattern as WellingtonList).
@@ -28,7 +29,10 @@ The local guide to Carmel, Indiana: restaurants, things to do, events, jobs and 
 4. Push. The sitemap, RSS feed, blog index and homepage update automatically.
 
 ## Design
-Palette: "Violet Break": pale lilac (#EFD8F2), violet (#8352CF), deep violet (#6430BA), plum (#401888) and near-black (#09070F) on a soft warm off-white. Serif "C" crest shield logo. Page headers use a grainy palette gradient (`src/static/asset-hero.jpg`).
+Palette: "Violet Break": pale lilac (#EFD8F2), violet (#8352CF), deep violet (#6430BA), plum (#401888) and near-black (#09070F) on a soft warm off-white. The logo is a roundabout seen from above, drawn as the letter C with lane arrows (Carmel is the roundabout capital of the United States); the symbol is `src/assets/logo-symbol.svg` and the icons in `src/static/` are rendered from it. The homepage hero artwork (a roundabout with circling cars and a skyline with the Palladium dome) is `src/assets/hero-art.html`, styled at the end of `src/assets/extra.css`. Page headers use a grainy palette gradient (`src/static/asset-hero.jpg`) unless a real photo exists.
+
+## Photos of real places
+`src/photos/<key>.jpg` (1600x900 page headers) and `<key>-tile.jpg` (800x450 tiles) are freely licensed photos from Wikimedia Commons, cropped, blurred and tinted. An area picks up its photo automatically when the file name matches the area slug. Every photo needs an entry in `src/data/photo-credits.json`, which feeds the `/photo-credits/` page. Only use public domain, CC0, CC BY or CC BY-SA images, and never add them to business listing pages.
 
 ## SEO built in
 Pre-rendered HTML, unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, JSON-LD (Organization, WebSite, BreadcrumbList, NewsArticle, FAQPage, ItemList, Event and LocalBusiness types), XML sitemap, robots.txt and RSS feed.

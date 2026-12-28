@@ -1,0 +1,62 @@
+[
+  {
+    "file": "carmel-city-center",
+    "place": "The Palladium at the Center for the Performing Arts, Carmel City Center",
+    "usedOn": "Carmel City Center tiles, area page and district guide, the Things to do page and the homepage backdrop",
+    "title": "The Palladium.jpg",
+    "author": "TheSongbook",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Palladium.jpg"
+  },
+  {
+    "file": "arts-and-design-district",
+    "place": "Carmel Arts & Design District gateway arch on Main Street",
+    "usedOn": "Arts & Design District tiles, area page and district guide",
+    "title": "Carmel-indiana-art-and-design-district.jpg",
+    "author": "Derek Jensen (Tysto)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmel-indiana-art-and-design-district.jpg"
+  },
+  {
+    "file": "city-center-drive",
+    "place": "City Center Drive, Carmel",
+    "usedOn": "Directory and Local services pages",
+    "title": "CarmelIN CityCenterDr.jpg",
+    "author": "Carmel Central",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CarmelIN_CityCenterDr.jpg"
+  },
+  {
+    "file": "main-street",
+    "place": "Downtown Carmel",
+    "usedOn": "Restaurants page",
+    "title": "Carmel-indiana-downtown.jpg",
+    "author": "Derek Jensen (Tysto)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmel-indiana-downtown.jpg"
+  },
+  {
+    "file": "zionsville",
+    "place": "Main Street, Zionsville",
+    "usedOn": "Zionsville area tile and page",
+    "title": "Main Street (Zionsville).jpg",
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Street_(Zionsville).jpg"
+  },
+  {
+    "file": "westfield",
+    "place": "Downtown Westfield",
+    "usedOn": "Westfield area tile and page",
+    "title": "Westfield-indiana-downtown-bank.jpg",
+    "author": "Derek Jensen (Tysto)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westfield-indiana-downtown-bank.jpg"
+  }
+]

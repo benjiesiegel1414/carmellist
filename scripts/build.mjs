@@ -179,7 +179,7 @@ const mapsLink = (p) => "https://www.google.com/maps/search/?api=1&query=" + enc
 // ---------- Shared chrome ----------
 const logoSymbol = read("assets/logo-symbol.svg");
 const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${logoSymbol}</svg>`;
-const logo = (light) => `<a class="brand" href="/" aria-label="Carmel List home"><span class="logo-tile${light ? " logo-tile-light" : ""}"><svg width="36" height="36" viewBox="0 0 64 64"><use href="#logo"/></svg></span><span class="brand-name">Carmel List<span>Carmel, Indiana</span></span></a>`;
+const logo = (light) => `<a class="brand" href="/" aria-label="Carmel List home"><span class="logo-tile${light ? " logo-tile-light" : ""}"><svg width="40" height="40" viewBox="0 0 64 64"><use href="#logo"/></svg></span><span class="brand-name">Carmel List<span>Carmel, Indiana</span></span></a>`;
 
 const NAV = [["/blog/", "News"], ["/directory/", "Directory"], ["/restaurants/", "Eat and Drink"], ["/services/", "Services"], ["/things-to-do/", "Things to Do"], ["/events/", "Events"], ["/jobs/", "Jobs"], ["/advertise/", "Advertise"]];
 
@@ -198,7 +198,7 @@ const footer = `
       <div><h2 class="foot-h">Popular guides</h2><ul><li><a href="/arts-and-design-district/">Arts &amp; Design District guide</a></li><li><a href="/carmel-city-center/">Carmel City Center guide</a></li><li><a href="/areas/">Carmel by area</a></li><li><a href="/directory/?cat=health">Health and medical</a></li><li><a href="/directory/?cat=schools">Schools</a></li></ul></div>
       <div><h2 class="foot-h">Work with us</h2><ul><li><a href="/add-your-business/">Add your business</a></li><li><a href="/jobs/post/">Post a job</a></li><li><a href="/submit-event/">Submit an event</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     </div>
-    <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Carmel List. Independent and not affiliated with the City of Carmel.</span><span><a href="mailto:${MAIL}">${MAIL}</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/about/">About</a></span></div>
+    <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Carmel List. Independent and not affiliated with the City of Carmel.</span><span><a href="mailto:${MAIL}">${MAIL}</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a> &nbsp; <a href="/photo-credits/">Photo credits</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/about/">About</a></span></div>
   </div>
 </footer>`;
 
@@ -291,7 +291,10 @@ const AREA_DISTRICT = { "Arts & Design District": "arts-and-design-district", "C
 // Gradient tiles (src/static/asset-grad-N.jpg) used where an area has no photo of its own.
 const gradImg = (i) => `/assets/grad-${(i % 4) + 1}.jpg`;
 // Header photo for an area page, if one exists: src/covers/area-<slug>.jpg
-const areaImg = (a) => { const n = areaName(a); const f = `area-${slugify(n)}`; return n && fs.existsSync(path.join(SRC, "covers", f + ".jpg")) ? `/assets/covers/${f}.jpg` : ""; };
+// Real photos of real places live in src/photos/<key>.jpg (page headers, 1600x900) and <key>-tile.jpg (tiles, 800x450). All are
+// freely licensed, cropped, blurred and tinted; every one must have an entry in src/data/photo-credits.json (shown on /photo-credits/).
+const photo = (key, tile = false) => { const f = `photos/${key}${tile ? "-tile" : ""}.jpg`; return key && fs.existsSync(path.join(SRC, f)) ? "/assets/" + f : ""; };
+const areaImg = (a, tile = false) => { const n = areaName(a); const f = `area-${slugify(n)}`; return n && fs.existsSync(path.join(SRC, "covers", f + ".jpg")) ? `/assets/covers/${f}.jpg` : photo(slugify(n), tile); };
 // Every listing gets a photo: its own Featured photo, a landmark photo, or a category photo from src/types/<key>.jpg
 const TYPE_RULES = [
   [/hvac|heating|air cond/i, "hvac"], [/plumb/i, "plumber"], [/electric/i, "electrician"], [/roof/i, "roofer"], [/mover|moving/i, "movers"], [/tree|stump/i, "tree"], [/pool/i, "pool"], [/garage door|overhead door/i, "garage"], [/landscap|lawn/i, "landscaping"], [/handyman/i, "handyman"], [/carpet/i, "carpet"], [/clean|maid/i, "cleaning"], [/paint(?!.*pottery)/i, "painter"], [/pest/i, "pest"], [/remodel|construction|design and/i, "remodel"], [/auto|collision|car |detailing|tire/i, "auto"],
@@ -365,7 +368,8 @@ const EMPTY_GUIDES = `<div class="empty-state"><h3>The first Carmel guides are o
   const lead = posts[0], minis = posts.slice(1, 3), rest = posts.slice(3, 9);
   const hi = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HOME_ICONS[k]}</svg>`;
   const cv = (slug) => fs.existsSync(path.join(SRC, "covers", slug + ".jpg")) ? `/assets/covers/${slug}.jpg` : "";
-  const heroImg = fs.existsSync(path.join(SRC, "static/asset-hero.jpg")) ? HERO_DEFAULT : ""; // soft grainy palette gradient
+  const heroImg = photo("home-hero") || (fs.existsSync(path.join(SRC, "static/asset-hero.jpg")) ? HERO_DEFAULT : ""); // blurred Palladium photo, else the grainy palette gradient
+  const heroArt = fs.existsSync(path.join(SRC, "assets/hero-art.html")) ? read("assets/hero-art.html").trim() : ""; // roundabout and skyline artwork (CSS in extra.css)
   const homeCats = [["eat", "Restaurants", "restaurants"], ["fun", "Things to do", "things-to-do"], ["park", "Parks and trails", "parks"], ["shop", "Shopping", "shopping"], ["home", "Home services", "home"], ["health", "Health", "health"], ["beauty", "Beauty and spas", "beauty"]].filter(c => counts[c[2]]);
   const homeAreas = [["Arts & Design District", "/arts-and-design-district/", "Galleries, Main Street dining"], ["Carmel City Center", "/carmel-city-center/", "Shops, the Palladium, Carter Green"], ["Midtown Carmel", "/areas/midtown-carmel/", "Monon Boulevard and the plaza"], ["Clay Terrace", "/areas/clay-terrace/", "Open-air shopping and dining"]];
   const paid = places.filter(p => p.premium);
@@ -374,7 +378,7 @@ const EMPTY_GUIDES = `<div class="empty-state"><h3>The first Carmel guides are o
   const hLead = withCover[0], hSide = withCover.slice(1, 5), hMore = newest.filter(p => p !== hLead && !hSide.includes(p)).slice(0, 6);
   const evCard = (e) => { const d = new Date(e.start + "T12:00:00"); return `<a class="m-ev" href="/events/#${e.slug}"><div class="ph">${e.image ? `<img src="${e.image}" alt="" loading="lazy" width="400" height="300">` : ""}<div class="d"><i>${d.toLocaleDateString("en-US", { month: "short" })}</i><b>${d.getDate()}</b></div></div><div class="tx"><strong>${esc(e.title)}</strong><small>${hi("pin")}${esc(e.venue || "Carmel")}</small></div></a>`; };
   const body = `
-<section class="m-hero"${heroImg ? ` style="background-image:url(${heroImg})"` : ""}><div class="wrap"><div class="m-kicker">Carmel, Indiana</div>
+<section class="m-hero"${heroImg ? ` style="background-image:url(${heroImg})"` : ""}>${heroArt}<div class="wrap"><div class="m-kicker">Carmel, Indiana</div>
   <h1>Find the best of Carmel</h1>
   <p>${places.length}+ restaurants, shops and local businesses across Carmel, IN, from Main Street to Clay Terrace.</p>
   <form class="m-search" role="search" action="/directory/" method="get"><label>${hi("srch")}<span class="sr">Search</span><input name="q" type="search" placeholder="Search sushi, plumbers, parks..."></label><button type="submit">Search</button></form>
@@ -390,7 +394,7 @@ ${events.length ? `<section class="m-sec" id="events"><div class="wrap"><div cla
 </div></section>
 
 <section class="m-sec" id="areas"><div class="wrap"><div class="m-head"><h2>Explore by area</h2><a href="/areas/">All areas</a></div>
-  <div class="m-areas">${homeAreas.map((a, n) => `<a class="m-ar${n ? "" : " big"}" href="${a[1]}"><img src="${gradImg(n)}" alt="" loading="lazy" width="800" height="450"><div><strong>${esc(a[0])}</strong><span>${a[2]}</span></div></a>`).join("")}<a class="m-ar all" href="/areas/"><div><strong>Old Meridian, Home Place, Village of WestClay and more</strong></div></a></div>
+  <div class="m-areas">${homeAreas.map((a, n) => `<a class="m-ar${n ? "" : " big"}" href="${a[1]}"><img src="${areaImg(a[0], true) || gradImg(n)}" alt="" loading="lazy" width="800" height="450"><div><strong>${esc(a[0])}</strong><span>${a[2]}</span></div></a>`).join("")}<a class="m-ar all" href="/areas/"><div><strong>Old Meridian, Home Place, Village of WestClay and more</strong></div></a></div>
 </div></section>
 
 <section class="m-sec alt" id="featured"><div class="wrap"><div class="m-head"><h2>Featured local businesses</h2><a href="/advertise/#featured-spots">Get Featured</a></div>
@@ -519,7 +523,7 @@ function directoryPage({ urlPath, crumbs, h1, sub, title, description, list, sho
 }
 
 directoryPage({
-  urlPath: "/directory/", crumbs: [["Home", "/"], ["Directory", "/directory/"]],
+  heroImg: photo("city-center-drive"), urlPath: "/directory/", crumbs: [["Home", "/"], ["Directory", "/directory/"]],
   h1: "The Carmel, IN directory", sub: "Restaurants, parks, entertainment, shopping and local businesses across Carmel, Indiana.",
   title: "Carmel, IN Local Directory: Restaurants, Parks, Shopping and Businesses",
   description: "Browse Carmel, Indiana's local directory: restaurants, parks, entertainment, shopping, things to do and local businesses in 46032, 46033 and nearby.",
@@ -528,7 +532,7 @@ directoryPage({
 
 const listIntro = (html) => `<div class="prose prose-narrow" style="margin-bottom:28px">${html}</div>`;
 directoryPage({
-  urlPath: "/restaurants/", crumbs: [["Home", "/"], ["Restaurants", "/restaurants/"]],
+  heroImg: photo("main-street"), urlPath: "/restaurants/", crumbs: [["Home", "/"], ["Restaurants", "/restaurants/"]],
   h1: "The best restaurants in Carmel, IN", sub: "Where Carmel eats, from Main Street date nights to City Center brunch and Midtown patios.",
   title: `Carmel Restaurants: Best Places to Eat in Carmel, IN (${new Date(BUILD_DATE).getFullYear()})`,
   description: `${places.filter(p => p.cat === "restaurants").length} Carmel restaurants with hours, phone numbers and websites: Arts & Design District, City Center, Midtown and Clay Terrace picks, from steakhouses and sushi to brunch and pizza.`,
@@ -536,7 +540,7 @@ directoryPage({
   intro: listIntro(`<p>Carmel's dining scene is centered on the <a href="/arts-and-design-district/">Arts &amp; Design District</a> along Main Street and on <a href="/carmel-city-center/">Carmel City Center</a>, with more along Monon Boulevard in <a href="/areas/midtown-carmel/">Midtown</a>, at <a href="/areas/clay-terrace/">Clay Terrace</a> and across the east and west sides of town. Below are the places locals search for most, and you can filter by name, cuisine or type.</p>`)
 });
 directoryPage({
-  urlPath: "/things-to-do/", crumbs: [["Home", "/"], ["Things to do", "/things-to-do/"]],
+  heroImg: photo("carmel-city-center"), urlPath: "/things-to-do/", crumbs: [["Home", "/"], ["Things to do", "/things-to-do/"]],
   h1: "Things to do in Carmel, IN", sub: "Parks and trails, live music and theater, family fun, shopping districts and easy day trips.",
   title: "Things to Do in Carmel, IN: Arts District, Parks, Concerts and Family Fun",
   description: "The best things to do in Carmel, Indiana: the Arts & Design District, Carmel City Center, the Monon Greenway, concerts at the Palladium, parks, family fun and shopping.",
@@ -628,7 +632,7 @@ for (const sp of SERVICE_PAGES) {
 }
 const serviceLinks = `<div class="prose prose-narrow" style="margin-bottom:24px"><h2 style="font-family:var(--serif);font-weight:500;font-size:24px">Browse by service</h2><p>${SERVICE_PAGES.filter(sp => places.filter(p => (sp.cats || SVC_CATS).includes(p.cat) && sp.re.test(p.type + " " + p.name)).length >= 2).map(sp => `<a href="/services/${sp.slug}/">${sp.noun}</a>`).join(" &middot; ")}</p></div>`;
 directoryPage({
-  urlPath: "/services/", crumbs: [["Home", "/"], ["Local services", "/services/"]],
+  heroImg: photo("city-center-drive"), urlPath: "/services/", crumbs: [["Home", "/"], ["Local services", "/services/"]],
   h1: "Local services in Carmel, IN", sub: "HVAC and plumbing, dentists, veterinarians, gyms, spas and real estate, serving Carmel and Hamilton County.",
   title: "Carmel, IN Local Services: HVAC, Plumbers, Dentists, Vets, Gyms and More",
   description: "Find local services in Carmel, Indiana: HVAC and AC repair, plumbers, dentists, veterinarians, gyms, spas, kids classes and real estate teams.",
@@ -846,7 +850,7 @@ ${p.premium ? `<div class="wrap"><div class="feat-cust"><span class="feat-star" 
   const crumbs = [["Home", "/"], ["Areas", "/areas/"]];
   const all = names.map(n => [n, `/areas/${slugify(n)}/`, AREA_COUNTS[n]]);
   const guides = Object.entries(AREA_DISTRICT).map(([n, k]) => `<a href="/${k}/">${esc(n)} guide</a>`).join(" &middot; ");
-  const body = pageHead(crumbs, "Carmel by area", "Browse restaurants, shops and services by district, corridor and part of town.") + `<section class="wrap" style="padding:36px 0 50px"><div class="area-tiles">${all.map(([n, u, c], i) => `<a class="area-tile" href="${u}"><img src="${areaImg(n) || gradImg(i)}" alt="" loading="lazy" width="800" height="450"><div><strong>${esc(n)}</strong><span>${c || ""} places</span></div></a>`).join("")}</div><p style="margin-top:26px">Full district guides: ${guides}</p></section>`;
+  const body = pageHead(crumbs, "Carmel by area", "Browse restaurants, shops and services by district, corridor and part of town.") + `<section class="wrap" style="padding:36px 0 50px"><div class="area-tiles">${all.map(([n, u, c], i) => `<a class="area-tile" href="${u}"><img src="${areaImg(n, true) || gradImg(i)}" alt="" loading="lazy" width="800" height="450"><div><strong>${esc(n)}</strong><span>${c || ""} places</span></div></a>`).join("")}</div><p style="margin-top:26px">Full district guides: ${guides}</p></section>`;
   add("/areas/", layout({ title: "Carmel, IN Districts and Areas: Browse by Part of Town", description: "Browse Carmel, IN restaurants, shops and services by area: the Arts & Design District, Carmel City Center, Midtown, Clay Terrace, Old Meridian, the Meridian Corridor and more.", urlPath: "/areas/", body, jsonld: [crumbsLD(crumbs)] }), "0.7");
 }
 
@@ -1343,6 +1347,17 @@ const faqLD = (faqs) => ({ "@context": "https://schema.org", "@type": "FAQPage",
     <h2>Advertising</h2><p>See our <a href="/advertise/">advertising options</a> or email us to ask about current rates.</p>
     <p>Carmel List is independent and is not affiliated with the City of Carmel. For city services, permits or emergencies, contact the <a href="https://www.carmel.in.gov" rel="noopener">City of Carmel</a> directly, or call 911 in an emergency.</p></div></div>`, jsonld: [crumbsLD(crumbs), { "@context": "https://schema.org", "@type": "ContactPage", name: "Contact Carmel List", url: SITE + "/contact/" }] }), "0.4");
 }
+// ---------- Photo credits: attribution for the real-place photos in src/photos (data: src/data/photo-credits.json) ----------
+{
+  const credits = fs.existsSync(path.join(SRC, "data/photo-credits.json")) ? json("data/photo-credits.json").filter(c => photo(c.file)) : [];
+  const crumbs = [["Home", "/"], ["Photo credits", "/photo-credits/"]];
+  add("/photo-credits/", layout({ title: "Photo Credits | Carmel List", description: "Credits and licenses for the photos of Carmel, Indiana places used on CarmelList.com.", urlPath: "/photo-credits/",
+    body: pageHead(crumbs, "Photo credits", "The photographers behind the photos of local places on Carmel List.") + `<div class="wrap" style="padding-top:44px;padding-bottom:44px"><div class="prose prose-narrow">
+    <p>The photos of local places in our page headers and area tiles come from Wikimedia Commons and are used under the free licenses listed below. Thank you to the photographers who shared them.</p>
+    <p><strong>Changes we made:</strong> every photo was cropped, blurred and tinted to fit the site design. Where a photo is licensed under a Creative Commons ShareAlike license (CC BY-SA), our adapted version is available under that same license.</p>
+    <ul class="credit-list">${credits.map(c => `<li><strong>${esc(c.place)}</strong><span>&ldquo;<a href="${c.sourceUrl}" rel="noopener">${esc(c.title)}</a>&rdquo; by ${esc(c.author)}, ${c.licenseUrl ? `<a href="${c.licenseUrl}" rel="license noopener">${esc(c.license)}</a>` : esc(c.license)}, via Wikimedia Commons.</span><span class="credit-used">Used on: ${esc(c.usedOn)}.</span></li>`).join("")}</ul>
+    <p>Photos on individual business pages are supplied by the businesses themselves. If you took one of the photos above and would like the credit changed, email <a href="mailto:${MAIL}">${MAIL}</a></p></div></div>`, jsonld: [crumbsLD(crumbs)] }), "0.2");
+}
 {
   const crumbs = [["Home", "/"], ["Terms of use", "/terms/"]];
   add("/terms/", layout({ title: "Terms of Use | Carmel List", description: "The terms that apply to using CarmelList.com.", urlPath: "/terms/",
@@ -1385,6 +1400,7 @@ for (const f of fs.readdirSync(path.join(SRC, "static"))) fs.copyFileSync(path.j
 if (fs.existsSync(path.join(SRC, "events"))) { fs.mkdirSync(path.join(OUT, "assets/events"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "events"))) fs.copyFileSync(path.join(SRC, "events", f), path.join(OUT, "assets/events", f)); }
 if (fs.existsSync(path.join(SRC, "premium"))) { fs.mkdirSync(path.join(OUT, "assets/premium"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "premium"))) fs.copyFileSync(path.join(SRC, "premium", f), path.join(OUT, "assets/premium", f)); }
 if (fs.existsSync(path.join(SRC, "types"))) { fs.mkdirSync(path.join(OUT, "assets/types"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "types"))) fs.copyFileSync(path.join(SRC, "types", f), path.join(OUT, "assets/types", f)); }
+if (fs.existsSync(path.join(SRC, "photos"))) { fs.mkdirSync(path.join(OUT, "assets/photos"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "photos"))) fs.copyFileSync(path.join(SRC, "photos", f), path.join(OUT, "assets/photos", f)); }
 if (fs.existsSync(path.join(SRC, "covers"))) { fs.mkdirSync(path.join(OUT, "assets/covers"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "covers"))) fs.copyFileSync(path.join(SRC, "covers", f), path.join(OUT, "assets/covers", f)); }
 // Remove pages left over from earlier builds (e.g. listings for businesses that closed) so they 404 instead of lingering.
 {
