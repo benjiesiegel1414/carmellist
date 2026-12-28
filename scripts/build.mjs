@@ -12,9 +12,9 @@ const SITE = "https://carmellist.com";
 const MAIL = "hello@carmellist.com";
 // ---------- Stripe payment links ----------
 // Leave a link empty ("") until its Stripe product exists. While it is empty, that button sends people to the contact page instead.
-const STRIPE_FEATURED_MONTHLY = "";   // Featured listing, $19/month
-const STRIPE_FEATURED_LIFETIME = "";  // Featured listing, $49 one time (lifetime)
-const STRIPE_JOB_POST = "";           // Featured job post, $19/month
+const STRIPE_FEATURED_MONTHLY = "https://buy.stripe.com/eVq7sM4sl5ymc6j54A1Fe0E";   // Featured listing, $19/month
+const STRIPE_FEATURED_LIFETIME = "https://buy.stripe.com/aFa7sMgb3aSGeer0Ok1Fe0F";  // Featured listing, $49 one time (lifetime)
+const STRIPE_JOB_POST = "https://buy.stripe.com/5kQ28s0c5aSG7Q32Ws1Fe0G";           // Featured job post, $19/month
 const STRIPE_GUEST_ARTICLE = "";      // Guest article, $49 one time
 const payLink = (stripeUrl, topic) => stripeUrl || `/contact/?about=${topic}`;
 const PAY_FEATURED_MONTHLY = payLink(STRIPE_FEATURED_MONTHLY, "featured-monthly");
