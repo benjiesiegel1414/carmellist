@@ -1355,6 +1355,7 @@ const faqLD = (faqs) => ({ "@context": "https://schema.org", "@type": "FAQPage",
     body: pageHead(crumbs, "Photo credits", "The photographers behind the photos of local places on Carmel List.") + `<div class="wrap" style="padding-top:44px;padding-bottom:44px"><div class="prose prose-narrow">
     <p>The photos of local places in our page headers and area tiles come from Wikimedia Commons and are used under the free licenses listed below. Thank you to the photographers who shared them.</p>
     <p><strong>Changes we made:</strong> every photo was cropped, blurred and tinted to fit the site design. Where a photo is licensed under a Creative Commons ShareAlike license (CC BY-SA), our adapted version is available under that same license.</p>
+    <p>The other area images on this site are illustrations made with AI to suggest the feel of each area. They are not photographs of the places.</p>
     <ul class="credit-list">${credits.map(c => `<li><strong>${esc(c.place)}</strong><span>&ldquo;<a href="${c.sourceUrl}" rel="noopener">${esc(c.title)}</a>&rdquo; by ${esc(c.author)}, ${c.licenseUrl ? `<a href="${c.licenseUrl}" rel="license noopener">${esc(c.license)}</a>` : esc(c.license)}, via Wikimedia Commons.</span><span class="credit-used">Used on: ${esc(c.usedOn)}.</span></li>`).join("")}</ul>
     <p>Photos on individual business pages are supplied by the businesses themselves. If you took one of the photos above and would like the credit changed, email <a href="mailto:${MAIL}">${MAIL}</a></p></div></div>`, jsonld: [crumbsLD(crumbs)] }), "0.2");
 }
