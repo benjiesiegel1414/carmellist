@@ -13,7 +13,7 @@ The local guide to Carmel, Indiana: restaurants, things to do, events, jobs and 
   - `src/photos/` + `src/data/photo-credits.json` real-place photos and their credits
   - `src/data/posts.json` + `src/content/blog/<slug>.html` blog posts (metadata, FAQs, sources + article body)
   - `src/assets/` styles, scripts, `config.js` (form endpoint and GA4 ID, both currently empty; forms fall back to email)
-- **Submissions**: forms fall back to a pre-filled email to hello@carmellist.com until a Google Apps Script endpoint (`tools/apps-script.gs`) is deployed and set in `config.js` (same pattern as WellingtonList).
+- **Submissions**: forms post to the "City Directory Forms" Google Apps Script (`tools/apps-script.gs`, URL in `src/assets/config.js`), which saves to this site's private Google Sheet. The build reads approved rows from the same URL (`SHEET_API` in `scripts/build.mjs`) and keeps the last good copy in `src/data/sheet-cache/`.
 - **GitHub Action** (`.github/workflows/build.yml`) rebuilds on every push and on a schedule.
 
 ## Still to set up
