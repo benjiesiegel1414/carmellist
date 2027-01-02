@@ -538,5 +538,512 @@
 "Car-free restaurant hopping",
 "Anyone staying downtown"
 ]
+},
+"divvy-carmel": {
+"h": "Order six things and don't be polite about it",
+"ben": [
+"Divvy opened at the end of 2011, when telling people in Carmel to share small plates was a little bit of a gamble. The owners said they wanted to bring some Chicago, New York and Seattle to Carmel. Fifteen years later, I'd call that bet paid off.",
+"Kevin Rider, who everybody calls Woody, and his wife Richelle own it. They also own [Woodys Library Restaurant](woodys-library-restaurant), which is in the old Carnegie library on Main Street. Richelle ran a kitchen in Bloomington for ten years before this.",
+"How I'd do it is four people, seven or eight plates, and nobody gets their own. Going as a couple works, but you'll leave wondering about everything you didn't try."
+],
+"st": [
+[
+"The menu is playful",
+"Early reviews mentioned chili-frizzled frog legs and pheasant sausage, so they've never been shy. It changes, but expect some things you don't see every day."
+],
+[
+"Before a show, it's hard to beat",
+"The Palladium is basically next door. That also means everyone else has the same idea on concert nights."
+],
+[
+"Flights of everything",
+"Wine, champagne and beer tours fit the whole sharing thing."
+]
+],
+"glance": [
+[
+"Opened",
+"December 2011"
+],
+[
+"Style",
+"Contemporary American small plates"
+],
+[
+"Age policy",
+"21 and over, or 16 and up with a guardian"
+],
+[
+"Diets",
+"Vegan, gluten-free and dairy-free choices"
+],
+[
+"Valet",
+"City Center, Tuesday to Saturday from 4:30pm"
+],
+[
+"Closed",
+"Sunday"
+]
+],
+"skip": [
+"You've got children with you, because of the age policy",
+"You want one big entree to yourself"
+],
+"know": [
+[
+"Booking",
+"Call (317) 706-0000. On Palladium nights, do it days ahead and tell them your curtain time."
+],
+[
+"Pacing",
+"Small plates land as they're ready. Order in two rounds so it doesn't all hit at once."
+],
+[
+"Parking",
+"Free City Center garage or the valet."
+]
+],
+"check": [
+"Check the Palladium calendar for that night",
+"Sitter booked",
+"Ask how many plates they suggest for your group",
+"Save space for the sweets"
+],
+"pick": "Sharing, flights and adults only",
+"alt": [
+[
+"matador-carmel",
+"Spanish take on sharing, over in the Arts District"
+],
+[
+"vivante-restaurant-and-bar",
+"Hotel Carmichael's restaurant, more classic, just as close to the shows"
+],
+[
+"woodys-library-restaurant",
+"Same owners, a historic building and regular-sized plates"
+]
+],
+"faq": [
+[
+"Can you bring kids to divvy in Carmel?",
+"No. Guests have to be 21, or at least 16 and dining with a guardian."
+],
+[
+"Is divvy close to the Palladium?",
+"Yes, it's in Carmel City Center, a short walk from the Palladium, Tarkington and Studio Theater."
+],
+[
+"Who owns divvy?",
+"Kevin \"Woody\" Rider and Richelle Rider, who also own Woodys Library Restaurant on Main Street."
+]
+],
+"for": [
+"Friends who like to try everything",
+"Pre-show dinner",
+"A night out without the kids"
+]
+},
+"clay-terrace": {
+"h": "An outdoor mall that's trying to be a main street",
+"ben": [
+"I'll say the useful part first: Clay Terrace is long. Park near the store you care about most, because if you park at the wrong end in January you'll feel it.",
+"It's an open-air center right off US 31 by 146th Street, built like a small-town boulevard with wide sidewalks. So it's less of a mall day and more of a pick-two-stores-and-have-lunch day.",
+"Where it earns its keep is the mix. Orvis, Sephora, Warby Parker, J.Crew Factory and Lovesac on one street covers a fly rod, lipstick, glasses, work clothes and a very large beanbag."
+],
+"st": [
+[
+"You can actually eat well here",
+"[Prime 47](prime-47-carmel), [Kona Grill](kona-grill-carmel) and [Pies & Pints](pies-and-pints-clay-terrace) are all on the property. That's date night through pizza with kids."
+],
+[
+"Rainy day backup",
+"[X-Golf](x-golf-carmel) is in the center, so somebody can swing a club while somebody else shops."
+]
+],
+"glance": [
+[
+"Layout",
+"Open-air, along one main boulevard"
+],
+[
+"Where",
+"US 31 and 146th Street"
+],
+[
+"Parking",
+"Free surface lots"
+],
+[
+"Stores",
+"Sephora, Orvis, Warby Parker, J.Crew Factory, Lovesac, Evereve"
+],
+[
+"Hours",
+"Set by each store"
+]
+],
+"skip": [
+"It's 15 degrees and you wanted an indoor mall",
+"You want local boutiques and galleries (try [Main Street](art-on-main-gallery-and-gifts) in the Arts District)"
+],
+"know": [
+[
+"Hours",
+"There isn't one set of hours. Restaurants run later than shops, so check the one you need."
+],
+[
+"Getting in",
+"Coming off 31, traffic stacks up at 146th around rush hour."
+],
+[
+"Events",
+"They run seasonal things through the year. The calendar is on the center's site."
+]
+],
+"check": [
+"Look up hours for your specific store",
+"Park by your main stop",
+"Put your name in for dinner, then shop",
+"A coat, because you'll be outside between stores"
+],
+"pick": "National stores and easy parking",
+"alt": [
+[
+"midtown-plaza-carmel",
+"For hanging out more than shopping"
+],
+[
+"art-on-main-gallery-and-gifts",
+"Local art instead of chains"
+]
+],
+"faq": [
+[
+"Is Clay Terrace an indoor mall?",
+"No, it's an outdoor center. Stores open onto a main boulevard with sidewalks."
+],
+[
+"What restaurants are at Clay Terrace?",
+"Prime 47, Kona Grill, Pies & Pints, Bella Pizzeria and Barry Bagels are among them."
+],
+[
+"What are Clay Terrace's hours?",
+"The center is open seven days a week, but each store and restaurant sets its own hours."
+]
+],
+"for": [
+"Running several errands in one stop",
+"Meeting people from Westfield or Noblesville halfway",
+"Dinner and a little browsing"
+]
+},
+"central-park-carmel": {
+"h": "159 acres with a water park in the middle",
+"ben": [
+"New York has one. So does Carmel, and Carmel's comes with a water park.",
+"Central Park is 159 acres of woods, prairie and a lagoon, wrapped around the Monon Community Center and [The Waterpark](the-waterpark-carmel). The Monon cuts right through it. So on the same piece of land you've got somebody birdwatching, somebody at the skatepark and somebody doing cannonballs.",
+"The mistake I'd help you avoid is the entrance. There are two sides, and they don't feel close when you're carrying a cooler."
+],
+"st": [
+[
+"It's the best place to start a Monon ride",
+"Parking, restrooms and trees, and then you're in Midtown a couple of miles north."
+],
+[
+"Quiet is available",
+"Get onto the named trails past the lagoon and the noise drops off fast."
+],
+[
+"Dogs get their own corner",
+"The [Central Dog Park](central-dog-park) is on the north edge."
+]
+],
+"glance": [
+[
+"Size",
+"159 acres"
+],
+[
+"Grounds",
+"Free, dawn to dusk"
+],
+[
+"Needs a pass or ticket",
+"Community center and water park"
+],
+[
+"Also here",
+"Skatepark, lagoon, commons, dog park"
+],
+[
+"Run by",
+"Carmel Clay Parks & Recreation"
+]
+],
+"skip": [
+"You want a playground only ([West Park](west-park-carmel) is easier)",
+"You're hoping for hills"
+],
+"know": [
+[
+"Which entrance",
+"East side, off Central Park Drive East, for the community center. West side, off College Avenue, for The Waterpark."
+],
+[
+"Summer",
+"The Waterpark side gets packed on hot weekends. The trails don't."
+],
+[
+"Map",
+"Download the park map. The trails have names, not obvious loops."
+]
+],
+"check": [
+"Pick east or west entrance",
+"Save the trail map",
+"Helmets if you're riding the Monon",
+"Water park tickets sorted ahead in summer"
+],
+"pick": "The most going on in one park",
+"alt": [
+[
+"west-park-carmel",
+"Newer playground, splash pad and a sledding hill"
+],
+[
+"coxhall-gardens",
+"Bell towers, a lake and a kids' garden"
+],
+[
+"flowing-well-park",
+"Small and wooded, with a free-flowing well"
+]
+],
+"faq": [
+[
+"Is Central Park in Carmel free?",
+"The grounds and trails are. The Monon Community Center and The Waterpark need a pass or admission."
+],
+[
+"Where do you park for The Waterpark in Carmel?",
+"Use the west side of Central Park, off College Avenue."
+],
+[
+"Does the Monon go through Central Park?",
+"Yes, right through the middle."
+]
+],
+"for": [
+"Groups where everyone wants something different",
+"Easy walks with strollers",
+"Summer days with the water park as the finish"
+]
+},
+"carmel-farmers-market": {
+"h": "Nine vendors in 1998, over eighty now",
+"ben": [
+"Two things about this market impress me. Everything edible sold here has to be grown or made in Indiana. And the whole thing is run by volunteers, not by the city, which a lot of people get wrong.",
+"It started in 1998 with nine vendors. Summer now brings more than 80 to Carter Green, next to the Palladium, with a different band every week. They counted about 110,000 visitors in one recent summer.",
+"The part people miss is that it doesn't stop in the fall. It moves indoors, and the winter one is a calmer, easier morning."
+],
+"st": [
+[
+"The winter market is a real market",
+"Saturdays 9am to noon at 611 3rd Avenue SW, through March 27, 2027. Greens, root vegetables, meat, bread."
+],
+[
+"The parking trick",
+"The garage under the Tarkington has about 600 spaces and an elevator that lets you out at the market."
+],
+[
+"Show up early",
+"Summer hours end at 11:30am. Not noon. People find that out the hard way."
+]
+],
+"glance": [
+[
+"Summer",
+"Saturdays, May to September, 8am to 11:30am"
+],
+[
+"Winter",
+"Saturdays, mid October to March, 9am to noon"
+],
+[
+"Summer location",
+"Carter Green"
+],
+[
+"Winter location",
+"611 3rd Ave SW, indoors"
+],
+[
+"The rule",
+"Indiana grown or made only"
+],
+[
+"Run by",
+"An all-volunteer board"
+]
+],
+"skip": [
+"You're looking for crafts and jewelry",
+"You sleep past 11 on Saturdays"
+],
+"know": [
+[
+"Winter parking",
+"There's a paved lot on site, and they say you can use the one next door."
+],
+[
+"Bikes",
+"Ride in on the Monon. There's free bike parking."
+],
+[
+"Crowds",
+"Peak tomato and corn weeks are the busiest. First hour is the move."
+]
+],
+"check": [
+"Right location for the season",
+"Bags and a cooler",
+"Be there in the first hour",
+"Breakfast there, not before"
+],
+"pick": "Indiana only, rain or shine",
+"alt": [
+[
+"java-house-midtown-carmel",
+"For a slower Saturday with coffee on the Monon"
+],
+[
+"eggshell-bistro",
+"Sit-down brunch close to Carter Green"
+]
+],
+"hoursNote": "Two seasons, two locations. Summer is on Carter Green and winter is indoors at 611 3rd Ave SW.",
+"faq": [
+[
+"Where is the Carmel winter farmers market?",
+"Indoors at 611 3rd Avenue SW, Saturdays from 9am to noon. The 2026-27 season runs through March 27, 2027."
+],
+[
+"What time does the Carmel Farmers Market close?",
+"11:30am in summer and noon in winter."
+],
+[
+"Who runs the Carmel Farmers Market?",
+"An all-volunteer board. It isn't produced or managed by the City of Carmel."
+]
+],
+"for": [
+"Cooks who care where it came from",
+"Families (there's music)",
+"Anyone already on the Monon"
+]
+},
+"carmel-christkindlmarkt": {
+"h": "The Christmas market people drive hours for",
+"ben": [
+"It's closed for the season, so let me save you a trip. The 2026 market ended on Christmas Eve, and they'll post 2027 hours in the spring. The [ice rink](the-ice-at-carter-green) is a different story. Its season runs through January 31.",
+"If you missed it, put it on next year's calendar now. USA Today readers have voted it the best holiday market in the country five times, in 2019, 2021, 2022, 2023 and 2025. For a market that only opened in 2017, that's kind of absurd.",
+"What I like is that it commits. Wooden huts, imported German nutcrackers and ornaments, German food, and a giant Christmas pyramid, all between the Palladium and the Tarkington. And it costs nothing to get in."
+],
+"st": [
+[
+"The mugs are a thing",
+"There are collectible boot mugs and steins each year, and people come back to keep the set going."
+],
+[
+"Skating is right there",
+"[The Ice at Carter Green](the-ice-at-carter-green) is part of the scene, but it's a separate ticket for a 90-minute session. Buy early."
+],
+[
+"Free shuttles on weekends",
+"They run on market weekends until shortly before Christmas. I'd use one on a December Saturday without thinking twice."
+]
+],
+"glance": [
+[
+"Status",
+"Closed for the season, back in late November 2027"
+],
+[
+"Last season",
+"November 21 to December 24, 2026"
+],
+[
+"Admission",
+"Free"
+],
+[
+"First year",
+"2017"
+],
+[
+"Usually closed",
+"Mondays and Tuesdays"
+]
+],
+"skip": [
+"Crowds stress you out and Saturday is your only option",
+"You only want to skate"
+],
+"know": [
+[
+"Best night",
+"Wednesday or Thursday. Same huts, shorter lines."
+],
+[
+"Dress",
+"You're outside the whole time. Boots over cute shoes."
+],
+[
+"Planning 2027",
+"Watch for hours in the spring and skating tickets later in the year."
+]
+],
+"check": [
+"Mark late November on the calendar",
+"Watch for the 2027 hours in spring",
+"Buy skating tickets as soon as they're out",
+"Plan on a weeknight"
+],
+"pick": "The one worth planning a trip around",
+"alt": [
+[
+"the-ice-at-carter-green",
+"The rink in the middle of it, open through January 31"
+],
+[
+"feinsteins-at-hotel-carmichael",
+"Somewhere warm with live music afterward"
+],
+[
+"midtown-plaza-carmel",
+"More to do just up the Monon"
+]
+],
+"faq": [
+[
+"When does the Carmel Christkindlmarkt open in 2027?",
+"Dates and hours haven't been posted yet. The market says to check back in the spring. The last season ran from November 21 to December 24, 2026."
+],
+[
+"How much does it cost to get into the Carmel Christkindlmarkt?",
+"Nothing. Admission is free, and ice skating is a separate ticket."
+],
+[
+"Has the Carmel Christkindlmarkt won awards?",
+"Yes, USA Today readers ranked it the best holiday market in 2019, 2021, 2022, 2023 and 2025."
+]
+],
+"for": [
+"A weeknight with hot drinks and no agenda",
+"Out-of-town family at Thanksgiving",
+"Gift shopping that isn't a mall"
+]
 }
 }
