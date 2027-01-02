@@ -1789,6 +1789,55 @@
 "Rehearsal dinners"
 ]
 },
+"1832-brew-espresso-bar-carmel": {
+"h": "A college library coffee bar that ended up sharing a room with liquid nitrogen",
+"ben": [
+"The 1832 isn't when the coffee started. It's the year Wabash College was founded, over in Crawfordsville, and this business began in 2009 as the coffee bar in that college's library. I like a name you have to ask about.",
+"The Carmel shop sits inside Sub Zero Nitrogen Ice Cream on West Main. Two counters, one door. One person gets a latte, another watches a dessert get frozen with nitrogen, and nobody has to compromise."
+],
+"st": [
+[
+"Evening coffee",
+"It stays open later than most coffee shops in the district. That matters when a gallery stroll runs past dinner."
+],
+[
+"Not only espresso",
+"Flavored cold brews, chai, tea, frappes, smoothies and energy drinks are all on the board, and seasonal drinks rotate through the year."
+]
+],
+"skip": [
+"You want a roaster that makes its own beans. That's [Indie Coffee Roasters](indie-coffee-roasters-main-street) on East Main."
+],
+"know": [
+[
+"Finding the door",
+"Look for the Sub Zero sign at 111 W Main, Suite 130. The coffee is in there too."
+],
+[
+"Closing time",
+"I don't have posted hours to give you. Call (317) 564-8158 before a late run."
+]
+],
+"heads": {
+"st": "Why it's more than a side counter"
+},
+"faq": [
+[
+"Why is it called 1832 Brew?",
+"It's named for the founding year of Wabash College, where the business started as the library coffee bar in 2009."
+],
+[
+"Is 1832 Brew in the same space as Sub Zero Ice Cream?",
+"Yes. The two share one storefront on West Main Street, so you can order from both."
+]
+],
+"live": "2027-01-10",
+"for": [
+"Parents who need caffeine while the kids need sugar",
+"Main Street walkers after supper",
+"Cold brew people who like a flavor in it"
+]
+},
 "hallmark-orthodontics-carmel": {
 "h": "Braces, aligners, and check-ins from the couch",
 "ben": [
@@ -1949,6 +1998,65 @@
 "Feeding an office"
 ]
 },
+"cold-stone-creamery-clay-terrace": {
+"h": "Pick a flavor, pick the junk, watch them mash it together",
+"ben": [
+"You know Cold Stone. There's a chilled granite slab, somebody folds candy or fruit or nuts into your ice cream, and you leave with something no adult should call a snack. The Clay Terrace shop does exactly that, which is the point of a chain.",
+"What makes this one handy is the neighbors. It shares a building with Pies & Pints and Bella Pizzeria, so pizza night comes with a built-in ending."
+],
+"glance": [
+[
+"Style",
+"Mix-ins folded in on cold granite"
+],
+[
+"Also sells",
+"Shakes, smoothies, ice cream cakes"
+],
+[
+"Opens",
+"Noon, every day"
+],
+[
+"Latest nights",
+"Friday and Saturday, 10pm"
+]
+],
+"check": [
+"Cake for a birthday? Order it ahead",
+"Settle on two mix-ins before you reach the counter",
+"Get the pizza first"
+],
+"alt": [
+[
+"graeters-ice-cream-carmel",
+"Cincinnati family brand with French Pot ice cream, at City Center"
+],
+[
+"handels-homemade-ice-cream-carmel",
+"A long flavor list, made in the store on 146th"
+],
+[
+"ben-and-jerrys-carmel",
+"The full Ben & Jerry's lineup, with non-dairy choices"
+]
+],
+"pick": "Build your own, right after pizza",
+"heads": {
+"alt": "Three other scoops, three different reasons"
+},
+"faq": [
+[
+"Can I order an ice cream cake from Cold Stone at Clay Terrace?",
+"Yes, the shop makes cakes for birthdays and other occasions. Call (317) 569-7170 ahead of time so it's ready."
+],
+[
+"What restaurants are next to Cold Stone at Clay Terrace?",
+"Pies & Pints and Bella Pizzeria are in the same building."
+]
+],
+"live": "2027-01-10"
+},
 "finkelmeier-orthodontics-carmel": {
 "h": "The first conversation about braces is free",
 "ben": [
@@ -2101,6 +2209,42 @@
 "West side families who don't want to hunt for parking"
 ]
 },
+"crumbl-carmel": {
+"h": "The cookie is the size of a small plate and the menu won't sit still",
+"ben": [
+"Don't drive over with your heart set on one flavor. Crumbl's whole trick is a lineup that rotates, so the cookie somebody raved about may be gone. The app shows what's current. Check it in the driveway.",
+"These are big. Cut them in quarters, put them on a plate, and one box turns into dessert for a room. I'd argue that's the right way to do it anyway, because then you get to try all of them."
+],
+"st": [
+[
+"A gift that requires no thought",
+"Pink box, warm cookies, done. New neighbor, teacher, the friend who helped you move a couch."
+],
+[
+"Later than a bakery",
+"Most bakeries are mopping by mid-afternoon. This one goes until 10pm, Monday through Saturday."
+]
+],
+"skip": [
+"It's Sunday, when they're closed",
+"You want a scratch cake with your name on it (try [Paris Baguette](paris-baguette-carmel) for decorated cakes)"
+],
+"faq": [
+[
+"How do I find out this week's Crumbl flavors in Carmel?",
+"Look in the Crumbl app before you go. You can also place a pickup or delivery order there."
+],
+[
+"Is the Carmel Crumbl open on Sunday?",
+"No. It's open Monday through Saturday, 8am to 10pm."
+]
+],
+"live": "2027-01-11",
+"for": [
+"Office treats",
+"Anyone who treats new flavors like a sport"
+]
+},
 "carmel-pediatric-dentistry": {
 "h": "Dr. Katie, and a Wednesday slot that survives the school day",
 "ben": [
@@ -2250,6 +2394,59 @@
 "Grandparents and grandkids at one table",
 "Meeting friends from Westfield in the middle"
 ]
+},
+"civic-theatre-carmel": {
+"h": "Booth Tarkington's name is on the company and on the stage it plays",
+"ben": [
+"First, the name. The full title is Booth Tarkington Civic Theatre, after the Indiana novelist, and the main shows run in a theater called the Tarkington. So yes, Tarkington at the Tarkington. Everybody just says Civic.",
+"This is the one I'd look at for a family's first real musical. The holiday show is a local tradition, and December 2026 was Annie. Dogs, orphans, a song every kid already half knows.",
+"Some productions move to the smaller Studio Theater, so read the ticket before you walk into the wrong lobby."
+],
+"know": [
+[
+"Two box offices, sort of",
+"The one at the Palladium sells tickets weekdays 10am to 6pm and Saturday noon to 4pm. At the theater, it opens an hour before each Civic show."
+],
+[
+"Parking",
+"Use the garage attached to the Tarkington building, off 3rd Avenue SW. You barely need a coat."
+]
+],
+"alt": [
+[
+"actors-theatre-of-indiana",
+"Professional company, much smaller room"
+],
+[
+"the-cat-carmel",
+"Community shows in a 110-seat space in Midtown"
+],
+[
+"allied-solutions-center-for-the-performing-arts",
+"Concerts in the big hall across the green"
+]
+],
+"pick": "Full-size musicals and a holiday tradition",
+"check": [
+"Holiday dates: buy early",
+"Price a subscription if you'd go three times",
+"Confirm Tarkington or Studio Theater"
+],
+"heads": {
+"know": "Before curtain",
+"alt": "The other stages in town"
+},
+"faq": [
+[
+"Is Civic Theatre the same as Booth Tarkington Civic Theatre?",
+"Yes. Civic Theatre is the everyday name for Booth Tarkington Civic Theatre, a resident company at the Center for the Performing Arts."
+],
+[
+"Where do you park for a show at the Tarkington in Carmel?",
+"The garage attached to the building off 3rd Avenue SW is the closest option."
+]
+],
+"live": "2027-01-11"
 },
 "weddell-pediatric-dental-specialists": {
 "h": "Three Weddells, all of them dentists for kids",
@@ -2403,6 +2600,51 @@
 "Brunch on a Tuesday, when everyone else is working"
 ]
 },
+"actors-theatre-of-indiana": {
+"h": "Professional actors, and a room too small to have a bad seat",
+"ben": [
+"Think about the last time you paid for a musical and watched it through the gap between two heads. Actors Theatre of Indiana has the cure, and it's a small building. The company is in residence at the Studio Theater, a black box where everyone ends up close to the stage.",
+"It's professional and not-for-profit, with a mix of local and national artists, and it does both musicals and plays. People use the initials, ATI, so search that if you get stuck."
+],
+"glance": [
+[
+"Company",
+"Professional, nonprofit"
+],
+[
+"Stage",
+"Studio Theater, black box"
+],
+[
+"Season",
+"Musicals and plays"
+],
+[
+"Tickets",
+"Online, by phone, or at the Palladium box office"
+]
+],
+"st": [
+[
+"Subscribers go first",
+"Subscriptions tend to sell out. A small room does that. If you like the season list, don't sit on it until fall."
+]
+],
+"heads": {
+"st": "The catch with a small theater"
+},
+"faq": [
+[
+"Where do I pick up will call tickets for Actors Theatre of Indiana?",
+"In the James Building lobby, which opens an hour before the show."
+],
+[
+"What's the difference between ATI and Civic Theatre?",
+"ATI is a professional company that performs in the intimate Studio Theater. Civic stages most of its productions in the larger Tarkington on the same campus."
+]
+],
+"live": "2027-01-11"
+},
 "sanders-pediatric-dentistry": {
 "h": "A kids' dentist with a hospital for a neighbor",
 "ben": [
@@ -2549,6 +2791,70 @@
 "Anyone happy to let the chef drive"
 ]
 },
+"feinsteins-at-hotel-carmichael": {
+"h": "A supper club under a hotel, with Michael Feinstein's name over it",
+"ben": [
+"Dinner, a drink, a singer, and you never move your car. Carmel has bigger stages, but this is the one built around eating and drinking while somebody performs.",
+"Michael Feinstein, the American songbook guy, helped develop the room, so you'd expect cabaret and jazz. You get that. You also get tribute concerts, themed party nights and regular magic shows, some of them at brunch. Magic at brunch is a strong sentence."
+],
+"st": [
+[
+"Good for people who don't do concerts",
+"You're seated, you're fed, and the room is intimate by the hotel's own description. Parents and in-laws, this is your venue."
+],
+[
+"Read the listing, not just the name",
+"Dinner show and brunch show are different outings. The event page tells you which one you're buying."
+]
+],
+"glance": [
+[
+"Where",
+"Lower level of Hotel Carmichael"
+],
+[
+"On stage",
+"Cabaret, jazz, tributes, magic"
+],
+[
+"Food",
+"Served during shows"
+],
+[
+"Big groups",
+"Eight or more, call the box office"
+]
+],
+"skip": [
+"You want to stand, yell and spill something"
+],
+"know": [
+[
+"Tickets",
+"Buy from the venue calendar before the day of. It isn't a walk-up kind of room."
+],
+[
+"Make a night of it",
+"[Vivante](vivante-restaurant-and-bar) is in the same hotel if you'd like a drink somewhere quieter afterward."
+]
+],
+"faq": [
+[
+"Does Feinstein's in Carmel serve food?",
+"Yes, food and drinks are served during performances."
+],
+[
+"Does Feinstein's have magic shows?",
+"Yes, magic is a regular part of the calendar, including some brunch performances."
+]
+],
+"live": "2027-01-11",
+"for": [
+"Anniversaries",
+"Out-of-town guests already sleeping upstairs",
+"Kids who'd like a magician (check the age policy first)"
+]
+},
 "ascension-st-vincent-carmel-primary-care-medical-drive": {
 "h": "Your checkup in 101, the kids' in 102",
 "ben": [
@@ -2690,6 +2996,46 @@
 "Birthday dinners with cousins",
 "Kids who eat noodles and nothing else"
 ]
+},
+"the-cat-carmel": {
+"h": "110 seats, and they move them around",
+"ben": [
+"The Cat's best feature is that it doesn't have a fixed shape. The seating gets set up differently depending on the show, so the same room can work for a play, a piano recital, a comedy night or your company's awards dinner.",
+"It's also the stage in town that regular people can actually rent. If your daughter's voice teacher needs somewhere better than a church basement, this is the phone number to save."
+],
+"know": [
+[
+"Seats",
+"Since the layout changes, get there early and pick your spot."
+],
+[
+"Cars",
+"Midtown has street parking and city garages close by."
+],
+[
+"Food around it",
+"You're in Midtown, so [Sun King](sun-king-carmel) and [Fork + Ale House](fork-and-ale-house) are in the neighborhood."
+]
+],
+"check": [
+"Renting? Ask what's included: lights, sound, chairs, someone to run them",
+"Ask which seating layouts suit your headcount",
+"Ask about bringing in food"
+],
+"heads": {
+"check": "Questions if you want to book the room"
+},
+"faq": [
+[
+"How many people does The Cat in Carmel hold?",
+"The theatre seats 110, in several possible configurations."
+],
+[
+"Can you rent The Cat for a private party?",
+"Yes. It's rented for private parties, recitals and corporate events. Call (317) 649-4228."
+]
+],
+"live": "2027-01-11"
 },
 "franciscan-physician-network-carmel-family-medicine": {
 "h": "A 7:30 start, then back to your day",
@@ -2835,6 +3181,67 @@
 "Friends who want a drink first"
 ]
 },
+"the-ice-at-carter-green": {
+"h": "Everyone skates in December. January is the smarter ticket.",
+"ben": [
+"During the holidays this rink is in the middle of the Christkindlmarkt, with lights overhead and Gluhwein a few steps off the ice. It's the postcard. It's also when half the county has the same idea.",
+"The market packs up on December 24. The ice doesn't. This season it runs through January 31, 2027, which leaves a whole month with more room to fall down in private."
+],
+"glance": [
+[
+"Season",
+"November 21, 2026 to January 31, 2027"
+],
+[
+"Setting",
+"On the green between the Palladium and the Tarkington"
+],
+[
+"Skates",
+"Rent there or bring yours"
+],
+[
+"Warm spot",
+"Heated, furnished igloos nearby"
+]
+],
+"st": [
+[
+"The igloos",
+"They're heated and furnished. For grandparents who are here to take pictures and not to skate, that's the whole ballgame. Ask how to reserve one."
+]
+],
+"alt": [
+[
+"carmel-ice-skadium",
+"Indoors, two NHL-size sheets, a hockey building at heart"
+],
+[
+"grand-junction-plaza",
+"Westfield's outdoor winter rink, downtown"
+]
+],
+"pick": "Outdoor skating with the lights on",
+"check": [
+"Buy online first",
+"Thick socks, real gloves",
+"Look at the forecast for rain, not just cold"
+],
+"heads": {
+"check": "Don't leave the house without"
+},
+"faq": [
+[
+"Is the Carter Green ice rink open after Christmas?",
+"Yes. The 2026-27 season continues through January 31, after the Christkindlmarkt closes on December 24."
+],
+[
+"Can you rent skates at The Ice at Carter Green?",
+"Yes, rentals are available on site, or you can bring your own pair."
+]
+],
+"live": "2027-01-11"
+},
 "franciscan-physician-network-family-medicine-clay-township": {
 "h": "Regular doctor and walk-in clinic, one suite number",
 "ben": [
@@ -2965,6 +3372,47 @@
 "for": [
 "Vegan friends",
 "A cheap dinner before an expensive drink"
+]
+},
+"flix-brewhouse-carmel": {
+"h": "They brew the beer in the same building that shows the movie",
+"ben": [
+"Plenty of theaters will sell you a beer now. Flix makes it there. It's a working brewery, a full kitchen and a first-run movie house, and burgers, pizza and pints all get brought to your seat.",
+"The part people miss is the lobby. The Flix Mix bar and cafe is open seven days a week and you don't need a movie ticket, so you can skip the film altogether and just have lunch."
+],
+"st": [
+[
+"Cheaper movies for kids",
+"There's a discounted family film series, including a summer program. On a 95 degree Tuesday in July, that's worth remembering."
+]
+],
+"know": [
+[
+"Timing",
+"Get there ahead of showtime and order before the lights drop. Reading a menu by phone light makes you no friends."
+],
+[
+"Groups",
+"They host private events. Ask about it for a birthday."
+]
+],
+"skip": [
+"Chewing during quiet scenes drives you up a wall"
+],
+"faq": [
+[
+"Do you need a movie ticket to eat at Flix Brewhouse in Carmel?",
+"No. The Flix Mix lobby bar and cafe is open to anyone, seven days a week."
+],
+[
+"Does Flix Brewhouse make its own beer?",
+"Yes, beer is brewed on site."
+]
+],
+"live": "2027-01-11",
+"for": [
+"Date night with one parking spot",
+"Parents doing dinner and a movie in one shot"
 ]
 },
 "iu-health-primary-care-carmel": {
@@ -3112,6 +3560,42 @@
 "Trying Thai food for the first time"
 ]
 },
+"the-waterpark-carmel": {
+"h": "A surf machine, run by the parks department",
+"ben": [
+"Carmel is a long way from any ocean, so the city put in a FlowRider. That's the machine that shoots a sheet of water uphill so you can try to surf on it and mostly wipe out. It's at The Waterpark, along with slides and pools sorted by age.",
+"Carmel Clay Parks & Recreation runs it in summer only, attached to the west building of the Monon Community Center.",
+"One thing to plan around: pass holders and center members get in, and daily admission is sold as capacity allows. On a scorcher, allows is doing a lot of work in that sentence."
+],
+"skip": [
+"You just want a free spray of water ([West Park](west-park-carmel) has a splash pad)",
+"It's any month with a sweater in it"
+],
+"check": [
+"This year's opening date and hours, on the parks site",
+"Any height or age rules for the slides and FlowRider",
+"Be at the gate when it opens on hot weekends",
+"Sunscreen before the car, not after"
+],
+"heads": {
+"check": "The night before"
+},
+"faq": [
+[
+"Can you buy a day pass to The Waterpark in Carmel?",
+"Yes, daily admission is sold as capacity allows. Members and season pass holders also have access."
+],
+[
+"Which entrance do you use for The Waterpark?",
+"The west entrance to Central Park, off College Avenue."
+]
+],
+"live": "2027-01-11",
+"for": [
+"Mixed ages, toddler through teenager",
+"Families who'd use a season pass enough to matter"
+]
+},
 "community-internal-medicine-care-carmel": {
 "h": "Grown-ups only, with the imaging under the same roof",
 "ben": [
@@ -3247,6 +3731,62 @@
 "Tuesday night, nobody cooked",
 "Soup weather"
 ]
+},
+"hoosier-heights-carmel": {
+"h": "One day pass, shoes included, and you can leave for lunch",
+"ben": [
+"What stops most people from trying a climbing gym? Not owning anything, not knowing anything, and not wanting to look silly. Hoosier Heights takes care of the first two. A day pass includes rental shoes and basic instruction. The third one's on you.",
+"The pass is good all day, so you can climb until your forearms quit, go eat, and come back. That's a much better deal than paying by the hour to sit on a mat."
+],
+"st": [
+[
+"Ninja training space",
+"For the kid who already climbs the doorframes, there's an area built for that."
+],
+[
+"It's an Indiana outfit",
+"The company is a group of gyms based in the state. This one's down in the southwest corner of Carmel, by Mayflower Park."
+]
+],
+"glance": [
+[
+"Early day",
+"Wednesday, from 7am"
+],
+[
+"Weekends",
+"9am to 10pm"
+],
+[
+"Day pass includes",
+"Shoes and basic instruction"
+],
+[
+"Also",
+"Memberships, classes, youth programs"
+]
+],
+"know": [
+[
+"The waiver",
+"Everybody signs one or nobody climbs. Do it online at home, especially if you're bringing other people's children."
+],
+[
+"Quieter hours",
+"Weekday afternoons, generally."
+]
+],
+"faq": [
+[
+"Do beginners need their own gear at Hoosier Heights Carmel?",
+"No. Day passes come with rental shoes and basic instruction, and climbers of any level are welcome."
+],
+[
+"Is a Hoosier Heights day pass good for re-entry?",
+"Yes, you can leave and come back the same day."
+]
+],
+"live": "2027-01-11"
 },
 "priority-physicians-of-carmel": {
 "h": "You pay the doctor, not the insurance company",
@@ -3398,6 +3938,52 @@
 "Vegetarians on the west side"
 ]
 },
+"laser-flash": {
+"h": "Dark room, glowing vest, pizza after: the birthday formula still works",
+"ben": [
+"Somewhere between bounce houses and being too cool for everything, there's a window of years when laser tag is the best party on earth. Laser Flash is set up for that window. Big arena, several game modes, arcade in the lobby, pizza, party rooms.",
+"It works on coworkers too. You learn a lot about a manager by who they hide behind."
+],
+"glance": [
+[
+"Dark days",
+"Closed Monday, Tuesday, Wednesday"
+],
+[
+"Thursday and Friday",
+"4pm to 11pm"
+],
+[
+"Saturday",
+"1pm to 11pm"
+],
+[
+"Sunday",
+"1pm to 8pm"
+]
+],
+"check": [
+"Reserve the party room before you send invitations",
+"Ask about a minimum age or height",
+"Dark shirt, closed-toe shoes",
+"Set an arcade budget out loud, in the car"
+],
+"heads": {
+"glance": "It only runs four days a week",
+"check": "For the parent in charge"
+},
+"faq": [
+[
+"Does Laser Flash in Carmel do birthday parties?",
+"Yes, it has party rooms and serves pizza. Reserve ahead at (317) 571-1677."
+],
+[
+"What should you wear to play laser tag at Laser Flash?",
+"Dark clothing and closed-toe shoes."
+]
+],
+"live": "2027-01-11"
+},
 "peyton-manning-children-s-central-carmel-pediatrics": {
 "h": "Yes, that Peyton Manning",
 "ben": [
@@ -3543,6 +4129,51 @@
 "Office lunches"
 ]
 },
+"x-golf-carmel": {
+"h": "Do the math: one bay, six golfers, one hourly rate",
+"ben": [
+"X-Golf charges for the simulator, not the person. That changes everything about how you should book it. Two people on a Saturday night pay the top rate and split it in half. Six people before 4pm on a weekday get the low rate and split it six ways.",
+"It's indoor golf at Clay Terrace, on high-tech simulators, and it runs until midnight on Fridays and Saturdays. In an Indiana February that's about the only tee time worth having."
+],
+"st": [
+[
+"The membership travels",
+"It's valid in Carmel, Noblesville and Plainfield. Handy if your golf friends are scattered around the metro."
+]
+],
+"alt": [
+[
+"topgolf-fishers",
+"Louder, more of a party, clubs provided, real balls in the air"
+],
+[
+"brookshire-golf-club",
+"An actual course, with actual trees to hit"
+]
+],
+"pick": "Golf in January, split six ways",
+"skip": [
+"You're going solo on a Saturday and watching your wallet"
+],
+"heads": {
+"alt": "Three ways to play golf around here"
+},
+"faq": [
+[
+"How much does X-Golf Carmel cost?",
+"It's priced per simulator per hour, not per person. Rates are lower on weekdays before 4pm and highest on weekends. Check the website for current prices."
+],
+[
+"How many people can play in one X-Golf bay?",
+"Up to six."
+]
+],
+"live": "2027-01-11",
+"for": [
+"Winter golfers keeping a swing alive",
+"A group that can fill a bay"
+]
+},
 "riley-pediatric-primary-care-carmel": {
 "h": "Riley moved. Don't drive to the hospital.",
 "ben": [
@@ -3682,6 +4313,38 @@
 "Odd-hour eaters",
 "Late curry on a Friday"
 ]
+},
+"carmel-ice-skadium": {
+"h": "Yes, it's spelled Skadium. No, it's not the pretty outdoor one.",
+"ben": [
+"Visitors mix these up every winter, so let's sort it out. The rink with the Christmas lights is [The Ice at Carter Green](the-ice-at-carter-green), and it's seasonal. The Skadium is the indoor arena on 3rd Avenue SW, where the hockey players and figure skaters are.",
+"It has two full NHL-size sheets, 85 by 200 feet each, with seats for around 1,350 people. Leagues and tournaments fill a lot of the calendar, so don't just turn up with skates and a dream. Call and ask when the public skate is."
+],
+"know": [
+[
+"For spectators",
+"They keep it cold for the ice, not for you. Bring a blanket even in July."
+],
+[
+"Forgot something?",
+"There's a pro shop. Ask about sharpening when you call."
+],
+[
+"Long tournament day",
+"The snack bar is full service."
+]
+],
+"faq": [
+[
+"Is there indoor ice skating in Carmel, Indiana?",
+"Yes, the Carmel Ice Skadium at 1040 3rd Ave SW has two indoor rinks. Call (317) 844-8889 for the public skate schedule."
+],
+[
+"How big are the rinks at the Carmel Ice Skadium?",
+"Both are NHL size, 85 by 200 feet."
+]
+],
+"live": "2027-01-11"
 },
 "meridian-pediatrics": {
 "h": "Independent pediatricians on Old Meridian",
@@ -3828,6 +4491,51 @@
 "East siders tired of driving downtown"
 ]
 },
+"midtown-plaza-carmel": {
+"h": "Carmel's living room, and nobody charges you to sit down",
+"ben": [
+"A pool table, outdoors, in public, for free. I keep coming back to that. Midtown Plaza also has ping-pong, cornhole, swings, community tables and a giant screen for games and movie nights, and the price for all of it is zero.",
+"This used to be an industrial stretch. The city redid it, and now it's the spot on Monon Boulevard between Main Street and City Center where an evening can just sort of happen."
+],
+"st": [
+[
+"Feed yourself from next door",
+"Get something from one of the restaurants around the plaza and carry it to a table. No reservation, and the kids can run laps."
+],
+[
+"Big screen nights",
+"Movies and sports both show up on the plaza's website. Look before you go if that's the reason you're going."
+]
+],
+"skip": [
+"It's raining. There's no indoor version of this."
+],
+"check": [
+"Blanket or folding chair for movie night",
+"Park once, or ride in on the [Monon](monon-greenway-carmel)",
+"A few dollars for ice cream or a beer nearby"
+],
+"heads": {
+"st": "How to use it",
+"check": "Toss in the bag"
+},
+"faq": [
+[
+"What is there to do at Midtown Plaza in Carmel?",
+"Play pool, ping-pong or cornhole, use the swings, or watch games and movies on the outdoor screen. It's free and open to the public."
+],
+[
+"Where is Midtown Plaza?",
+"At 365 Monon Blvd, between the Arts & Design District and Carmel City Center, right along the Monon Greenway."
+]
+],
+"live": "2027-01-11",
+"for": [
+"A cheap date",
+"Kids with leftover energy at 7pm",
+"Groups that can't agree on a restaurant"
+]
+},
 "carmel-pediatrics": {
 "h": "A newborn class down the hall, and a number you can text",
 "ben": [
@@ -3967,6 +4675,59 @@
 "People who like to sweat a little",
 "Vegetarians who love paneer"
 ]
+},
+"brookshire-golf-club": {
+"h": "The city's own 18 holes, drawn up by a Carmel man in 1970",
+"ben": [
+"Carmel is a town with plenty of private golf. Brookshire is the one that belongs to everybody. The city owns it, anyone can book a tee time, and it was designed by William Diddel, a golf architect from right here in Carmel.",
+"Two things will shape your scorecard: mature trees and Cool Creek, which winds through most of the course. I'd pack extra balls and some humility."
+],
+"glance": [
+[
+"Built",
+"1970"
+],
+[
+"Architect",
+"William Diddel"
+],
+[
+"Holes",
+"18"
+],
+[
+"Owner",
+"City of Carmel"
+],
+[
+"Pro shop",
+"Daily, 7am to 7pm"
+]
+],
+"know": [
+[
+"Booking",
+"Online, or call the pro shop at (317) 846-7431."
+],
+[
+"Not a golfer?",
+"Iron & Ember, the renovated event venue in the clubhouse, is open all seasons and looks over the course. Worth a call for a reception or outing."
+]
+],
+"heads": {
+"glance": "The scorecard"
+},
+"faq": [
+[
+"Is Brookshire Golf Club open to the public?",
+"Yes. It's the City of Carmel's public golf course."
+],
+[
+"What is Iron & Ember at Brookshire?",
+"It's the all-season event venue inside the clubhouse, used for golf outings, receptions and similar gatherings."
+]
+],
+"live": "2027-01-11"
 },
 "ascension-st-vincent-carmel-walk-in-care": {
 "h": "For the sprain that waits until Sunday",
@@ -4114,6 +4875,65 @@
 "for": [
 "Dinner after an afternoon of galleries",
 "Early eaters, since 4pm is very un-Spanish of them"
+]
+},
+"renaissance-indianapolis-north-hotel": {
+"h": "The big one: 266 rooms, a club lounge and a free parking lot",
+"ben": [
+"Full service is the phrase to notice. Most hotels along Meridian give you a bed, a breakfast and a good night. The Renaissance has a restaurant, an indoor pool, a fitness center and a club lounge for guests who qualify, and it handles weddings and conferences under the same roof.",
+"Free self parking sounds like a small thing. Then you remember what a downtown Indianapolis hotel garage can do to a bill."
+],
+"glance": [
+[
+"Rooms",
+"266"
+],
+[
+"Brand",
+"Marriott"
+],
+[
+"Check-in / out",
+"4pm / 11am"
+],
+[
+"Pool",
+"Indoor"
+],
+[
+"Pets",
+"Not allowed"
+]
+],
+"skip": [
+"The dog is coming. [Home2 Suites](home2-suites-by-hilton-carmel-indianapolis) takes pets for a fee.",
+"You plan to cook"
+],
+"alt": [
+[
+"drury-plaza-hotel-indianapolis-carmel",
+"Down at I-465, better if you're splitting time with Indianapolis"
+],
+[
+"hilton-garden-inn-indianapolis-carmel",
+"Smaller, 110 rooms, closer to Main Street"
+]
+],
+"pick": "Full service with a lounge and restaurant",
+"faq": [
+[
+"Is parking free at the Renaissance Indianapolis North?",
+"Yes, self parking is free."
+],
+[
+"Does the Renaissance in Carmel allow dogs?",
+"No, pets are not allowed at this hotel."
+]
+],
+"live": "2027-01-12",
+"for": [
+"Conference people who'd like to stay in one building",
+"Wedding blocks"
 ]
 },
 "riverview-health-er-and-urgent-care-carmel": {
@@ -4277,6 +5097,46 @@
 "Late lunches"
 ]
 },
+"hyatt-place-indianapolis-carmel": {
+"h": "Where I'd point somebody with a wedding at the Ritz Charles",
+"ben": [
+"Got an invitation with Ritz Charles printed on it? Start your hotel search here. Hyatt itself lists the venue among the places close by, along with the Arts & Design District and Peace Water Winery.",
+"It's a select-service hotel on Illinois Street, just west of U.S. 31. Translation: fewer extras than a big full-service place, quick highway access, and a bed close to the party."
+],
+"know": [
+[
+"Points",
+"World of Hyatt members should book direct so the stay counts."
+],
+[
+"Morning after",
+"Breakfast details change by rate and brand policy. Ask what your booking includes."
+],
+[
+"Free evening",
+"The shops on Main are a short drive east, and so is a glass of something at [Peace Water](peace-water-winery-carmel)."
+]
+],
+"check": [
+"Ask the couple about a room block first",
+"Ask about a shuttle, or plan your ride",
+"Compare the member rate"
+],
+"heads": {
+"check": "Wedding guest homework"
+},
+"faq": [
+[
+"What hotel is close to the Ritz Charles in Carmel?",
+"Hyatt Place on Illinois Street is one. Hyatt names the Ritz Charles among its nearby attractions."
+],
+[
+"Is Hyatt Place Carmel near the highway?",
+"Yes, it's just west of U.S. 31."
+]
+],
+"live": "2027-01-12"
+},
 "community-gohealth-urgent-care-carmel": {
 "h": "Urgent care between Naf Naf and Sauce on the Side",
 "ben": [
@@ -4424,6 +5284,55 @@
 "A quick solo lunch at the noodle end of the menu"
 ]
 },
+"hilton-garden-inn-indianapolis-carmel": {
+"h": "Hot breakfast, a fire pit, and 15 minutes to the ball fields",
+"ben": [
+"Tournament parents, this one reads like it was designed for you. It's about 15 minutes to Grand Park in Westfield. There's a refrigerator and a microwave in the room for the cooler stuff, and a heated indoor pool for the kid who somehow still has energy.",
+"And when they finally crash, there's a patio with a fire pit and a full bar. Somebody in the planning meeting had children."
+],
+"st": [
+[
+"Breakfast is cooked to order",
+"Not a waffle machine and a prayer. Ask whether it's included in your rate, because that varies."
+],
+[
+"Two whirlpool suites",
+"Out of 110 rooms, two. If you're here for an anniversary and not a doubleheader, call about those."
+]
+],
+"glance": [
+[
+"Size",
+"110 rooms"
+],
+[
+"Check-in",
+"3pm"
+],
+[
+"Check-out",
+"11am"
+],
+[
+"Updated",
+"Hilton lists it as recently renovated"
+]
+],
+"heads": {
+"st": "Two details I'd use"
+},
+"faq": [
+[
+"How far is the Hilton Garden Inn Carmel from Grand Park?",
+"About 15 minutes by car."
+],
+[
+"Do rooms at the Hilton Garden Inn Carmel have a fridge?",
+"Yes, rooms include a refrigerator and a microwave."
+]
+],
+"live": "2027-01-12"
+},
 "franciscan-expresscare-carmel": {
 "h": "A weekday walk-in clinic at 106th and Illinois",
 "ben": [
@@ -4559,6 +5468,72 @@
 "Cold days",
 "Teenagers, who can apparently eat ramen twice daily"
 ]
+},
+"home2-suites-by-hilton-carmel-indianapolis": {
+"h": "Bring the dog, the car charger and a week of groceries",
+"ben": [
+"Some hotels are for a night. This is for when the house closing got pushed back, or the job runs three weeks, or the kitchen remodel ate your kitchen. Every suite has a full one, and there's laundry on site.",
+"Breakfast, parking and Wi-Fi are all free. On a long stay, those three are what quietly wreck a budget, so add them up when you compare rates."
+],
+"glance": [
+[
+"Pet fee",
+"$75"
+],
+[
+"Kitchen",
+"Full, in every suite"
+],
+[
+"Pool",
+"Indoor, saline"
+],
+[
+"EV charging",
+"Yes"
+],
+[
+"Breakfast",
+"Free, daily"
+]
+],
+"st": [
+[
+"Saltwater pool",
+"The indoor pool is saline, which plenty of swimmers find easier on the eyes."
+],
+[
+"Discounts worth asking about",
+"AAA, AARP and military."
+]
+],
+"alt": [
+[
+"homewood-suites-by-hilton-indianapolis-carmel",
+"Also has kitchens, plus weeknight socials and a grocery service"
+],
+[
+"renaissance-indianapolis-north-hotel",
+"No pets, but a restaurant and club lounge"
+]
+],
+"pick": "Long stays with a pet",
+"check": [
+"Is the pet fee per stay or per night?",
+"Any weekly or monthly rate?",
+"Pet size or breed limits"
+],
+"faq": [
+[
+"Is Home2 Suites in Carmel pet friendly?",
+"Yes, with a $75 fee. Ask how it applies to longer stays."
+],
+[
+"Does Home2 Suites Carmel have EV charging?",
+"Yes, along with free guest parking."
+]
+],
+"live": "2027-01-12"
 },
 "iu-health-north-hospital": {
 "h": "What to know before you need IU Health North",
@@ -4714,6 +5689,48 @@
 "Sushi on a budget"
 ]
 },
+"homewood-suites-by-hilton-indianapolis-carmel": {
+"h": "They'll do your grocery shopping, which beats a mint on the pillow",
+"ben": [
+"You hand over a list, they stock your kitchen. Homewood Suites has a grocery shopping service, and after a day of travel I'd take that over just about any hotel perk going.",
+"The kitchen is a serious one, too: full-size fridge, two-burner stove, microwave, dishwasher. The living area is separate, so one person can sleep while another watches the end of the game."
+],
+"know": [
+[
+"Getting in",
+"The address says Meridian. The entrance is off Pennsylvania Street, south of 116th. Ignore your first instinct to turn."
+],
+[
+"Monday to Thursday",
+"There's an evening social. Solo work travelers, that's a way to not eat crackers in bed."
+],
+[
+"Outside space",
+"Some suites have a patio or balcony. You have to ask."
+]
+],
+"skip": [
+"You're in at 11pm and out at 6am. You'd never use the kitchen."
+],
+"heads": {
+"know": "Things the booking page won't shout about"
+},
+"faq": [
+[
+"Do Homewood Suites rooms in Carmel have a stove?",
+"Yes, a two-burner stove, along with a full-size refrigerator, microwave and dishwasher."
+],
+[
+"Is breakfast included at Homewood Suites Carmel?",
+"Yes, a hot breakfast is included every morning."
+]
+],
+"live": "2027-01-12",
+"for": [
+"Relocations and project work",
+"Families who need a door between bedtime and everyone else"
+]
+},
 "ascension-st-vincent-carmel": {
 "h": "Find your entrance number first",
 "ben": [
@@ -4853,6 +5870,43 @@
 "for": [
 "Sake beginners",
 "A bite before something at Carter Green"
+]
+},
+"drury-plaza-hotel-indianapolis-carmel": {
+"h": "Named for two cities, parked right on the line between them",
+"ben": [
+"Your GPS will say Indianapolis. The hotel name says Carmel. Both are fair: Drury Plaza stands where North Meridian crosses I-465, with an Indy mailing address, and the county tourism bureau still lists it with the Carmel hotels.",
+"That in-between spot is the reason to book it. Downtown Indianapolis is roughly 12 miles one way, downtown Carmel is 10 to 15 minutes the other, and the interstate loop is right there for everything else."
+],
+"skip": [
+"You picture walking to dinner on Main Street. From here you're driving."
+],
+"alt": [
+[
+"hyatt-place-indianapolis-carmel",
+"Closer in, and near the Ritz Charles"
+],
+[
+"renaissance-indianapolis-north-hotel",
+"Full service, with a restaurant and club lounge on site"
+]
+],
+"pick": "Half Indy, half Carmel, all highway",
+"faq": [
+[
+"Is the Drury Plaza Carmel actually in Carmel?",
+"It has an Indianapolis mailing address, 9625 N Meridian St, and sits at the Carmel line."
+],
+[
+"How far is Drury Plaza Carmel from downtown Indianapolis?",
+"About 12 miles."
+]
+],
+"live": "2027-01-12",
+"for": [
+"Trips with one day in each city",
+"Meetings at Carmel Gateway",
+"Teams and reunions needing a room block"
 ]
 },
 "ascension-st-vincent-carmel-ob-gyns": {
@@ -5004,6 +6058,68 @@
 "A birthday for twelve in the private room"
 ]
 },
+"west-park-carmel": {
+"h": "Splash pad in July, sled hill in January, same parking lot",
+"ben": [
+"Most parks have a season. West Park has two good ones. In summer it's the splash pad. After a snow it's the hill. In between you've got a playground, fishing and better than two miles of trail, spread over about 120 acres on the west side.",
+"It opened in 2002 and got a major renovation that wrapped up in 2022, paid for through the Clay Township Impact Program. So if your picture of it is ten years old, throw that picture out."
+],
+"glance": [
+[
+"Size",
+"About 120 acres"
+],
+[
+"Splash pad",
+"Memorial Day to September 30, 9am to 8pm"
+],
+[
+"Restrooms",
+"Open all year"
+],
+[
+"Shelters",
+"With electricity, reservable"
+]
+],
+"st": [
+[
+"Year-round bathrooms",
+"Ask any parent of a potty-training kid how rare and beautiful that is."
+],
+[
+"A birthday party that isn't a bounce house",
+"Shelter with power for the crockpot, grill, playground, water. Reserve it through the parks department."
+]
+],
+"check": [
+"Towels and a dry shirt",
+"Water shoes",
+"In winter: sleds, and spare mittens"
+],
+"alt": [
+[
+"lawrence-w-inlow-park",
+"East-side splash pad, with pickleball and disc golf"
+],
+[
+"coxhall-gardens",
+"West-side too, with bell towers and formal gardens"
+]
+],
+"pick": "Biggest all-seasons family park",
+"faq": [
+[
+"When is the West Park splash pad open?",
+"From Memorial Day through September 30, 9am to 8pm."
+],
+[
+"Can you go sledding at West Park in Carmel?",
+"Yes, it's a popular sledding spot after a snowfall."
+]
+],
+"live": "2027-01-12"
+},
 "iu-health-obstetrics-and-gynecology-carmel": {
 "h": "From a first teen visit to menopause",
 "ben": [
@@ -5140,6 +6256,48 @@
 "Halal diners",
 "Takeout for a picnic on the Monon"
 ]
+},
+"flowing-well-park": {
+"h": "People drive here from all over to fill jugs with water",
+"ben": [
+"An artesian well pushes water up on its own. No pump, just pressure in the ground. Carmel has one on East 116th Street, and folks turn up with armloads of jugs to take it home.",
+"Around the well is a wooded 17 acres with soft trails along Cool Creek. The parks department says it has a national park feel. That's their line, but I like the ambition.",
+"It was also the first. Carmel Clay Parks & Recreation opened it in 1994, before any of the splash pads and surf machines."
+],
+"know": [
+[
+"Parking",
+"Small lot. Weekdays are easier."
+],
+[
+"Your shoes",
+"Trails are soft surface, which after rain is a polite word for mud. There's a foot wash station in season."
+],
+[
+"About the water",
+"Curious how it's tested, or what's in it? Ask the parks department at (317) 848-7275."
+]
+],
+"check": [
+"Clean jugs with lids",
+"Something to keep them from rolling around the trunk",
+"A fishing rod, if that's your thing"
+],
+"heads": {
+"check": "Trunk list",
+"know": "The practical side of a free well"
+},
+"faq": [
+[
+"Can you fill water jugs at Flowing Well Park?",
+"Yes, that's what it's known for. Bring your own containers."
+],
+[
+"When did Flowing Well Park open?",
+"In 1994, as the first public park run by Carmel Clay Parks & Recreation."
+]
+],
+"live": "2027-01-12"
 },
 "ob-gyn-of-indiana-carmel": {
 "h": "On the St. Vincent campus, but not St. Vincent",
@@ -5283,6 +6441,37 @@
 "for": [
 "Vegans with non-vegan friends",
 "Lunch between galleries"
+]
+},
+"founders-park-carmel": {
+"h": "Saturday soccer on one side, a fishing pond on the other",
+"ben": [
+"On a weekend morning in season, expect shin guards. Founders Park has open sports fields at 116th and Hazel Dell, and youth soccer uses them. If you've got a player, you already know this park. If you don't, come on a weekday and have the pond to think by.",
+"The rest is good basic park: playground, big picnic shelter, paved paths and softer ones, around 37 acres in all."
+],
+"skip": [
+"You want river views. [River Heritage Park](river-heritage-park) is the one for that."
+],
+"know": [
+[
+"Restrooms",
+"Head for the Wilfong Pavilion."
+]
+],
+"faq": [
+[
+"Is there fishing at Founders Park in Carmel?",
+"Yes, there's a fishing pond. Check Indiana's license rules before you cast."
+],
+[
+"Where are the bathrooms at Founders Park?",
+"At the Wilfong Pavilion, inside the park."
+]
+],
+"live": "2027-01-12",
+"for": [
+"A sibling who needs a playground during somebody else's game",
+"Easy stroller loops on the paved trail"
 ]
 },
 "forefront-dermatology-carmel": {
@@ -5431,6 +6620,66 @@
 "Tables split between grill and pasta"
 ]
 },
+"river-heritage-park": {
+"h": "The park that actually looks at the river",
+"ben": [
+"Carmel spends a lot of energy on roundabouts and statues. Out on River Road there's a quieter idea: 40 acres beside the White River with overlooks built so you can stand there and watch it go by.",
+"The trails are paved or solid surface. That means strollers, wheelchairs and anyone with a bad knee can get out by the water, which isn't a given at a river park."
+],
+"st": [
+[
+"An amphitheater",
+"Not every neighborhood park has one. Check the parks calendar to see if anything's on."
+],
+[
+"Birds",
+"River corridors pull them in. Bring binoculars and go early."
+]
+],
+"glance": [
+[
+"Acres",
+"40"
+],
+[
+"Water",
+"White River overlooks, fishing access"
+],
+[
+"Trail surface",
+"Paved and solid"
+],
+[
+"Shade for lunch",
+"Picnic shelter"
+]
+],
+"alt": [
+[
+"hazel-landing-park",
+"Get on the river: canoe launch, disc golf, a bridge to Fishers"
+],
+[
+"flowing-well-park",
+"Creek and woods, softer trails"
+]
+],
+"pick": "Easiest path to a river view",
+"heads": {
+"alt": "Other parks with water"
+},
+"faq": [
+[
+"Is River Heritage Park stroller friendly?",
+"Yes, it has paved and solid surface trails that suit strollers and wheelchairs."
+],
+[
+"Can you see the White River from River Heritage Park?",
+"Yes, the park has river overlooks."
+]
+],
+"live": "2027-01-12"
+},
 "dermatology-inc-carmel": {
 "h": "One phone number, ten offices, so say \"Lakefront\"",
 "ben": [
@@ -5576,6 +6825,56 @@
 "Late dinner after a show"
 ]
 },
+"hazel-landing-park": {
+"h": "Launch a canoe, lose a disc, walk to Fishers",
+"ben": [
+"Three hobbies, one parking lot. Hazel Landing has a canoe launch on the White River, a full 18-hole disc golf course, and a newer bridge that puts you in Heritage Park over in Fishers.",
+"The river giveth and the river taketh away. This is floodplain, so parts of the park close after high water. The closure notices go on its web page, and I'd make a habit of looking."
+],
+"st": [
+[
+"Two cities, one walk",
+"The bridge makes a real route for running or biking between Carmel and Fishers."
+],
+[
+"A full 18",
+"The course at [Inlow Park](lawrence-w-inlow-park) is nine holes. This is the long one."
+]
+],
+"check": [
+"Look up flood closures",
+"Discs, including one you don't mind donating to the river",
+"Life jackets",
+"A plan for where you'll take the canoe out"
+],
+"skip": [
+"It poured for the last three days",
+"You came for a playground or splash pad"
+],
+"heads": {
+"fit": "Your kind of park if you're one of these"
+},
+"faq": [
+[
+"Does Hazel Landing Park flood?",
+"Yes, it's in the White River floodplain and sections can close after high water. Check the park's web page first."
+],
+[
+"Can you walk from Carmel to Fishers at Hazel Landing?",
+"Yes, a bridge over the White River connects it to Heritage Park in Fishers."
+],
+[
+"How many holes is the disc golf course at Hazel Landing?",
+"Eighteen."
+]
+],
+"live": "2027-01-12",
+"for": [
+"Paddlers",
+"Disc golfers who want a full round",
+"Cyclists looking for a new loop"
+]
+},
 "iu-health-dermatology-carmel": {
 "h": "Skin checks and CoolSculpting, same suite",
 "ben": [
@@ -5717,6 +7016,47 @@
 "Soccer teams, more or less",
 "Parents with zero energy"
 ]
+},
+"lawrence-w-inlow-park": {
+"h": "Sixteen acres with something for the kid who hates playgrounds",
+"ben": [
+"Got one child who wants swings, one who wants water and one who wants neither? Inlow is small for a community park, and they still fit in a playground, a splash pad, pickleball courts and nine holes of disc golf.",
+"Nine holes is the right dose, too. It's enough to feel like you played something, and short enough to finish before anyone asks for a snack. Okay, before the second time they ask."
+],
+"glance": [
+[
+"Disc golf",
+"9 holes"
+],
+[
+"Courts",
+"Pickleball"
+],
+[
+"Splash pad",
+"Summer season only"
+],
+[
+"Picnic setup",
+"Shelters, grills, restrooms, drinking fountain"
+]
+],
+"check": [
+"Paddles and balls",
+"A couple of discs",
+"Swimsuits in summer, and call about dates if it's early or late in the season"
+],
+"faq": [
+[
+"Is the disc golf course at Inlow Park good for beginners?",
+"Yes, it's nine holes, which suits kids and people learning."
+],
+[
+"Does Lawrence W. Inlow Park have pickleball?",
+"Yes, along with a playground, a seasonal splash pad and soft surface trails."
+]
+],
+"live": "2027-01-12"
 },
 "loman-eye-care": {
 "h": "Midtown's eye doctor since 1992, open late on Wednesday",
@@ -5862,6 +7202,49 @@
 "Vegans outnumbered by carnivores"
 ]
 },
+"meadowlark-park": {
+"h": "The park you can reach without ever starting the car",
+"ben": [
+"Meadowlark touches the Monon Greenway, and that changes how I'd use it. Ride in, shoot baskets, let the kids loose on the playground, then roll a short way south to Main Street for lunch. The car never leaves the driveway.",
+"There's a pond for fishing, plus pickleball and basketball courts, on about 18.5 acres north of the Arts & Design District."
+],
+"know": [
+[
+"Two wheels",
+"Bike racks are on site. Bring a lock."
+],
+[
+"Lunch",
+"[Bub's](bubs-burgers-and-ice-cream) is beside the Monon as well, and a bike ride is a fair excuse for a milkshake."
+],
+[
+"Staying put",
+"Grills and picnic shelters, if you'd rather cook."
+]
+],
+"alt": [
+[
+"midtown-plaza-carmel",
+"Also on the Monon, more ping-pong and restaurants than grass"
+],
+[
+"central-park-carmel",
+"Far bigger at 159 acres, with a skatepark and lagoon"
+]
+],
+"pick": "Courts and a pond off the Monon",
+"faq": [
+[
+"Can you get to Meadowlark Park from the Monon?",
+"Yes, the park sits next to the Monon Greenway."
+],
+[
+"Does Meadowlark Park have basketball courts?",
+"It has a basketball court, pickleball courts, a playground and a fishing pond."
+]
+],
+"live": "2027-01-12"
+},
 "revolutioneyes-carmel": {
 "h": "Seven in the morning, or Saturday. Take your pick.",
 "ben": [
@@ -6005,6 +7388,52 @@
 "People who remember Cancun"
 ]
 },
+"central-dog-park": {
+"h": "Twelve acres off leash, but your dog needs a membership first",
+"ben": [
+"Don't load up the dog and drive over on a whim. Central Dog Park is members only. You need a Bark Park membership from Carmel Clay Parks, and it's much better to learn that here than at the gate with a whining Lab.",
+"Once you're in, it's a lot of room: about 12 acres, open all year, with an area for everyone and a separate one for small dogs. That second area is for shy dogs, too. Nobody has to prove anything."
+],
+"glance": [
+[
+"Access",
+"Bark Park membership"
+],
+[
+"Hours",
+"5am to 9pm daily"
+],
+[
+"Except",
+"Monday, when it opens at 10am after maintenance"
+],
+[
+"On site",
+"Shelter, restrooms, seasonal drinking fountain"
+]
+],
+"check": [
+"Ask which vaccination records they want",
+"Ask the price, and whether a second dog costs more",
+"Water from home in winter, since the fountain is seasonal",
+"Bags"
+],
+"heads": {
+"check": "Sort out before the first trip",
+"glance": "House rules"
+},
+"faq": [
+[
+"Do you need a membership for Central Dog Park in Carmel?",
+"Yes, a Bark Park membership from Carmel Clay Parks & Recreation is required."
+],
+[
+"Why is the Carmel dog park closed Monday mornings?",
+"For maintenance. It reopens at 10am."
+]
+],
+"live": "2027-01-12"
+},
 "carmel-eyecare": {
 "h": "Urgent eye problems, and a name you might not recognize",
 "ben": [
@@ -6143,6 +7572,44 @@
 "for": [
 "Shrimp people",
 "A table where someone wants queso and only queso"
+]
+},
+"cool-creek-park-and-nature-center": {
+"h": "Carmel address, Westfield side of the street, run by the county",
+"ben": [
+"Who owns this park? Not Carmel. Cool Creek belongs to Hamilton County, and it's just over 146th Street, even though the mail says Carmel. It matters for one reason: when you're looking for programs, the city parks site won't list them. Use the county's calendar.",
+"Now the good part. Wooded trails on the creek, a nature play area for climbing around on, and a nature center with exhibits for when it's too cold or someone's had enough outside."
+],
+"st": [
+[
+"The building keeps shorter hours",
+"Park: dawn to dusk. Nature Center: 10am to 5pm Monday through Saturday, 1pm to 5pm on Sunday. Show up at 9am with a toddler and you'll be doing trees first."
+],
+[
+"Free family programs",
+"The county runs seasonal events here. Look those up before you pay for a camp."
+]
+],
+"skip": [
+"White sneakers after a rain"
+],
+"heads": {
+"st": "Plan around these"
+},
+"faq": [
+[
+"Is Cool Creek Park in Carmel or Westfield?",
+"It has a Carmel mailing address but sits just north of 146th Street on the Westfield side. Hamilton County runs it."
+],
+[
+"What time does the Cool Creek Nature Center open?",
+"10am Monday through Saturday and 1pm on Sunday."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Preschoolers and grandparents together",
+"Anyone who'd rather hear leaves than a playground"
 ]
 },
 "little-eyes-pediatric-eye-care-carmel": {
@@ -6290,6 +7757,80 @@
 "Mondays, when the sushi place next door is closed"
 ]
 },
+"museum-of-miniature-houses": {
+"h": "There's a tiny copy of the museum inside the museum",
+"ben": [
+"I want that to go on forever, a smaller one inside the small one. It's among 80-plus miniature houses and scenes here, and it's the first thing I'd send a kid to find.",
+"Dollhouses may not sound like your thing. Think of it as craftsmanship at a silly scale. Imagine building a chair the size of your thumbnail, then deciding it needs a cushion.",
+"The shop is free to enter, and the museum says it's one of the few in-person miniature shops left in the country. Beginners can buy a kit. Serious collectors can get in trouble."
+],
+"glance": [
+[
+"Admission",
+"$10"
+],
+[
+"Reduced price",
+"Seniors, military, ages 3 to 9"
+],
+[
+"Open",
+"Wednesday through Sunday"
+],
+[
+"Shortest day",
+"Sunday, 1pm to 4pm"
+]
+],
+"know": [
+[
+"Park behind it",
+"Free, off 1st Avenue SE. On Main Street that's gold."
+],
+[
+"Under 15",
+"Kids need an adult with them."
+]
+],
+"check": [
+"Give each kid three tiny things to spot",
+"Hands in pockets",
+"Leave time for the shop"
+],
+"skip": [
+"Your toddler is in a grabbing phase"
+],
+"alt": [
+[
+"carmel-clay-history-museum",
+"Carmel's real-size past, a few blocks away"
+],
+[
+"carmel-arts-council-childrens-art-gallery",
+"Another tiny thing on Main Street, and quicker"
+]
+],
+"pick": "Eighty small houses and a rare shop",
+"heads": {
+"check": "A game plan with kids"
+},
+"faq": [
+[
+"How much is the Museum of Miniature Houses in Carmel?",
+"General admission is $10, with lower prices for seniors, military and children ages 3 to 9."
+],
+[
+"Can you visit the museum shop without paying admission?",
+"Yes, the Museum Shop is free to enter."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Rainy afternoons",
+"Model builders and crafters",
+"Grandparent outings"
+]
+},
 "indiana-eye-doctors-carmel": {
 "h": "Lost a contact? Look for a same-day slot here",
 "ben": [
@@ -6433,6 +7974,44 @@
 "Northeast side families",
 "Planners"
 ]
+},
+"carmel-clay-history-museum": {
+"h": "Before the roundabouts, there were Quakers",
+"ben": [
+"Carmel looks so new that you could believe it arrived on a truck. It didn't. The historical society's museum starts with the Quaker families, works through what a school day was like generations ago, and gets to the local athletes people still bring up.",
+"If you moved here in the last five years, which describes a lot of neighbors, this is a quick way to find out what you moved into."
+],
+"know": [
+[
+"On the trail",
+"The Monon runs right past the door. Pair it with a bike ride."
+],
+[
+"By car",
+"Street spots, or the garage at First Street SW and Third Avenue SW."
+],
+[
+"Days off",
+"Monday and Tuesday."
+]
+],
+"st": [
+[
+"Programs, not just cases",
+"The society puts on events during the year. A talk can be better than a display, so check what's coming."
+]
+],
+"faq": [
+[
+"Who runs the Carmel Clay History Museum?",
+"The Carmel Clay Historical Society."
+],
+[
+"What can you see at the Carmel Clay History Museum?",
+"Exhibits on the area's Quaker heritage, early school life and well-known local athletes."
+]
+],
+"live": "2027-01-13"
 },
 "northside-ent-carmel": {
 "h": "Ears, noses and throats since 1977",
@@ -6589,6 +8168,74 @@
 "Anyone who's just back from Italy and won't stop talking about it"
 ]
 },
+"cca-gallery": {
+"h": "The person at the desk probably painted something on the wall",
+"ben": [
+"Most galleries have a salesperson. CCA has an artist. It's a co-op owned by its members, and one of the exhibiting artists is always on duty. So go ahead and ask how that glaze happened. You're asking someone who'd know.",
+"They founded it in 1978 and call it the oldest gallery of its kind in Indiana. It's been on Main since 2014, with more than 35 Central Indiana artists in the mix."
+],
+"st": [
+[
+"It isn't all paintings",
+"Glass, wood, leather, fiber, ceramics, jewelry, photography and prints, too. That's good news for anyone without wall space."
+],
+[
+"Gifts that aren't from a warehouse",
+"The smaller pieces are where I'd look for a present."
+]
+],
+"glance": [
+[
+"Ownership",
+"Artist co-op"
+],
+[
+"Since",
+"1978"
+],
+[
+"Artists",
+"35 and up"
+],
+[
+"Open",
+"All seven days"
+],
+[
+"Until 8pm",
+"Thursday, Friday, Saturday"
+]
+],
+"alt": [
+[
+"art-on-main-gallery-and-gifts",
+"Same building, artist-run, good for commissions"
+],
+[
+"indiana-artisan-gifts-and-gallery",
+"Juried Indiana makers, plus wine and candy"
+],
+[
+"soori-gallery",
+"Bronze and acrylic sculpture by bigger names"
+]
+],
+"pick": "Talk to the artist who made it",
+"heads": {
+"alt": "More galleries within a short stroll"
+},
+"faq": [
+[
+"What does CCA Gallery stand for?",
+"Center for Creative Arts."
+],
+[
+"Is CCA Gallery open on Sundays?",
+"Yes, from noon to 6pm."
+]
+],
+"live": "2027-01-13"
+},
 "ascension-st-vincent-carmel-center-for-ent-and-allergy": {
 "h": "Dizzy, stuffed up or sneezing: Ascension's ENT team in building A",
 "ben": [
@@ -6738,6 +8385,40 @@
 "Sweet and savory on the same table"
 ]
 },
+"art-on-main-gallery-and-gifts": {
+"h": "Measure the empty wall, then go talk to an artist",
+"ben": [
+"You know that space over the couch where nothing you order ever fits? Several of the artists at Art on Main take commissions, for homes and for businesses. Bring the measurements and a photo of the room and start a conversation.",
+"If you're only looking, there's traditional, contemporary and abstract work, in two and three dimensions, plus digital photography."
+],
+"check": [
+"Who owns the sketch if I change my mind?",
+"How much is the deposit, and when is the rest due?",
+"How long will it take?",
+"Can I see a piece in progress?"
+],
+"heads": {
+"check": "Worth asking before a commission",
+"know": "Getting there"
+},
+"know": [
+[
+"Hours",
+"Not posted in what I have. Call (317) 564-4115 first."
+],
+[
+"Same building",
+"[CCA Gallery](cca-gallery) and [Silver in the City](silver-in-the-city-carmel) are also at 111 W Main, so one parking spot covers a lot."
+]
+],
+"faq": [
+[
+"Can you commission custom art at Art on Main in Carmel?",
+"Yes, several of the exhibiting artists accept commissions for homes and businesses."
+]
+],
+"live": "2027-01-13"
+},
 "ascension-st-vincent-carmel-ear-nose-and-throat": {
 "h": "The Ascension ENT on Old Meridian, not the other one",
 "ben": [
@@ -6882,6 +8563,46 @@
 "for": [
 "Early risers",
 "Weekend brunchers who plan"
+]
+},
+"soori-gallery": {
+"h": "Come for the sculpture, and walk all the way around it",
+"ben": [
+"Painting gets most of the wall space in this district. Soori is where I'd go for bronze, and for acrylic sculpture, which is the clear kind that changes as you move.",
+"The names are ones collectors will recognize: Frederick Hart, Michael Wilkinson, Erte, Martin Eichinger, Jerry Joslin. There's also work by the miniature painter M. Farshchian, which is about as far from a bronze as you can get.",
+"You can be a beginner here. Ask what an edition number means. It's a real question, and the answer affects the price."
+],
+"know": [
+[
+"Call first",
+"Hours vary. The district's own directory says to phone or check the website. (317) 843-2787."
+]
+],
+"skip": [
+"You want a $30 present today. [This gift shop](silver-in-the-city-carmel) has you covered."
+],
+"check": [
+"Is this piece part of an edition, and how large?",
+"Does it come with paperwork?",
+"Can it live outdoors?"
+],
+"heads": {
+"check": "If you're thinking of buying"
+},
+"faq": [
+[
+"What kind of art does Soori Gallery sell?",
+"Paintings plus bronze and acrylic sculpture by American and international artists."
+],
+[
+"Which sculptors does Soori Gallery show?",
+"Michael Wilkinson, Frederick Hart, Jerry Joslin, Erte and Martin Eichinger are among them."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Collectors, or people wondering how you become one",
+"Anyone who finds flat art a bit flat"
 ]
 },
 "forte-sports-medicine-and-orthopedics-carmel": {
@@ -7036,6 +8757,38 @@
 "Coworkers after work",
 "The indecisive group text"
 ]
+},
+"kuaba-gallery": {
+"h": "Local artists hung beside names from a lot farther away",
+"ben": [
+"Kuaba's angle is range. It's a contemporary gallery where established local artists share the walls with internationally known ones, so you might compare somebody from across town with somebody from across an ocean in the same five minutes.",
+"My advice is to ask for the stories. Paintings and sculpture both get better once you know who made them and where they were standing at the time."
+],
+"glance": [
+[
+"Focus",
+"Contemporary"
+],
+[
+"Work",
+"Paintings and sculpture"
+],
+[
+"End of Main",
+"West, a short walk from the Monon"
+]
+],
+"faq": [
+[
+"Do I need an appointment at Kuaba Gallery?",
+"Hours aren't posted here, so call (317) 955-8405 before making the trip."
+],
+[
+"What does Kuaba Gallery show?",
+"Contemporary paintings and sculptures by local and international artists."
+]
+],
+"live": "2027-01-13"
 },
 "indiana-spine-group-carmel": {
 "h": "Spine surgeons, and the doctors who try other things first",
@@ -7194,6 +8947,36 @@
 "Couples with a babysitter on the clock"
 ]
 },
+"carmel-arts-council-childrens-art-gallery": {
+"h": "Six hours a week, and every artist has homework",
+"ben": [
+"It bills itself as the World's Smallest Children's Art Gallery, and it keeps the world's smallest schedule to match: 4pm to 6pm Friday and Saturday, 2pm to 4pm Sunday. Blink and it's Monday.",
+"Work on the walls comes from kindergartners up through high school. Picture being seven and seeing your drawing in a real gallery on Main Street. That's the whole case for the place, and it's a good one."
+],
+"check": [
+"Look at the Arts Council site for current hours",
+"Ask in summer about special events",
+"Ask your school's art teacher how work gets picked"
+],
+"heads": {
+"check": "Especially if yours is the artist"
+},
+"faq": [
+[
+"When is the Children's Art Gallery in Carmel open?",
+"Friday and Saturday 4pm to 6pm, and Sunday 2pm to 4pm. Check the Carmel Arts Council website before going."
+],
+[
+"Whose art is in the World's Smallest Children's Art Gallery?",
+"Students from kindergarten through high school."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Kids who draw on everything",
+"The ten minutes before a dinner reservation"
+]
+},
 "orthoindy-at-ascension-st-vincent-carmel": {
 "h": "OrthoIndy, by way of Entrance 4",
 "ben": [
@@ -7334,6 +9117,44 @@
 "Night owls",
 "A group that's half sushi, half steak"
 ]
+},
+"art-studio-of-carmel": {
+"h": "Art teachers with actual teaching licenses",
+"ben": [
+"Being good at painting and being good at teaching painting are two separate skills. Art Studio of Carmel leans on the second. Its classes are led by professional, licensed art educators, and the studio describes them as affordable and open to all ages.",
+"So I'd think of this as lessons, not a party. You sign up, you learn something, you come back a little better."
+],
+"check": [
+"What's the class size?",
+"Are supplies in the price?",
+"Does each session build on the last one, or can we drop in?",
+"What's offered for adults?"
+],
+"heads": {
+"check": "Ask before you enroll"
+},
+"alt": [
+[
+"cca-gallery",
+"See finished work and talk with a working artist"
+],
+[
+"carmel-arts-council-childrens-art-gallery",
+"Show a young artist what other students made"
+]
+],
+"pick": "Structured lessons for any age",
+"faq": [
+[
+"Does Art Studio of Carmel teach adults?",
+"The studio says its classes are for all ages. Check the schedule for current adult sessions."
+],
+[
+"Who teaches at Art Studio of Carmel?",
+"Professional and licensed art educators."
+]
+],
+"live": "2027-01-13"
 },
 "athletico-physical-therapy-carmel": {
 "h": "Physical therapy before work, pizza next door",
@@ -7478,6 +9299,63 @@
 "for": [
 "Visitors you want to impress a little",
 "Grits skeptics who deserve one good try"
+]
+},
+"conner-prairie": {
+"h": "Pioneer life takes one chapter in school and most of a day here",
+"ben": [
+"A textbook says pioneers made their own everything. Conner Prairie shows you, outdoors, with costumed interpreters in a rebuilt village set in 1836. For a kid who tunes out of history, that's a different subject.",
+"It's in Fishers, a short drive east. I'd plan on most of a day, because this is a large place and most of it is outside."
+],
+"st": [
+[
+"The Headless Horseman gets his own festival",
+"It runs in the fall, and the weekends are popular. Buy tickets early."
+],
+[
+"It doesn't quit when school starts",
+"A holiday market and themed heritage days fill out the year, so a second trip isn't a rerun."
+]
+],
+"know": [
+[
+"Hours",
+"10am to 4pm, Tuesday through Sunday, with seasonal changes. Check the calendar."
+],
+[
+"Weather",
+"You're in it. Dress for a walk, not a museum."
+],
+[
+"Weddings",
+"They rent out venues on the grounds."
+]
+],
+"skip": [
+"You've got one hour. [Carmel Clay History Museum](carmel-clay-history-museum) fits that better."
+],
+"check": [
+"Comfortable shoes",
+"Festival dates",
+"Snacks for the ride home"
+],
+"heads": {
+"st": "When to go"
+},
+"faq": [
+[
+"Is Conner Prairie open on Mondays?",
+"No, regular days are Tuesday through Sunday, 10am to 4pm. Seasonal hours can differ."
+],
+[
+"What is Prairietown at Conner Prairie?",
+"A recreated pioneer village set in 1836, staffed by costumed interpreters."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Elementary-age kids",
+"Grandparents who like to say they remember this"
 ]
 },
 "gilmore-chiropractic": {
@@ -7634,6 +9512,71 @@
 "Early dinner people"
 ]
 },
+"topgolf-fishers": {
+"h": "The golf where being bad at golf doesn't ruin it",
+"ben": [
+"A chip in the ball does the scoring, so nobody needs a calculator or a good attitude. You hit at targets from a climate-controlled bay, food shows up, and your worst swing is a great story by dessert.",
+"From Carmel it's one road. Get on 116th, point the car east, stop when you see the nets."
+],
+"glance": [
+[
+"Late nights",
+"1am on Friday and Saturday"
+],
+[
+"Sunday",
+"Until midnight"
+],
+[
+"Clubs",
+"Provided in every bay"
+],
+[
+"Skill needed",
+"None"
+]
+],
+"know": [
+[
+"Peak times",
+"Reserve a bay online for evenings and weekends."
+],
+[
+"Off-peak",
+"Weekday daytime is usually the shorter wait."
+]
+],
+"alt": [
+[
+"x-golf-carmel",
+"Simulators at Clay Terrace, up to six to a bay, closer to real course play"
+],
+[
+"brookshire-golf-club",
+"Eighteen outdoor holes, city owned"
+]
+],
+"pick": "A party that happens to include golf",
+"skip": [
+"You're trying to fix your short game in peace"
+],
+"faq": [
+[
+"Do you need to bring clubs to Topgolf Fishers?",
+"No, clubs are provided in each bay."
+],
+[
+"How late is Topgolf Fishers open?",
+"11pm Monday through Thursday, 1am Friday and Saturday, and midnight on Sunday."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Birthdays",
+"Work outings with mixed abilities",
+"First dates with something to do with your hands"
+]
+},
 "hope-chiropractic-carmel": {
 "h": "Learn the split schedule, then go",
 "ben": [
@@ -7785,6 +9728,61 @@
 "Chicken salad loyalists"
 ]
 },
+"ruoff-music-center": {
+"h": "Still Klipsch to half the people you'll ask for directions",
+"ben": [
+"Call it Ruoff, call it Klipsch, either way it's the big outdoor one, out 146th Street by I-69. The crowd can reach about 24,000, and Pollstar named it the world's top amphitheater in 2023. That's not a typo. World.",
+"The concert's the easy part. Getting there with 24,000 new friends is the sport. From Carmel, 146th goes straight to it, and you want to be on it early."
+],
+"st": [
+[
+"Lawn or seats?",
+"Lawn is the cheap way in, and on a dry night with a blanket it's a fine way to hear a band. If it's your favorite act ever, pay for the chair."
+]
+],
+"check": [
+"Bag policy, for this specific show",
+"Are lawn chairs allowed in?",
+"Poncho, not umbrella",
+"A meeting spot if phones die"
+],
+"know": [
+[
+"Season",
+"Roughly May through October."
+],
+[
+"Address",
+"The mailing address is Noblesville, 12880 E 146th Street."
+]
+],
+"alt": [
+[
+"allied-solutions-center-for-the-performing-arts",
+"Indoors, a proper concert hall, home by ten"
+],
+[
+"feinsteins-at-hotel-carmichael",
+"A small room with dinner"
+]
+],
+"pick": "Big summer tours under the sky",
+"heads": {
+"check": "Look up before you pack the car",
+"alt": "Same love of music, smaller crowd"
+},
+"faq": [
+[
+"Is Ruoff Music Center the old Klipsch?",
+"Yes, it was formerly Klipsch Music Center."
+],
+[
+"When is concert season at Ruoff Music Center?",
+"From about May through October."
+]
+],
+"live": "2027-01-13"
+},
 "indiana-health-group": {
 "h": "Therapy, psychiatry and testing in one practice since 1987",
 "ben": [
@@ -7932,6 +9930,57 @@
 "Gluten-free brunchers"
 ]
 },
+"grand-park-sports-campus": {
+"h": "Get the field number before you get in the car",
+"ben": [
+"Here's a place where \"I'm at the park\" means nothing. Grand Park covers more than 400 acres in Westfield, with 26 diamonds and over 30 multi-purpose fields. Pull into the wrong lot and you could miss the first inning on foot.",
+"It opened in 2014, and baseball, softball, soccer, lacrosse and football tournaments have brought in millions of people since. If you've got a kid in travel sports, it isn't a question of if."
+],
+"know": [
+[
+"The drive",
+"U.S. 31 north from Carmel, then the 191st Street exit."
+],
+[
+"The map",
+"It's on the website. Find your field and the nearest lot, and text it to the grandparents."
+],
+[
+"Hotels",
+"Big weekends fill up. [Hilton Garden Inn](hilton-garden-inn-indianapolis-carmel) in Carmel is about 15 minutes away."
+]
+],
+"st": [
+[
+"Something for the sibling",
+"A TreeRunner adventure park has opened on the grounds, with zip lines and climbing courses. That could save a long Saturday for the kid who isn't playing."
+],
+[
+"Indoors, too",
+"The Events Center has three full-size fields plus a restaurant and bar."
+]
+],
+"check": [
+"Field number and lot",
+"Folding chairs and shade",
+"Cash or card for entry? Ask the tournament",
+"Cooler rules"
+],
+"heads": {
+"check": "Tournament morning"
+},
+"faq": [
+[
+"How many baseball fields does Grand Park have?",
+"There are 26 baseball and softball diamonds, along with more than 30 multi-purpose fields."
+],
+[
+"Does Grand Park have anything besides sports fields?",
+"Yes: an events center with a restaurant and bar, a TreeRunner aerial adventure park, and community events including Westfield's Fourth of July celebration."
+]
+],
+"live": "2027-01-13"
+},
 "carmel-therapy-and-wellness": {
 "h": "One counselor, two licenses, twenty-plus years",
 "ben": [
@@ -8078,6 +10127,47 @@
 "Loyal Le Peep customers, confused but reassured"
 ]
 },
+"grand-junction-plaza": {
+"h": "Westfield built a downtown park where you're supposed to get in the creek",
+"ben": [
+"Creek stomping is a real activity and I won't hear otherwise. Grand Junction Plaza runs along a creek in the middle of downtown Westfield, and the gentle stretch is a good first try for little ones.",
+"Dry options: a one-of-a-kind playground and nature area, a jet fountain (fine, semi-dry), a cafe, and a lawn with an amphitheater for concerts and festivals. Then winter comes and they run an ice rink."
+],
+"check": [
+"Water shoes",
+"A full change of clothes, socks included",
+"The Westfield Welcome calendar for concerts"
+],
+"alt": [
+[
+"midtown-plaza-carmel",
+"Carmel's version, with games and a big screen in place of a creek"
+],
+[
+"the-ice-at-carter-green",
+"The other outdoor winter rink, beside the Palladium"
+]
+],
+"pick": "Creek in summer, skating in winter",
+"skip": [
+"You packed one pair of shoes"
+],
+"faq": [
+[
+"Is there ice skating at Grand Junction Plaza?",
+"Yes, a rink operates on site in winter."
+],
+[
+"Can kids play in the water at Grand Junction Plaza?",
+"There's a jet fountain and a creek area suited to gentle wading in warm weather. Bring water shoes."
+]
+],
+"live": "2027-01-13",
+"for": [
+"Toddlers through second grade or so",
+"Lunch downtown with an outlet for energy"
+]
+},
 "sunrise-on-old-meridian": {
 "h": "You can try Sunrise before you move in",
 "ben": [
@@ -8221,6 +10311,69 @@
 "for": [
 "Breakfast before the office",
 "Vegans who miss going out for brunch"
+]
+},
+"traders-point-creamery": {
+"h": "Brunch on an actual dairy farm",
+"ben": [
+"Farm-to-table is on half the menus in America. At Traders Point, the farm is the one you're parked on. It's an organic dairy on Moore Road near Zionsville, with a restaurant called The Loft and a store selling what the creamery makes.",
+"The Loft's menu moves with the seasons and comes with wine, beer and cocktails. So it can be a nice dinner, or it can be a kid's first look at a farm. I respect a place that does both."
+],
+"st": [
+[
+"The store alone is worth the turn",
+"Farm Store hours run into the evening most days, to 9pm Friday and Saturday. Put a cooler in the back."
+]
+],
+"glance": [
+[
+"What it is",
+"Organic dairy farm"
+],
+[
+"Restaurant",
+"The Loft"
+],
+[
+"Store closed",
+"Monday"
+],
+[
+"Events",
+"Weddings and private parties"
+]
+],
+"know": [
+[
+"Route",
+"From Carmel, 86th Street to Moore Road is the easy way."
+],
+[
+"Brunch",
+"Reserve for the weekend."
+]
+],
+"skip": [
+"You want fast. This is a farm on purpose."
+],
+"heads": {
+"know": "Getting out there"
+},
+"faq": [
+[
+"Does Traders Point Creamery have a restaurant?",
+"Yes, The Loft, a farm-to-table restaurant on the property serving seasonal menus."
+],
+[
+"Is the Traders Point Farm Store open Mondays?",
+"No, it's closed on Mondays."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Visiting parents",
+"A slow Sunday",
+"Engaged couples checking out venues"
 ]
 },
 "brookdale-carmel": {
@@ -8371,6 +10524,55 @@
 "A 10pm dinner"
 ]
 },
+"carmel-city-center-shops": {
+"h": "How to shop City Center without circling for a parking spot",
+"ben": [
+"Skip the street and go under. There's a garage below ground off Range Line Road, another on Veterans Way, and plaza-level parking off City Center Drive. Pick one, leave the car, and forget about it until dinner.",
+"What surprised me in the directory is how local it leans. A toy store, jewelers, a custom clothier, kids' and women's boutiques, and a shop that sells nothing but Polish pottery. You won't find that lineup in a mall."
+],
+"st": [
+[
+"A route I'd try",
+"[Kits & Kaboodle](kits-and-kaboodle-classic-toys) for the birthday gift, [Out of the Blue](out-of-the-blue-polish-pottery-and-gifts) for the pottery, [Graeter's](graeters-ice-cream-carmel) for you."
+],
+[
+"There's always something next door",
+"The Palladium, the Monon and Hotel Carmichael are all within a few steps. In season, add the farmers market or the Christkindlmarkt."
+]
+],
+"know": [
+[
+"Sunday and Monday",
+"Many boutiques take one or the other off. Look up your must-visit shop."
+],
+[
+"Where the stores are",
+"Mostly Hanover Place, Veterans Way and Range Line Road."
+]
+],
+"alt": [
+[
+"clay-terrace",
+"Outdoor center up north with more national names"
+],
+[
+"indiana-design-center",
+"One building, all about the house"
+]
+],
+"pick": "Independent shops in a walkable downtown",
+"faq": [
+[
+"Where do you park at Carmel City Center?",
+"In the underground garage off Range Line Road, the Veterans Way garage, or on the plaza level off City Center Drive."
+],
+[
+"What kind of stores are at Carmel City Center?",
+"Mostly independent ones: boutiques, a toy store, gift shops, jewelers, a custom clothier and home studios."
+]
+],
+"live": "2027-01-14"
+},
 "independence-village-of-carmel": {
 "h": "A rooftop deck, a movie theater, and somebody else vacuums",
 "ben": [
@@ -8512,6 +10714,54 @@
 "for": [
 "Leaving work early on purpose",
 "Beer drinkers dining with non-beer drinkers"
+]
+},
+"indiana-design-center": {
+"h": "No, you don't need a decorator to get in",
+"ben": [
+"The name scares people off. Design Center sounds like somebody's going to ask for your credentials. The first-floor retail showrooms are open to the public, so walk in with your tape measure and your bad kitchen photos like everyone else.",
+"The appeal is doing it all in one loop. Flooring, lighting, cabinets, furniture and mattresses are under one roof, more than 15 showrooms in all. Seeing a cabinet door and a floor sample on the same afternoon saves you from an expensive surprise."
+],
+"check": [
+"Room measurements, written down",
+"Photos in daylight",
+"A paint chip or a fabric scrap",
+"A budget you've said out loud to your spouse"
+],
+"know": [
+[
+"Call ahead",
+"The building is open Monday through Saturday, 8am to 6pm. Each showroom sets its own hours."
+],
+[
+"Need a pro?",
+"The center keeps a directory of designers, contractors and artisans. Get more than one quote anyway."
+],
+[
+"Eat",
+"[Le Peep](le-peep-carmel) is right in the center, for breakfast before decisions."
+]
+],
+"skip": [
+"You need a lamp by tonight for $25"
+],
+"heads": {
+"check": "Bring these and you'll get better advice"
+},
+"faq": [
+[
+"Is the Indiana Design Center open to the public?",
+"Yes, the first-floor retail showrooms are. You don't need to be working with a designer."
+],
+[
+"What can you buy at the Indiana Design Center?",
+"Furniture, mattresses, flooring, lighting, cabinetry and other products for the home."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Remodelers at the overwhelmed stage",
+"New owners with empty rooms"
 ]
 },
 "storypoint-carmel": {
@@ -8659,6 +10909,45 @@
 "West Carmel couples who can skip downtown"
 ]
 },
+"silver-in-the-city-carmel": {
+"h": "It's 7:15, the party's at 7:30, and you have no gift",
+"ben": [
+"This is your store. Silver in the City is open until 8pm Monday through Saturday and 6pm on Sunday, and it sells pre-made gift boxes. I'm not saying plan your life this way. I'm saying there's a net.",
+"The jewelry is the headline, from charms to birthstone pieces. Then there's what the shop itself calls whatnot: candles, mugs, puzzles, witty cards, snacks. It's an Indianapolis company, and there's Indiana-themed stuff for the cousin who moved away."
+],
+"st": [
+[
+"Money goes back out",
+"Its Silver Linings Fund supports community causes."
+]
+],
+"alt": [
+[
+"indiana-artisan-gifts-and-gallery",
+"All Indiana makers, juried, more one-of-a-kind"
+],
+[
+"linden-tree-gifts-carmel",
+"Nora Fleming and home accents, at City Center"
+],
+[
+"addendum-gallery",
+"MacKenzie-Childs country"
+]
+],
+"pick": "Fast, fun gifts, open late",
+"faq": [
+[
+"Does Silver in the City only sell silver jewelry?",
+"No. It carries necklaces, rings, charms and birthstones, and also candles, games, apparel, paper goods and seasonal decor."
+],
+[
+"Is Silver in the City in Carmel open Sundays?",
+"Yes, 10am to 6pm. Holiday hours can differ."
+]
+],
+"live": "2027-01-14"
+},
 "the-stratford": {
 "h": "A life plan community inside the Village of WestClay",
 "ben": [
@@ -8804,6 +11093,55 @@
 "Anniversaries with a small drive built in"
 ]
 },
+"indiana-artisan-gifts-and-gallery": {
+"h": "Somebody judged this candy before it got on the shelf",
+"ben": [
+"Indiana Artisan is a nonprofit that vets makers from around the state, food people and art people both. The Carmel store is where you can buy the results in person. Juried candy is a concept I can support.",
+"Everything comes from Indiana. That makes it my pick for a host gift when you're flying somewhere, because nobody in Phoenix already has it."
+],
+"st": [
+[
+"Second Saturday",
+"From 1pm to 5pm each month, they do 2nd SaturDates: an artisan demonstration, or a make-and-take activity that's free."
+]
+],
+"glance": [
+[
+"Range",
+"Fine art, decor, collectibles, wine, small-batch food"
+],
+[
+"Late nights",
+"Thursday to Saturday, 8:30pm"
+],
+[
+"Monday",
+"By appointment"
+],
+[
+"Run by",
+"A nonprofit program"
+]
+],
+"check": [
+"Flying? Wine goes in the checked bag",
+"Ask for the maker's story, then repeat it when you hand over the gift"
+],
+"heads": {
+"st": "Put this on the calendar"
+},
+"faq": [
+[
+"Is everything at Indiana Artisan made in Indiana?",
+"Yes, all of it comes from makers in the state."
+],
+[
+"What is 2nd SaturDates at Indiana Artisan?",
+"A monthly afternoon event, 1pm to 5pm on the second Saturday, with an artisan demo or a free make-and-take project."
+]
+],
+"live": "2027-01-14"
+},
 "bickford-of-carmel": {
 "h": "Montessori, but for grandparents",
 "ben": [
@@ -8943,6 +11281,51 @@
 "for": [
 "The 5:30 dinner crowd",
 "Westfield lunch breaks"
+]
+},
+"the-olive-mill-carmel": {
+"h": "The fastest way to make a boring salad somebody else's problem",
+"ben": [
+"Most of us own one olive oil and use it for everything, including the squeaky hinge. The Olive Mill is for finding out there's a second kind. It sells extra virgin oils and balsamic vinegars, along with flavored oils and glazes, and it's set up as a tasting-style shop.",
+"One tip that has nothing to do with taste: oil hates heat and light. Buy a size you'll finish in a few months and keep it away from the stove."
+],
+"st": [
+[
+"Dinner party shortcut",
+"Stuffed olives, tapenades and olive salads. Open the jars, find a nice bowl, accept the compliments."
+],
+[
+"Baskets",
+"Gift baskets are on hand for hosts and holidays."
+]
+],
+"know": [
+[
+"Want one exact bottle?",
+"Call (317) 574-9200. What's shown online isn't always in every store."
+],
+[
+"Corner location",
+"It's at Main and Range Line, the busiest intersection in the district. Weekend street parking is tight."
+]
+],
+"skip": [
+"You want groceries too. Try [Joe's Butcher Shop](joes-butcher-shop-and-fish-market) for the main course."
+],
+"faq": [
+[
+"What does The Olive Mill in Carmel sell?",
+"Olive oils, balsamic vinegars, flavored oils and glazes, plus stuffed olives, tapenades, bath products, serving pieces and gift baskets."
+],
+[
+"Can I buy a specific balsamic I saw on The Olive Mill's website?",
+"Probably, but the company suggests calling the store first because stock varies by location."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Home cooks in a rut",
+"Hosts"
 ]
 },
 "rose-senior-living-carmel": {
@@ -9090,6 +11473,73 @@
 "Westfield's east side"
 ]
 },
+"joes-butcher-shop-and-fish-market": {
+"h": "Buy dinner at the counter, eat lunch while they wrap it",
+"ben": [
+"That's the move, as far as I can tell. Joe's Next Door is attached, and it makes sandwiches, salads and sides to carry out. So a run for steaks quietly becomes lunch.",
+"A real butcher counter earns its keep in the questions. Tell them how many people, what kind of grill, and how nervous you are. A plastic-wrapped tray at the supermarket can't talk you out of the wrong cut.",
+"They've got fish, wine and deli plates, too, so one stop can handle the table."
+],
+"st": [
+[
+"Turkeys and big roasts",
+"Order well ahead of the holiday. Everybody else is thinking about it too."
+],
+[
+"Weekly specials by email",
+"Plus a Frequent Shopper Rewards program. If you're going to buy meat anyway, sign up."
+],
+[
+"They cater",
+"Boxed lunches, party trays, warm buffets."
+]
+],
+"glance": [
+[
+"Counter",
+"Meat and seafood"
+],
+[
+"Attached",
+"Joe's Next Door carry-out"
+],
+[
+"Mail-a-steak energy",
+"Steak gift boxes, freezer packs"
+],
+[
+"Sunday",
+"11am to 5pm"
+]
+],
+"check": [
+"Ask what fish came in most recently",
+"Ask for cooking time at your thickness",
+"Cooler bag if you're staying on Main Street"
+],
+"skip": [
+"You need paper towels and cereal on the same trip"
+],
+"heads": {
+"check": "At the counter"
+},
+"faq": [
+[
+"Does Joe's Butcher Shop in Carmel sell holiday turkeys?",
+"Yes, farm-fresh turkeys for the holidays. Order in advance."
+],
+[
+"Does Joe's Butcher Shop sell sandwiches?",
+"Yes, through Joe's Next Door, the attached carry-out shop."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Grill people",
+"Holiday hosts",
+"Anyone scared of cooking fish and willing to ask"
+]
+},
 "the-barrington-of-carmel": {
 "h": "Two ways into the Barrington, and only one has an entrance fee",
 "ben": [
@@ -9235,6 +11685,57 @@
 "Romantic types",
 "Mother's Day, every other day of the year included"
 ]
+},
+"bash-boutique-carmel": {
+"h": "A whole outfit, purse included, without a department store",
+"ben": [
+"Department stores make you do the assembly: tops on one floor, bags on another, a coat somewhere near the escalator. Bash keeps the tops, dresses, pants, jackets, purses and jewelry in one shop on North Range Line, which is a faster way to get dressed for Saturday.",
+"Check the labels before you go. Liverpool, Fifteen-Twenty, Dylan, Mystree and Emily Kai are on the racks. If you already know your size in one of those, you're halfway done."
+],
+"glance": [
+[
+"Closes",
+"5:30pm"
+],
+[
+"Sunday",
+"Closed"
+],
+[
+"Online",
+"Free shipping on larger orders"
+],
+[
+"First web order",
+"Discount with newsletter signup"
+]
+],
+"alt": [
+[
+"lily-and-sparrow-boutique",
+"Free People, Z Supply and shoes, at City Center"
+],
+[
+"amandas-exchange",
+"Consignment, for the hunt and the price"
+]
+],
+"pick": "Head to toe, steps from Main",
+"check": [
+"Wear the shoes you'd wear with it",
+"Ask about returns on sale pieces"
+],
+"faq": [
+[
+"What brands does Bash Boutique carry?",
+"Liverpool, Fifteen-Twenty, Dylan, Mystree and Emily Kai are among them."
+],
+[
+"Can I shop Bash Boutique after work?",
+"It closes at 5:30pm Monday through Saturday, so it's tight. The website takes orders any time."
+]
+],
+"live": "2027-01-14"
 },
 "story-cottage-of-west-clay": {
 "h": "Memory care in an actual house",
@@ -9385,6 +11886,59 @@
 "South Carmel, since 96th Street is right there"
 ]
 },
+"ctyzn-records": {
+"h": "A father and son gave Carmel its first record store",
+"ben": [
+"January 23, 2026. That's when Moden and Oliver Thibideau held the grand opening, and somehow a town this size had never had a record shop. It's said Citizen, by the way. The vowels are on vacation.",
+"The bins mix used and new: vinyl, CDs, cassettes, and some thrifted finds. Yes, cassettes. Your car from 1994 would be thrilled."
+],
+"st": [
+[
+"They buy, too",
+"That crate in the basement might be worth a trip. Call and ask how they handle bigger collections."
+],
+[
+"It makes noise of its own",
+"Guitar lessons, songwriting lessons, and live sets by independent artists inside the shop."
+]
+],
+"know": [
+[
+"Open days",
+"Wednesday through Sunday. Saturday goes to 7pm, Sunday starts at noon."
+],
+[
+"Selling?",
+"Keep records upright and out of a hot trunk on the way over."
+]
+],
+"skip": [
+"You only want one specific pressing and you want it today, unless you phone first"
+],
+"heads": {
+"st": "More than bins"
+},
+"faq": [
+[
+"How do you pronounce CTYZN Records?",
+"Citizen."
+],
+[
+"Does CTYZN Records buy used vinyl?",
+"Yes, the shop buys music collections, including records, CDs and tapes."
+],
+[
+"Who owns CTYZN Records in Carmel?",
+"Father and son Moden and Oliver Thibideau."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Teenagers who just got a turntable",
+"Parents who kept theirs",
+"Anyone who likes a tiny concert"
+]
+},
 "majestic-care-of-carmel-assisted-living": {
 "h": "Two bedrooms, and two hospitals within reach",
 "ben": [
@@ -9530,6 +12084,65 @@
 "Kimchi people"
 ]
 },
+"macarthur-books": {
+"h": "Not on the shelf? They'll order it. They do that daily.",
+"ben": [
+"The usual argument against an indie bookstore is that it won't have your book. MacArthur's answer is that staff place special orders every day. You wait a little, a local shop gets the sale, and you probably leave with a second book you hadn't planned on.",
+"Cynthia Compton opened it in spring 2022, out in the Village of WestClay. There's a dedicated children's department, which I'd call the smart end of the store on a wet Saturday."
+],
+"st": [
+[
+"Audiobooks count",
+"The shop works with Libro.fm, so you can listen and still support it."
+],
+[
+"Book clubs and authors",
+"Monthly clubs, signings and author events. Good for meeting neighbors without small talk about the weather."
+]
+],
+"know": [
+[
+"Planning an event?",
+"They handle book sales for conferences, festivals and companies."
+],
+[
+"Nearby coffee",
+"[Zing Cafe](zing-cafe-village-of-westclay) is in the same village. Book, coffee, done."
+]
+],
+"glance": [
+[
+"Founded",
+"2022"
+],
+[
+"Founder",
+"Cynthia Compton"
+],
+[
+"Kids",
+"Full department"
+],
+[
+"Parking",
+"Street, in the town center"
+]
+],
+"heads": {
+"st": "Two ways to be a regular"
+},
+"faq": [
+[
+"Can MacArthur Books order a book for me?",
+"Yes, staff place special orders daily."
+],
+[
+"Does MacArthur Books have a children's section?",
+"Yes, a dedicated children's department."
+]
+],
+"live": "2027-01-14"
+},
 "wellbrooke-of-carmel": {
 "h": "Daytime care, and home for dinner",
 "ben": [
@@ -9673,6 +12286,51 @@
 "for": [
 "Coffee nerds",
 "A gift for someone hard to shop for"
+]
+},
+"kits-and-kaboodle-classic-toys": {
+"h": "Toys that do nothing until a kid picks them up",
+"ben": [
+"No charger, no app, no song that gets stuck in your skull for a week. Kits & Kaboodle leans toward classic toys, and a lot of them are wood or other sustainable materials. Brio trains, Steiff bears, Playmobil, Lego, HABA.",
+"It isn't only for little ones. The range goes from infants up through teens and adults, with games and puzzles for the people who pretend they're shopping for someone else."
+],
+"st": [
+[
+"Use the staff",
+"Say the age, the budget and one thing the kid is obsessed with. That's the advantage over scrolling a thousand reviews at midnight."
+],
+[
+"Characters drop by",
+"The store holds events for parents and kids, character visits among them."
+]
+],
+"check": [
+"Birthday child's age, and whether they have younger siblings (small parts)",
+"Ask about gift wrap",
+"Ask about exchanges in case it's a duplicate"
+],
+"skip": [
+"It's Sunday, the day they're closed",
+"You're after video games"
+],
+"heads": {
+"check": "Before you buy for someone else's kid"
+},
+"faq": [
+[
+"What toy brands does Kits & Kaboodle in Carmel carry?",
+"Brio, Lego, Corolle, Playmobil, Steiff, Fat Brain Toys and HABA are among them."
+],
+[
+"Does Kits & Kaboodle have toys for babies?",
+"Yes, the selection starts with infants and goes up to teens and adults."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Grandparents",
+"Birthday party season",
+"Train table families"
 ]
 },
 "magnolia-springs-bridgewater": {
