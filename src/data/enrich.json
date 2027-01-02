@@ -1045,5 +1045,659 @@
 "Out-of-town family at Thanksgiving",
 "Gift shopping that isn't a mall"
 ]
+},
+"monterey-coastal-cuisine": {
+"h": "California seafood, six hundred miles from any ocean",
+"ben": [
+"Seafood in Indiana always gets a raised eyebrow. Monterey's answer is to do it as a whole California thing: sustainably sourced fish, a sushi bar, steaks for the holdouts, and a dress code they describe as come as you are.",
+"That last part is why I'd pick it. It's a nice dinner you can go to in jeans."
+],
+"st": [
+[
+"Four menus under one roof",
+"Lunch, dinner, sushi and drinks. Great for a table that can't decide."
+],
+[
+"The parking is solved",
+"The Sophia Square garage is free. Enter from 1st Ave NW, not Main Street."
+]
+],
+"glance": [
+[
+"Where",
+"Sophia Square, Main Street"
+],
+[
+"Focus",
+"Seafood, steaks, sushi"
+],
+[
+"Vibe",
+"Nice, not stuffy"
+],
+[
+"Valet",
+"Tuesday to Saturday from 4pm"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You want cheap rolls ([Hanami](hanami-sushi-and-sake-bar) is the quick option)"
+],
+"know": [
+[
+"Weekends",
+"Reserve. Main Street fills up."
+],
+[
+"Lunch",
+"It's open from 11am every day, and lunch is the easy way to try it."
+]
+],
+"check": [
+"Garage entrance on 1st Ave NW",
+"Reservation for weekends",
+"Ask what fish came in"
+],
+"pick": "Seafood without the suit",
+"alt": [
+[
+"salt-at-carmel-city-center",
+"More classic seafood house, near the Palladium"
+],
+[
+"anthonys-chophouse",
+"If it turns into a steak night"
+]
+],
+"faq": [
+[
+"Where do you park for Monterey in Carmel?",
+"The Sophia Square garage is free, with the entrance on 1st Ave NW. There's also valet Tuesday through Saturday from 4pm."
+],
+[
+"Does Monterey Coastal Cuisine have sushi?",
+"Yes, there's a sushi bar with its own menu."
+]
+],
+"for": [
+"Gallery night dinner",
+"Sushi and steak at the same table"
+]
+},
+"woodys-library-restaurant": {
+"h": "Dinner in a 1913 Carnegie library",
+"ben": [
+"Andrew Carnegie paid for thousands of libraries. I'd love to know how many of them now serve beer in the basement.",
+"Carmel's was the town library until 1970, did a turn as City Hall, and became Woodys in 1998. Back then, betting on Main Street was not the obvious move it looks like today. Kevin Rider, the Woody in the name, got here before the galleries did.",
+"Upstairs is the dining room, downstairs is the pub. I'd go down."
+],
+"st": [
+[
+"It helped start the neighborhood",
+"1998 is early. The Arts and Design District most of us picture came later."
+],
+[
+"Same owners as divvy",
+"[Divvy](divvy-carmel) is the small-plates, adults-only one. This is the burger-and-a-pint one."
+]
+],
+"glance": [
+[
+"Building",
+"Carnegie library, 1913"
+],
+[
+"Restaurant since",
+"1998"
+],
+[
+"Upstairs",
+"Dining room"
+],
+[
+"Downstairs",
+"Neighborhood pub"
+],
+[
+"Outside",
+"Patio"
+]
+],
+"skip": [
+"Stairs are a problem, so call and ask about seating first"
+],
+"know": [
+[
+"Kitchen hours",
+"The bar runs until midnight or later, but the kitchen stops at 9pm Sunday and Monday and 10pm the rest of the week."
+],
+[
+"Parking",
+"Street spots and the free public garages around the district."
+]
+],
+"check": [
+"Upstairs or downstairs?",
+"Eat before the kitchen closes",
+"Patio if it's warm"
+],
+"pick": "The building, and the pub under it",
+"alt": [
+[
+"muldoons-on-main",
+"The Irish pub answer on the same street"
+],
+[
+"freelands-restaurant",
+"Newer and more chef-driven"
+]
+],
+"faq": [
+[
+"Was Woodys really a library?",
+"Yes. It was built in 1913 with Carnegie money and served as the community's library until 1970."
+],
+[
+"How late is food served at Woodys Library?",
+"Until 9pm Sunday and Monday and 10pm Tuesday through Saturday. The bar stays open later."
+]
+],
+"for": [
+"History people",
+"A casual night that could turn into a long one"
+]
+},
+"prime-47-carmel": {
+"h": "Prime beef next to the Dick's Sporting Goods",
+"ben": [
+"The location is a little funny. You pull into Clay Terrace, go past the sporting goods store, hand your keys to the free valet and sit down to USDA Prime. But that's also the appeal. No downtown traffic, no garage.",
+"It's a straight-ahead steakhouse: beef, seafood, a deep wine list, dinner only."
+],
+"st": [
+[
+"The lounge is the flexible part",
+"You can have a shorter, easier night there. Just know that a reservation doesn't guarantee you a lounge seat."
+],
+[
+"Sunday runs early",
+"4pm to 8pm. Good for a family dinner that lets everyone get home."
+]
+],
+"glance": [
+[
+"Beef",
+"USDA Prime"
+],
+[
+"Valet",
+"Free"
+],
+[
+"Hours",
+"Dinner only, seven nights"
+],
+[
+"Where",
+"Clay Terrace"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You want to stroll somewhere pretty after ([Anthony's](anthonys-chophouse) has Main Street)"
+],
+"know": [
+[
+"Booking",
+"Through OpenTable."
+],
+[
+"Dress",
+"There's no need for a tie, but it's a fine dining room."
+]
+],
+"check": [
+"Note if you want the lounge, and ask",
+"Use the valet, it's free"
+],
+"pick": "Classic steakhouse, simple logistics",
+"alt": [
+[
+"anthonys-chophouse",
+"Downtown Carmel, dressier, with a rooftop"
+],
+[
+"charred-steakhouse-carmel",
+"Opened in July 2026 at City Center, 21 and up"
+],
+[
+"petersons-fishers",
+"Worth the drive to Fishers for steak and seafood"
+]
+],
+"faq": [
+[
+"Is valet free at Prime 47 in Carmel?",
+"Yes, complimentary valet is offered."
+],
+[
+"Is Prime 47 Carmel open for lunch?",
+"No, it's dinner only. It opens at 5pm, or 4pm on Sunday."
+]
+],
+"for": [
+"Celebrations on the north side",
+"Meeting friends from Westfield or Noblesville"
+]
+},
+"convivio-carmel": {
+"h": "Order the black spaghetti",
+"ben": [
+"There's a dish here that'll make somebody at your table nervous: squid ink spaghetti with lobster, shrimp, crab and sun-dried tomatoes. It's black. It's also the signature, so that's where I'd start.",
+"Convivio makes its pasta fresh on machines brought over from Italy, and the kitchen is open so you can watch. It's local, with two sister spots in Zionsville and Noblesville."
+],
+"st": [
+[
+"The regional page",
+"A section of the menu changes with the season and digs into specific parts of Italy. That's the page I'd read first."
+],
+[
+"Pizza's not an afterthought",
+"They call it artisan, and it's a good way to split something before pasta."
+]
+],
+"glance": [
+[
+"Signature",
+"Squid ink spaghetti with seafood"
+],
+[
+"Pasta",
+"Made in house"
+],
+[
+"Kitchen",
+"Open, so you can watch"
+],
+[
+"Owned",
+"Locally"
+],
+[
+"Others",
+"Zionsville, Noblesville"
+]
+],
+"skip": [
+"You want red sauce and meatballs the size of softballs ([The Old Spaghetti Factory](old-spaghetti-factory-carmel) has you)"
+],
+"know": [
+[
+"Hours",
+"They post current hours on the website. Check before you drive, and plan on dinner."
+],
+[
+"Reservations",
+"Online."
+]
+],
+"check": [
+"Look at today's hours",
+"Ask about the regional specials",
+"Wear something dark if you get the squid ink"
+],
+"pick": "Fresh pasta and something unusual",
+"alt": [
+[
+"ambrosia-carmel",
+"More of a night out, on Main Street"
+],
+[
+"ristorante-roma",
+"Traditional, in the Arts District"
+]
+],
+"faq": [
+[
+"What is Convivio known for?",
+"Fresh pasta made in house, and especially the squid ink spaghetti with lobster, shrimp and crab."
+],
+[
+"Is Convivio locally owned?",
+"Yes. It has restaurants in Carmel, Zionsville and Noblesville."
+]
+],
+"for": [
+"Pasta people",
+"Dinner near West Clay"
+]
+},
+"1933-lounge-carmel": {
+"h": "St. Elmo's shrimp cocktail, without the drive downtown",
+"ben": [
+"If you've lived around Indianapolis for five minutes, somebody has dared you to eat the St. Elmo shrimp cocktail. The horseradish is famous for a reason. 1933 Lounge is St. Elmo's sister, opened in Carmel in April 2025, and yes, it's on the menu.",
+"The name is the year Prohibition ended. So it's dark, it's cocktails, and it's 21 and over. All the time, even at lunch."
+],
+"st": [
+[
+"It's not only steak",
+"Sandwiches, sliders and lunch combos are on there, too. You can have the St. Elmo thing at noon without the St. Elmo bill."
+],
+[
+"Bring your ID",
+"Everyone in your party. They mean it."
+]
+],
+"glance": [
+[
+"Related to",
+"St. Elmo Steak House"
+],
+[
+"Opened",
+"April 2025"
+],
+[
+"Age",
+"21 and over, ID needed"
+],
+[
+"Try",
+"The shrimp cocktail"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You've got a teenager with you",
+"You want bright and airy"
+],
+"know": [
+[
+"The shrimp",
+"It's the sauce that gets you. Go small on the first bite."
+],
+[
+"Reservations",
+"OpenTable, and I'd use it for dinner."
+]
+],
+"check": [
+"IDs for everybody",
+"Water next to the shrimp cocktail"
+],
+"pick": "Cocktails and a piece of Indy history",
+"alt": [
+[
+"anthonys-chophouse",
+"The full white-tablecloth steak dinner"
+],
+[
+"divvy-carmel",
+"Also adults only, but small plates"
+]
+],
+"faq": [
+[
+"Is 1933 Lounge part of St. Elmo?",
+"Yes, it's a sister to St. Elmo Steak House and serves some of its classics, including the shrimp cocktail."
+],
+[
+"Can kids go to 1933 Lounge in Carmel?",
+"Sorry, no. It's 21 and up with valid ID, lunch included."
+]
+],
+"for": [
+"Drinks that turn into dinner",
+"A grown-up lunch"
+]
+},
+"vivante-restaurant-and-bar": {
+"h": "The pre-show dinner with the shortest walk",
+"ben": [
+"If you've got Palladium tickets and you hate rushing, this is the low-stress answer. Vivante is in the Carmichael Hotel, right next door. Eat, sign the check, stroll over.",
+"It's also one of the few spots at City Center doing a proper sit-down breakfast seven days a week, which I suspect a lot of Carmel people don't know because they think of it as the hotel restaurant."
+],
+"st": [
+[
+"Breakfast meeting material",
+"Eggs Benedict, coffee, room to talk. Starts at 7am."
+],
+[
+"Then head downstairs",
+"[Feinstein's](feinsteins-at-hotel-carmichael) is in the same building. Dinner and a cabaret, one parking spot."
+]
+],
+"glance": [
+[
+"Inside",
+"The Carmichael Hotel"
+],
+[
+"Meals",
+"Breakfast, lunch and dinner"
+],
+[
+"Closed between",
+"2pm and 5pm"
+],
+[
+"Known for",
+"Eggs Benedict, the Vivante burger, charcuterie"
+],
+[
+"Price",
+"$$"
+]
+],
+"skip": [
+"You're looking for the edgy new place"
+],
+"know": [
+[
+"Show nights",
+"Reserve early, and tell them your curtain time."
+],
+[
+"Mid-afternoon",
+"The kitchen takes a break from 2pm to 5pm."
+]
+],
+"check": [
+"Curtain time on the reservation",
+"Check what's on at Feinstein's"
+],
+"pick": "Closest to the concert hall",
+"alt": [
+[
+"divvy-carmel",
+"Small plates, adults only"
+],
+[
+"salt-at-carmel-city-center",
+"Seafood, a few steps farther"
+]
+],
+"faq": [
+[
+"Is Vivante in a hotel?",
+"Yes, in the Carmichael Hotel at Carmel City Center. You don't have to be a guest."
+],
+[
+"Does Vivante serve breakfast?",
+"Yes, daily from 7am."
+]
+],
+"for": [
+"Show nights",
+"Out-of-towners at the hotel",
+"Weekday breakfast"
+]
+},
+"salt-at-carmel-city-center": {
+"h": "Mass Ave's seafood spot came north",
+"ben": [
+"Salt built its name on Massachusetts Avenue downtown, then opened here in 2025, in the old Matt the Miller's space. So if you've been loyal to the original, you can now skip the interstate.",
+"The menu goes big. Chilean sea bass, crab cakes, lobster mac, and a filet with lobster Oscar for anyone who can't pick a side."
+],
+"st": [
+[
+"Lunch is a lighter deal",
+"Fish tacos, sandwiches, salads and sushi. On Friday through Sunday it opens at 11am."
+],
+[
+"Seafood brunch",
+"Not something you see a lot of in Indiana. I'd ask about it."
+]
+],
+"glance": [
+[
+"Original",
+"Mass Ave, Indianapolis"
+],
+[
+"Opened here",
+"2025"
+],
+[
+"Go for",
+"Crab cakes, sea bass, lobster mac"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You want quick and under $20"
+],
+"know": [
+[
+"Weekdays",
+"It opens at 3pm Monday through Thursday, so don't plan a Tuesday lunch without calling."
+],
+[
+"Show nights",
+"Palladium crowds book up City Center. Reserve."
+]
+],
+"check": [
+"Confirm lunch hours",
+"Table booked on concert nights"
+],
+"pick": "The full seafood house",
+"alt": [
+[
+"monterey-coastal-cuisine",
+"California-style seafood and sushi on Main"
+],
+[
+"charred-steakhouse-carmel",
+"21 and up, for steak and bourbon at City Center"
+]
+],
+"faq": [
+[
+"Is Salt in Carmel the same as Salt on Mass Ave?",
+"It's the second home of the same local seafood restaurant. The Carmel location opened in 2025."
+],
+[
+"Is Salt Carmel open for lunch?",
+"Friday through Sunday from 11am. Monday through Thursday it opens at 3pm."
+]
+],
+"for": [
+"Anniversary seafood",
+"A show night with time to sit"
+]
+},
+"ambrosia-carmel": {
+"h": "Josephine is gone, and Ambrosia's in its place",
+"ben": [
+"If you went looking for Josephine and got confused, here's what happened. The same owners, Dan and Anna Cage, swapped their French-leaning restaurant for Ambrosia, the Italian name they're better known for. That was fall 2026.",
+"So it's new to Carmel but not new at all. Ambrosia has been an Indianapolis Italian standby for years, and now it has the corner of Main and Veterans Way."
+],
+"st": [
+[
+"The bar takes walk-ins",
+"Handy on a gallery night when you didn't plan ahead."
+],
+[
+"Right in the middle of it",
+"Sophia Square. Dinner, then a walk past the statues."
+]
+],
+"glance": [
+[
+"Opened here",
+"Fall 2026"
+],
+[
+"Was",
+"Josephine, same owners"
+],
+[
+"Food",
+"Traditional and modern Italian"
+],
+[
+"Meals",
+"Dinner only, seven nights"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You want lunch"
+],
+"know": [
+[
+"Reservations",
+"OpenTable for the dining room."
+],
+[
+"Parking",
+"Sophia Square's garage is under your feet and free."
+]
+],
+"check": [
+"Book the room, or aim for the bar",
+"Garage entrance off 1st Ave NW"
+],
+"pick": "A known name in a new spot",
+"alt": [
+[
+"convivio-carmel",
+"Fresh pasta, more casual, west side"
+],
+[
+"ristorante-roma",
+"Smaller and traditional, same district"
+]
+],
+"faq": [
+[
+"What happened to Josephine in Carmel?",
+"The owners replaced it with Ambrosia, their Italian restaurant, in the same Sophia Square space in fall 2026."
+],
+[
+"Is Ambrosia Carmel open on Sundays?",
+"Yes, for dinner from 5pm to 9pm."
+]
+],
+"for": [
+"Date night on Main Street",
+"Fans of the Indianapolis original"
+]
 }
 }
