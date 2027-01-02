@@ -39,7 +39,7 @@ const write = (rel, html) => {
 };
 
 // ---------- Data ----------
-let places = json("data/places.json");
+let places = json("data/places.json").filter(p => !p.live || p.live <= BUILD_DATE); // "live" = the day a new listing goes up
 let events = json("data/events.json");
 // Newest first: sort by published date, and for posts published the same day, the one added to posts.json last comes first.
 const posts = json("data/posts.json").map((p, i) => [p, i]).sort((x, y) => (y[0].published || "").localeCompare(x[0].published || "") || y[1] - x[1]).map(x => x[0]);
@@ -682,7 +682,7 @@ const CAT_TIPS = {
   pets: ["Call ahead to confirm new patient availability", "Bring your pet's vaccination and medical records to the first visit", "Ask about after-hours and emergency options"],
   realestate: ["Ask which Carmel neighborhoods and school boundaries the agent knows best", "New construction and luxury properties often need a specialist", "Ask for recent comparable sales before pricing or making an offer"]
 };
-const ENRICH = fs.existsSync(path.join(SRC, "data/enrich.json")) ? json("data/enrich.json") : {};
+const ENRICH = fs.existsSync(path.join(SRC, "data/enrich.json")) ? Object.fromEntries(Object.entries(json("data/enrich.json")).filter(([, e]) => !e.live || e.live <= BUILD_DATE)) : {};
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 for (const p of places) {
   const listUrl = p.cat === "restaurants" ? "/restaurants/" : `/directory/?cat=${p.cat}`;
@@ -775,7 +775,7 @@ ${p.premium ? `<div class="wrap"><div class="feat-cust"><span class="feat-star" 
   let desc = cut(firstSentence, budget);
   if ((desc + " " + tail).length <= 160) desc = (desc + " " + tail).trim();
   if (p.meta) desc = p.meta;
-  add(`/places/${p.slug}/`, layout({ title, description: desc, urlPath: `/places/${p.slug}/`, body, jsonld: [crumbsLD(crumbs), ldPlace, ldFaq] }), "0.6");
+  add(`/places/${p.slug}/`, layout({ title, description: desc, urlPath: `/places/${p.slug}/`, body, jsonld: [crumbsLD(crumbs), ldPlace, ldFaq] }), "0.6", [p.checked, p.live, E && E.live].filter(Boolean).sort().pop() || BUILD_DATE);
 }
 
 // ---------- Events ----------
