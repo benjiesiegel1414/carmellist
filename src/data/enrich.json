@@ -1789,6 +1789,72 @@
 "Rehearsal dinners"
 ]
 },
+"bazbeaux-pizza-carmel": {
+"h": "Pizza for people who read the whole topping list",
+"ben": [
+"Bazbeaux has been making pizza around Indianapolis since 1986, and plain pepperoni was never really the point. The specialty pies use toppings most shops don't stock, so this is a bad night to order on autopilot.",
+"The Carmel one has the best seat assignment of the bunch: West Main Street on one side, the Monon Trail on the other. Get the patio if the weather lets you and watch the bikes try to parallel park."
+],
+"heads": {
+"st": "Why this one over delivery",
+"know": "Small print"
+},
+"st": [
+[
+"You can still build your own",
+"Picky eater at the table? Let them design something boring while you get the weird one."
+],
+[
+"Thin or thicker",
+"You pick the crust. With a loaded specialty pie I'd lean thicker, just for structural reasons."
+],
+[
+"A real local group",
+"The other two restaurants are in Broad Ripple and downtown Indianapolis, so it's Indy through and through."
+]
+],
+"know": [
+[
+"Later on weekends",
+"The kitchen runs until 10pm Friday and Saturday, 9pm the rest of the week."
+],
+[
+"To drink",
+"Beer and wine."
+]
+],
+"alt": [
+[
+"greeks-pizzeria-carmel-main-street",
+"Hand-tossed with a signature sauce, over on East Main"
+],
+[
+"king-dough-carmel",
+"Neapolitan-style, out on Old Meridian"
+],
+[
+"bella-pizzeria-clay-terrace",
+"New York slices at Clay Terrace"
+]
+],
+"pick": "Inventive toppings and a trailside patio",
+"faq": [
+[
+"Is Bazbeaux Pizza in Carmel on the Monon Trail?",
+"Yes. It sits on West Main Street right beside the trail, and it has a patio."
+],
+[
+"How long has Bazbeaux been around?",
+"Since 1986 in central Indiana. Besides Carmel, there are restaurants in Broad Ripple and downtown Indianapolis."
+]
+],
+"live": "2027-01-14",
+"for": [
+"A table that likes to split two different pies",
+"Trail riders who earned it",
+"Salad person dating a pizza person"
+]
+},
 "1832-brew-espresso-bar-carmel": {
 "h": "A college library coffee bar that ended up sharing a room with liquid nitrogen",
 "ben": [
@@ -1997,6 +2063,66 @@
 "A table that wants sizzle and noise",
 "Feeding an office"
 ]
+},
+"java-house-midtown-carmel": {
+"h": "Cold brew is the whole idea, even in the hot cups",
+"ben": [
+"Most coffee shops brew hot and treat cold brew as a summer side project. Java House flips that. Everything starts from Arabica beans steeped in cold water, and the hot drinks are built from the same base.",
+"What does that mean for you? Generally a smoother, less acidic cup. If regular drip coffee picks a fight with your stomach, this is a style worth trying. If you love a bright, sharp pour over, it may feel a little too polite."
+],
+"glance": [
+[
+"Based in",
+"Carmel"
+],
+[
+"First cafe",
+"Clay Terrace, May 2019"
+],
+[
+"Late nights",
+"Until 8pm Thursday to Saturday"
+],
+[
+"Early close",
+"6pm Sunday through Wednesday"
+]
+],
+"skip": [
+"You want to watch someone fuss over a pour over. [Indie Coffee Roasters](indie-coffee-roasters-main-street) is known for those."
+],
+"know": [
+[
+"Other Carmel stops",
+"There's one at Clay Terrace and another inside the Carmel Clay Public Library on East Main."
+],
+[
+"For home",
+"The company sells pods, bottled concentrate and ready-to-drink bottles. Try a cup first, then decide if your fridge needs a shelf of it."
+]
+],
+"alt": [
+[
+"indie-coffee-roasters-main-street",
+"Local roaster, pour overs, East Main Street"
+],
+[
+"motw-coffee-and-pastries-carmel",
+"Open later, with chai and a pastry case"
+]
+],
+"pick": "Smooth cold brew base, hot or iced",
+"faq": [
+[
+"Does Java House serve hot coffee?",
+"Yes. The hot drinks start from the same cold brew base as the iced ones."
+],
+[
+"Is Java House a Carmel company?",
+"It is. Java House is based in Carmel, and its first coffee bar opened at Clay Terrace in May 2019."
+]
+],
+"live": "2027-01-14"
 },
 "cold-stone-creamery-clay-terrace": {
 "h": "Pick a flavor, pick the junk, watch them mash it together",
@@ -2209,6 +2335,50 @@
 "West side families who don't want to hunt for parking"
 ]
 },
+"graeters-ice-cream-carmel": {
+"h": "Two and a half gallons at a time since 1870",
+"ben": [
+"Ulysses S. Grant was president when Graeter's started making ice cream in Cincinnati. They still do it in French Pots, roughly two and a half gallons per batch, which is a ridiculous way to run a company this size. I respect it.",
+"The thing to know is the chips. Black Raspberry Chocolate Chip is the famous one, and if it's your first time I wouldn't get cute about it. Second visit, go for Buckeye Blitz.",
+"Location helps too. It's on the ground floor of The Nash, close to the Palladium, so a concert can have a proper ending."
+],
+"heads": {
+"check": "Before you get in line"
+},
+"check": [
+"Start with a chip flavor",
+"Look at the seasonal board",
+"Grab a pint for the freezer",
+"On a holiday, check the hours first"
+],
+"alt": [
+[
+"handels-homemade-ice-cream-carmel",
+"Made on site up on 146th, with a long rotating board"
+],
+[
+"ben-and-jerrys-carmel",
+"Certified vegan flavors and cones made in the shop"
+]
+],
+"pick": "Chip flavors, near the Palladium",
+"faq": [
+[
+"What is Graeter's best known flavor?",
+"Black Raspberry Chocolate Chip. Buckeye Blitz is another of the signature chip flavors."
+],
+[
+"Is there ice cream near the Palladium in Carmel?",
+"Graeter's is on South Rangeline Road at Carmel City Center, a short walk away. It's open until 11pm Friday and Saturday and 10pm other nights."
+]
+],
+"live": "2027-01-14",
+"for": [
+"Post-show dessert",
+"Somebody's birthday, since they sell ice cream cakes and pies",
+"Dairy-avoiders who are happy with sorbet"
+]
+},
 "crumbl-carmel": {
 "h": "The cookie is the size of a small plate and the menu won't sit still",
 "ben": [
@@ -2394,6 +2564,47 @@
 "Grandparents and grandkids at one table",
 "Meeting friends from Westfield in the middle"
 ]
+},
+"handels-homemade-ice-cream-carmel": {
+"h": "The one that makes its ice cream in the building",
+"ben": [
+"Handel's is a national name out of Ohio, but the ice cream isn't trucked in finished. The 146th Street shop makes it there. That's the detail I'd lead with if I were them.",
+"The other thing is the board. It's long, it rotates, and it includes sherbet, sorbet and non-dairy. Look it up online before you leave the house, or you'll be the person holding up a summer line while reading."
+],
+"st": [
+[
+"Quarts exist",
+"You can get it hand-packed to take home. A quart is a family decision or a rough Tuesday, no judgment."
+]
+],
+"know": [
+[
+"Avoiding the line",
+"Summer evenings are the crunch. Mid-afternoon is the smart move."
+],
+[
+"Off season",
+"Posted hours are 11am to 10pm daily, but they can change when it's cold. Call (317) 705-1855."
+],
+[
+"Raising money",
+"The store does fundraisers, so teams and PTOs should ask."
+]
+],
+"skip": [
+"You're downtown already. [Graeter's](graeters-ice-cream-carmel) is at City Center."
+],
+"faq": [
+[
+"Does Handel's in Carmel make its ice cream in the store?",
+"Yes, it's made on site and sold by the scoop, in sundaes, and in hand-packed pints and quarts."
+],
+[
+"Does Handel's have non-dairy ice cream?",
+"Yes, non-dairy choices and sorbet are part of the rotating list. Check the store's flavor page for what's in that day."
+]
+],
+"live": "2027-01-15"
 },
 "civic-theatre-carmel": {
 "h": "Booth Tarkington's name is on the company and on the stage it plays",
@@ -2600,6 +2811,58 @@
 "Brunch on a Tuesday, when everyone else is working"
 ]
 },
+"just-love-coffee-cafe-carmel": {
+"h": "They put the omelet in a waffle iron",
+"ben": [
+"A waffle iron does not care what you put in it. Just Love took that idea and ran: waffles, sure, but also sandwiches and omelets, pressed in the same machine. More crispy edges per bite. It's hard to argue with the engineering.",
+"There's a full espresso bar behind it, and the brand, which comes from Tennessee, roasts its own beans. So you can treat it as a coffee shop that feeds you properly, or a breakfast place with better coffee than most."
+],
+"glance": [
+[
+"The gimmick that works",
+"Waffle-iron breakfast and lunch"
+],
+[
+"Open",
+"7am to 4pm, every day"
+],
+[
+"Kids menu",
+"Yes"
+],
+[
+"Wi-Fi",
+"Free"
+],
+[
+"Parking",
+"Free lot"
+]
+],
+"heads": {
+"fit": "Good reasons to come",
+"glance": "At a glance, no syrup"
+},
+"skip": [
+"You need an evening table. [MOTW](motw-coffee-and-pastries-carmel), also on Old Meridian, stays open later."
+],
+"faq": [
+[
+"What is Just Love Coffee Cafe known for?",
+"Cooking breakfast and lunch items in a waffle iron, including sandwiches and omelets, next to a full espresso bar."
+],
+[
+"Is Just Love Coffee a good place to work in Carmel?",
+"It has free Wi-Fi and free lot parking. Just plan around the 4pm close."
+]
+],
+"live": "2027-01-15",
+"for": [
+"A cheap meeting with actual food",
+"Breakfast with a kid who only eats waffles",
+"Anyone who fights over the corner piece"
+]
+},
 "actors-theatre-of-indiana": {
 "h": "Professional actors, and a room too small to have a bad seat",
 "ben": [
@@ -2790,6 +3053,80 @@
 "Sushi people with something to celebrate",
 "Anyone happy to let the chef drive"
 ]
+},
+"upland-carmel-tap-house": {
+"h": "A brewpub that solved the kids, dog and beer snob problem",
+"ben": [
+"Picture the group text. One person is bringing a toddler, one is bringing a dog, and one wants to talk about wood-aged sours. Upland can seat all of them. There's a family dining room, a separate 21-and-up bar, and a big patio where dogs are welcome.",
+"The sours are what I'd ask about first. Plenty of places pour a good pale ale. Fewer have sour taps with this much behind them.",
+"Hungry and from out of state? Get the breaded tenderloin. It's Indiana's sandwich, and yes, the meat is supposed to be bigger than the bun."
+],
+"st": [
+[
+"Bike to it",
+"The Monon is under half a mile away and the patio has bike parking."
+],
+[
+"Vegetarians get real options",
+"Not just a side salad and sympathy."
+]
+],
+"glance": [
+[
+"Opened",
+"April 2013"
+],
+[
+"Brunch",
+"Saturday and Sunday, 11am to 2pm"
+],
+[
+"Bar area",
+"21 and over"
+],
+[
+"Last call territory",
+"Midnight Friday and Saturday, 11pm otherwise"
+]
+],
+"heads": {
+"alt": "Other local beer, other moods"
+},
+"alt": [
+[
+"sun-king-carmel",
+"Three food counters next to Midtown Plaza"
+],
+[
+"union-brewing-company",
+"Tiny batches and hand-pulled cask ale"
+],
+[
+"danny-boy-beer-works",
+"Brewery plus distillery in WestClay"
+]
+],
+"pick": "Sours, a tenderloin and a dog-friendly patio",
+"check": [
+"Ask what's on the sour taps",
+"Say whether you have under-21s when you're seated",
+"Brunch ends at 2pm"
+],
+"faq": [
+[
+"Is Upland in Carmel kid friendly?",
+"Yes, there's a family-friendly dining room. The separate bar area is for guests 21 and over."
+],
+[
+"Are dogs allowed at Upland Carmel Tap House?",
+"Dogs are welcome on the patio."
+],
+[
+"Does Upland have two Carmel locations?",
+"Yes. The Tap House is on East 116th Street and there's a second pub at Clay Terrace."
+]
+],
+"live": "2027-01-15"
 },
 "feinsteins-at-hotel-carmichael": {
 "h": "A supper club under a hotel, with Michael Feinstein's name over it",
@@ -2997,6 +3334,64 @@
 "Kids who eat noodles and nothing else"
 ]
 },
+"sun-king-carmel": {
+"h": "One taproom, three kitchens, zero arguments about dinner",
+"ben": [
+"Sun King's Carmel taproom is basically a food hall with a brewery attached. King Dough does pizza, La Margarita does Mexican, The Den by FoxGardin does American. Everybody orders from a different counter and you all sit at the same table.",
+"It's next to Midtown Plaza and the Monon, so on an event night you won't be the only one with this plan. They don't take formal reservations. Send the early friend."
+],
+"know": [
+[
+"Monday and Tuesday",
+"Doors open at 3pm, so no lunch."
+],
+[
+"Kids",
+"All ages can come in. You need to be 21 to drink."
+],
+[
+"To go",
+"Cans, crowlers, growlers and kegs."
+]
+],
+"skip": [
+"You want a server and a booked table"
+],
+"heads": {
+"know": "How it works"
+},
+"alt": [
+[
+"fork-and-ale-house",
+"Sit-down American food and craft beer in Midtown"
+],
+[
+"the-goat-carmel",
+"Tavern food and live music by the trail"
+],
+[
+"upland-carmel-tap-house",
+"Its own kitchen, brunch, and a dog-friendly patio"
+]
+],
+"pick": "Mixed groups with mixed cravings",
+"faq": [
+[
+"What food is at Sun King in Carmel?",
+"Three partners share the space: King Dough for pizza, La Margarita for Mexican dishes and The Den by FoxGardin for American fare."
+],
+[
+"Does Sun King serve anything besides beer?",
+"Yes, cocktails made with the company's own spirits."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Groups that can't agree",
+"Trivia teams",
+"A beer before something on the plaza"
+]
+},
 "the-cat-carmel": {
 "h": "110 seats, and they move them around",
 "ben": [
@@ -3180,6 +3575,67 @@
 "Date night that isn't Italian again",
 "Friends who want a drink first"
 ]
+},
+"cafe-patachou-hazel-dell": {
+"h": "A student union for adults, minus the finals",
+"ben": [
+"Cafe Patachou has called itself a student union for adults for years, and I think it's one of the better slogans in town. It tells you the mood: come in, have breakfast, stay and talk.",
+"The east side cafe is at 131st and Hazel Dell. The food is from scratch and made to order, with local ingredients in the mix. My advice is to treat the cinnamon toast as an appetizer. It's the signature, it shares well, and nobody has ever been sad about cinnamon toast arriving first."
+],
+"glance": [
+[
+"In business since",
+"1989"
+],
+[
+"Signature",
+"Cinnamon toast"
+],
+[
+"Also good to know about",
+"Omelets, egg sandwiches, soups, salads"
+],
+[
+"Done by",
+"3pm daily"
+]
+],
+"know": [
+[
+"Beating the crowd",
+"Saturday and Sunday mornings are the peak. A Wednesday is a different restaurant."
+],
+[
+"Closer to US 31?",
+"The Clay Terrace cafe has the same menu."
+]
+],
+"alt": [
+[
+"rads-restaurant",
+"About 40 seats inside, chef-run, over by Gray Road"
+],
+[
+"wild-eggs-carmel",
+"Brunch cocktails and an online waitlist on West Main"
+],
+[
+"eggshell-bistro",
+"Small City Center bistro known for quiche"
+]
+],
+"pick": "Scratch breakfast and that toast",
+"faq": [
+[
+"What should I order at Cafe Patachou?",
+"The cinnamon toast is the house signature. The menu also has omelets, egg sandwiches, salads and soups."
+],
+[
+"How many Cafe Patachou locations are in Carmel?",
+"Two: Hazel Dell on the east side and Clay Terrace."
+]
+],
+"live": "2027-01-15"
 },
 "the-ice-at-carter-green": {
 "h": "Everyone skates in December. January is the smarter ticket.",
@@ -3374,6 +3830,63 @@
 "A cheap dinner before an expensive drink"
 ]
 },
+"muldoons-on-main": {
+"h": "The pub that was here before the Arts District was a thing",
+"ben": [
+"Muldoon's opened in 1981. Carmel was a much smaller town then, and a lot of what now surrounds the pub on Main Street came later. That counts for something in a neighborhood with this many new signs.",
+"So what do you order at an Irish-leaning pub in Indiana? The breaded pork tenderloin. It's the best-known thing on the menu and what I'd point a first-timer to. Save the shepherd's pie or the Guinness broth stew for a night when it's sleeting."
+],
+"st": [
+[
+"There's a fireplace",
+"Remember this in January."
+],
+[
+"Sunday starts early",
+"Doors open at 10am and brunch goes until 2pm."
+]
+],
+"heads": {
+"st": "Two things people forget"
+},
+"know": [
+[
+"Kitchen vs. bar",
+"The bar stays open later than the kitchen, so eat first."
+],
+[
+"Specials",
+"They run daily. Ask before you commit."
+]
+],
+"alt": [
+[
+"brockway-pub",
+"Modeled on Dublin pubs, open to 1am or later"
+],
+[
+"buffalouies-carmel",
+"Wings, also on West Main"
+]
+],
+"pick": "Tenderloin by a fireplace on Main",
+"faq": [
+[
+"How long has Muldoon's been in Carmel?",
+"Since 1981."
+],
+[
+"Is Muldoon's an Irish pub?",
+"Partly. It serves shepherd's pie, Guinness broth stew and fish and chips, next to Midwest standards like the breaded tenderloin."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Out-of-town relatives who ask what a tenderloin is",
+"Big beer list people",
+"A quiet pint that might turn into live music"
+]
+},
 "flix-brewhouse-carmel": {
 "h": "They brew the beer in the same building that shows the movie",
 "ben": [
@@ -3560,6 +4073,57 @@
 "Trying Thai food for the first time"
 ]
 },
+"greeks-pizzeria-carmel-main-street": {
+"h": "No, it isn't Greek food",
+"ben": [
+"Let's clear up the name. Greek's is an Indiana pizza company that goes back to 1969. You're here for hand-tossed pizza with their own sauce, not spanakopita.",
+"Each one is independently owned, so the East Main Street shop is somebody's local business even though the sign is familiar. The menu is classic Friday night stuff: breadsticks, stromboli, baked sandwiches, wings, pasta. Nobody needs it explained, which is sort of the appeal."
+],
+"know": [
+[
+"Ordering late",
+"The online system shuts off a little before the store does. Don't wait until the last ten minutes."
+],
+[
+"Which Greek's?",
+"There are two in town. Make sure your order is going to East Main and not the one on Meeting House Road in WestClay."
+],
+[
+"Hours",
+"I don't have confirmed ones for this shop. Call (317) 848-1969."
+]
+],
+"check": [
+"Breadsticks, obviously",
+"Double-check the location at checkout",
+"Ask about delivery to your address"
+],
+"heads": {
+"check": "Ordering without regrets"
+},
+"alt": [
+[
+"greek-tonys-pizza-and-sub-shop",
+"Different business, similar name, family owned since 1984"
+],
+[
+"bazbeaux-pizza-carmel",
+"Less common toppings and a patio"
+]
+],
+"pick": "Familiar hand-tossed pizza, delivered",
+"faq": [
+[
+"Is Greek's Pizzeria the same as Greek Tony's?",
+"No. Greek's Pizzeria is an Indiana company with independently owned shops. Greek Tony's is a separate family-owned shop at 116th and Range Line."
+],
+[
+"Does Greek's Pizzeria on Main Street deliver?",
+"Yes, carryout and delivery are available through its online ordering."
+]
+],
+"live": "2027-01-15"
+},
 "the-waterpark-carmel": {
 "h": "A surf machine, run by the parks department",
 "ben": [
@@ -3730,6 +4294,83 @@
 "for": [
 "Tuesday night, nobody cooked",
 "Soup weather"
+]
+},
+"the-cake-bake-shop-carmel-city-center": {
+"h": "Chandeliers, antiqued mirrors, and a very serious chocolate cake",
+"ben": [
+"Subtle is not on the menu. Gwendolyn Rogers built a dining room with chandeliers, antiqued mirrors and seasonal displays big enough that people plan around them, then put a bakery in it. The company has another one at Disney's BoardWalk, which tells you the level of commitment.",
+"Cakes rotate with the season, but Earl's Court Chocolate Cake never leaves. Start there.",
+"It's priced like an occasion, so treat it as one. Or do what I'd call the sensible hack: skip the table, hit the to-go counter, and eat a fancy slice at home in sweatpants."
+],
+"glance": [
+[
+"Always available",
+"Earl's Court Chocolate Cake"
+],
+[
+"Whole cakes",
+"48 hours notice"
+],
+[
+"Meals",
+"Breakfast through dinner, plus afternoon tea"
+],
+[
+"Where exactly",
+"Upper level, Suite 260"
+],
+[
+"Price",
+"$$$"
+]
+],
+"skip": [
+"You just want a croissant and a quick exit. Try [Le Petit Gateau](le-petit-gateau-bakery)."
+],
+"know": [
+[
+"Reservations",
+"Recommended all year and especially around the holidays."
+],
+[
+"Weekend breakfast",
+"Saturday and Sunday open at 8am, two hours before weekdays."
+]
+],
+"alt": [
+[
+"le-petit-gateau-bakery",
+"French-style pastry and custom cakes in the North End"
+],
+[
+"paris-baguette-carmel",
+"Cakes ready in the case, no notice needed"
+]
+],
+"pick": "Dessert as an event",
+"heads": {
+"glance": "The sweet facts"
+},
+"faq": [
+[
+"How far ahead do I order a cake from The Cake Bake Shop in Carmel?",
+"At least 48 hours for a whole cake."
+],
+[
+"Can you get a slice to go at The Cake Bake Shop?",
+"Yes, the bakery counter sells slices, cookies, bars and whole cakes to take home."
+],
+[
+"Does The Cake Bake Shop serve real meals?",
+"Yes. Breakfast, lunch, dinner and afternoon tea, with champagne, wine and cocktails."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Birthdays, showers, a mother who likes things done properly",
+"Afternoon tea",
+"Holiday decoration season"
 ]
 },
 "hoosier-heights-carmel": {
@@ -3938,6 +4579,54 @@
 "Vegetarians on the west side"
 ]
 },
+"pies-and-pints-clay-terrace": {
+"h": "West Virginia's contribution to Carmel pizza",
+"ben": [
+"Fayetteville, West Virginia is a small town better known for its giant bridge than its pizza. Pies & Pints started there in 2003 and slowly grew to a handful of cities. I like a restaurant with an odd hometown.",
+"Go for the signature pies with the strange-sounding toppings and whatever's new on tap, because the draft list keeps changing. The wings are char-grilled, too, and I'll take a little char over plain fried any day."
+],
+"st": [
+[
+"Breakfast pizza, kind of",
+"There's a brunch pie on Saturday and Sunday from 11am to 3pm. Cold leftover pizza was always breakfast. This is just honest about it."
+],
+[
+"Weekday happy hour",
+"3pm to 6pm, Monday to Friday, on select pints, house wine and appetizers."
+]
+],
+"alt": [
+[
+"bella-pizzeria-clay-terrace",
+"Same center, cheaper, sold by the slice"
+],
+[
+"crafters-pizza-and-drafthouse",
+"Sports bar with 24 drafts and half and half pies"
+],
+[
+"bazbeaux-pizza-carmel",
+"Long-time Indy specialty pizza downtown"
+]
+],
+"pick": "Rotating craft taps with odd, good pies",
+"faq": [
+[
+"When is happy hour at Pies & Pints in Carmel?",
+"Monday through Friday, 3pm to 6pm."
+],
+[
+"Where did Pies & Pints start?",
+"In Fayetteville, West Virginia, in 2003."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Shopping at Clay Terrace with someone who needs a beer",
+"Covered-patio weather",
+"Families where the adults want better toppings"
+]
+},
 "laser-flash": {
 "h": "Dark room, glowing vest, pizza after: the birthday formula still works",
 "ben": [
@@ -4129,6 +4818,58 @@
 "Office lunches"
 ]
 },
+"bella-pizzeria-clay-terrace": {
+"h": "Fold it. That's what the crust is for",
+"ben": [
+"A New York slice should bend in half and drip a little. That's the style here: thin crust, sold by the slice or as a whole pie, for not much money.",
+"Clay Terrace has sit-down pizza a couple of doors away, so Bella's job is different. It's the lunch you can finish before your parking guilt kicks in. One or two slices, back to the errands."
+],
+"glance": [
+[
+"Style",
+"New York, thin and foldable"
+],
+[
+"By the slice",
+"Yes"
+],
+[
+"Delivery zone",
+"Carmel and Westfield"
+],
+[
+"Rewards",
+"One point per dollar"
+],
+[
+"Closes",
+"8pm every night"
+]
+],
+"skip": [
+"Dinner after 8",
+"You came for craft beer. [Pies & Pints](pies-and-pints-clay-terrace) is the one for that."
+],
+"heads": {
+"glance": "Slice stats"
+},
+"faq": [
+[
+"Does Bella Pizzeria sell pizza by the slice?",
+"Yes, by the slice and as whole pies."
+],
+[
+"Does Bella Pizzeria deliver to Westfield?",
+"Yes, the Clay Terrace shop covers both Carmel and Westfield."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Solo lunch",
+"Kids, who get their own menu",
+"Westfield households that want delivery"
+]
+},
 "x-golf-carmel": {
 "h": "Do the math: one bay, six golfers, one hourly rate",
 "ben": [
@@ -4314,6 +5055,50 @@
 "Late curry on a Friday"
 ]
 },
+"manele-cafe": {
+"h": "Huli huli chicken, landlocked",
+"ben": [
+"The nearest ocean is a long way from Veterans Way. Manelé doesn't seem bothered. It's a counter-service cafe with an island streak: acai bowls topped with house-made granola, huli huli chicken over rice, even Hawaiian beer.",
+"It leans healthy without making a speech about it. French toast is on the same menu as the avocado toast, so bring whoever you like."
+],
+"st": [
+[
+"Breakfast never ends",
+"It's served all day, which here means until 3pm. An acai bowl at 2 is perfectly legal."
+],
+[
+"Parking is actually figured out",
+"The Veterans Way Garage is steps away, and the plaza has a 15-minute spot for pickups."
+]
+],
+"check": [
+"Order at the counter, then grab a patio seat",
+"Ask what Hawaiian drinks are in",
+"In and out? Look for the 15-minute space"
+],
+"alt": [
+[
+"garden-table-carmel",
+"Brunch and fresh juice by the Monon in Midtown"
+],
+[
+"eggshell-bistro",
+"A more bistro-style breakfast, also at City Center"
+]
+],
+"pick": "Island bowls and all-day breakfast",
+"faq": [
+[
+"What kind of food does Manelé Café serve?",
+"Island-inspired breakfast and lunch: acai bowls, rice bowls like huli huli chicken, salads, wraps, French toast and a full coffee bar."
+],
+[
+"Where do you park for Manelé Café?",
+"The Veterans Way Garage is steps from the door, and there's some parking on the plaza."
+]
+],
+"live": "2027-01-15"
+},
 "carmel-ice-skadium": {
 "h": "Yes, it's spelled Skadium. No, it's not the pretty outdoor one.",
 "ben": [
@@ -4488,6 +5273,79 @@
 "live": "2027-01-05",
 "for": [
 "Groups with one adventurous eater and one butter chicken loyalist",
+"East siders tired of driving downtown"
+]
+},
+"roots-burger-bar-carmel": {
+"h": "The Scotty's Brewhouse founder goes back to a flat-top",
+"ben": [
+"Hoosiers of a certain age have a Scotty's Brewhouse story. Scott Wise started that chain in 1996, and Roots is a later act. It began in Muncie, and Carmel got the second one.",
+"The focus is narrower this time: smashed burgers, pressed thin so the edges go crisp. Wise ties the style back to Indiana. I'd get a double, because thin patties are the one food where the math favors you."
+],
+"glance": [
+[
+"Founder",
+"Scott Wise"
+],
+[
+"First location",
+"Muncie"
+],
+[
+"Burger style",
+"Thin and smashed"
+],
+[
+"Regulars' perk",
+"Mug Club and rewards"
+],
+[
+"Find it in",
+"Brookshire Village Shoppes"
+]
+],
+"know": [
+[
+"Weekday lunch is a question mark",
+"Posted hours start at 3pm Monday through Friday, yet the menu mentions weekday lunch specials. Call (463) 273-2004 before driving over at noon."
+],
+[
+"Carryout",
+"Order through Roots To Go."
+]
+],
+"alt": [
+[
+"bru-burger-bar-carmel",
+"Specialty toppings, cocktails and a fireplace"
+],
+[
+"flight-burger",
+"Three small Wagyu burgers instead of one"
+],
+[
+"bubs-burgers-and-ice-cream",
+"The one-pound Big Ugly"
+]
+],
+"pick": "Thin smashed burgers on Gray Road",
+"heads": {
+"glance": "The family tree"
+},
+"faq": [
+[
+"Who owns Roots Burger Bar?",
+"It was started in Muncie by Scott Wise, who founded Scotty's Brewhouse in 1996. Carmel is the second Roots."
+],
+[
+"Does Roots Burger Bar do school fundraisers?",
+"Yes, it hosts dine to donate nights for local schools, teams and organizations."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Crispy-edge believers",
+"School groups and teams that want a dine to donate night",
 "East siders tired of driving downtown"
 ]
 },
@@ -4674,6 +5532,61 @@
 "for": [
 "People who like to sweat a little",
 "Vegetarians who love paneer"
+]
+},
+"crafters-pizza-and-drafthouse": {
+"h": "Half safe, half strange: how to order here",
+"ben": [
+"Crafters says it's a scratch kitchen that happens to serve pizza. I'd say it's a sports bar that took the food personally.",
+"The house trick is the half and half pie. Put something familiar on one side and something you'd never risk a full pizza on across the other. Worst case, you've learned something and you still have dinner."
+],
+"st": [
+[
+"Crust choices",
+"Hand-tossed, tavern style, cauliflower or gluten-free."
+],
+[
+"The appetizers have a following",
+"Double decker chips made in house, dry-rub wings, and pretzel breadsticks with beer cheese."
+],
+[
+"Bourbon, too",
+"24 drafts get top billing, many of them local, but the whiskey list is long."
+]
+],
+"check": [
+"Agree on the safe half first",
+"Ask which drafts are local",
+"Weekdays open at 3pm, so no Tuesday lunch"
+],
+"heads": {
+"st": "Beyond the pie"
+},
+"alt": [
+[
+"pies-and-pints-clay-terrace",
+"Smaller beer focus, covered patio, brunch pie"
+],
+[
+"mellow-mushroom-carmel",
+"Better bet for vegan pizza"
+]
+],
+"pick": "Half and half pies with 24 drafts",
+"faq": [
+[
+"Does Crafters have gluten-free pizza?",
+"Yes, gluten-free and cauliflower crusts are both available. With an allergy, ask how the kitchen handles cross-contact."
+],
+[
+"Is Crafters Pizza and Drafthouse open for lunch?",
+"Friday through Sunday, yes, from 11am. Monday to Thursday it opens at 3pm."
+]
+],
+"live": "2027-01-15",
+"for": [
+"Game day with kids along",
+"A gluten-free friend who's sick of watching"
 ]
 },
 "brookshire-golf-club": {
@@ -4875,6 +5788,57 @@
 "for": [
 "Dinner after an afternoon of galleries",
 "Early eaters, since 4pm is very un-Spanish of them"
+]
+},
+"flight-burger": {
+"h": "A burger sampler, for the indecisive",
+"ben": [
+"The brothers behind this place used to run a franchise on West Carmel Drive. In spring 2021 they dropped the franchise, kept the building, and made up their own place. I root for that kind of move.",
+"The idea is a flight, same as beer. Three smaller Wagyu burgers, three different builds, one order. You never have to sit there wishing you'd ordered what the next table got."
+],
+"know": [
+[
+"No hours or phone here",
+"I couldn't confirm either one, so look it up on a map app the day you go."
+],
+[
+"Specials",
+"They change through the week. Ask what today's is."
+],
+[
+"Parking",
+"Right out front in the retail center."
+]
+],
+"heads": {
+"fit": "Who orders the flight"
+},
+"alt": [
+[
+"bru-burger-bar-carmel",
+"One full-size specialty burger, plus a patio"
+],
+[
+"roots-burger-bar-carmel",
+"Smashed thin, on the east side"
+]
+],
+"pick": "Three small Wagyu burgers at once",
+"faq": [
+[
+"What is a burger flight?",
+"At Flight Burger it's three smaller burgers served together, so you can taste different toppings in one meal."
+],
+[
+"Is Flight Burger a chain?",
+"No, it's an independent restaurant owned by brothers. They rebranded from a franchise in spring 2021."
+]
+],
+"live": "2027-01-15",
+"for": [
+"People who read the menu three times",
+"Date night with plate-swapping",
+"A salmon or chicken eater who got dragged along"
 ]
 },
 "renaissance-indianapolis-north-hotel": {
@@ -5097,6 +6061,53 @@
 "Late lunches"
 ]
 },
+"motw-coffee-and-pastries-carmel": {
+"h": "An Instagram account that turned into a coffee shop",
+"ben": [
+"MOTW stands for Muslims of the World. It began as Sajjad and Fatimah Shah's storytelling project on Instagram, sharing people's lives, and grew into cafes around central Indiana. The goal they describe is getting people from different backgrounds into the same room. Coffee turns out to be good at that.",
+"Practically speaking, it's also one of the few coffee spots here where 8pm isn't closing time most nights. Roomy, quiet, and lots of chairs. Students have already figured this out."
+],
+"glance": [
+[
+"Founders",
+"Sajjad and Fatimah Shah"
+],
+[
+"Friday to Sunday",
+"Open until 10pm"
+],
+[
+"Weeknights",
+"Until 8:30pm"
+],
+[
+"Not a coffee person?",
+"Traditional chai and teas"
+]
+],
+"skip": [
+"Early weekend risers, since Saturday and Sunday start at 9am"
+],
+"heads": {
+"glance": "The story in five lines or less"
+},
+"faq": [
+[
+"What does MOTW stand for?",
+"Muslims of the World, the Instagram storytelling project the cafes grew out of."
+],
+[
+"What coffee shop is open late in Carmel?",
+"MOTW on Old Meridian Street is open until 10pm Friday, Saturday and Sunday, and 8:30pm Monday through Thursday."
+]
+],
+"live": "2027-01-16",
+"for": [
+"Laptop evenings",
+"Catching up with a friend without a bar tab",
+"Dessert after dinner"
+]
+},
 "hyatt-place-indianapolis-carmel": {
 "h": "Where I'd point somebody with a wedding at the Ritz Charles",
 "ben": [
@@ -5284,6 +6295,58 @@
 "A quick solo lunch at the noodle end of the menu"
 ]
 },
+"union-brewing-company": {
+"h": "Hand-pulled ale in two-barrel batches",
+"ben": [
+"Carmel's first craft brewery opened in 2012, and it picked the nerdiest possible specialty. Union is known for cask ale. The beer carbonates naturally and gets pulled by hand through an old-style beer engine, the way an English pub does it.",
+"Fair warning if you've never had one: cask beer is softer and less fizzy than what comes off a regular tap, and usually not ice cold. That's the style, not a mistake. Order a small one first if you're unsure.",
+"Everything else about the place is relaxed. Garage feel, dogs outside, music on a regular basis, and the Monon right there."
+],
+"st": [
+[
+"Small on purpose",
+"Two barrels is a tiny batch. When something runs out, it's really out."
+]
+],
+"check": [
+"Ask what's on cask today",
+"Check social pages for music nights",
+"Hours aren't confirmed here, so call (317) 564-4466"
+],
+"heads": {
+"alt": "Less cask, more kitchen"
+},
+"alt": [
+[
+"sun-king-carmel",
+"Big taproom with three food counters"
+],
+[
+"upland-carmel-tap-house",
+"Sours and a full pub menu"
+],
+[
+"danny-boy-beer-works",
+"House beer and house spirits out in WestClay"
+]
+],
+"pick": "Real cask ale, right off the Monon",
+"faq": [
+[
+"What was the first craft brewery in Carmel, Indiana?",
+"Union Brewing Company, which opened in 2012."
+],
+[
+"What is cask ale?",
+"Beer that carbonates naturally in the cask and is hand-pulled instead of pushed out with gas. It tends to be gentler and less fizzy."
+],
+[
+"Is Union Brewing dog friendly?",
+"Dogs are welcome in the outdoor seating area."
+]
+],
+"live": "2027-01-16"
+},
 "hilton-garden-inn-indianapolis-carmel": {
 "h": "Hot breakfast, a fire pit, and 15 minutes to the ball fields",
 "ben": [
@@ -5467,6 +6530,54 @@
 "for": [
 "Cold days",
 "Teenagers, who can apparently eat ramen twice daily"
+]
+},
+"rackz-bbq": {
+"h": "Loaded barbecue chips deserve more respect",
+"ben": [
+"Everyone talks brisket and ribs, and Ryan Gregg's place at Main and Hazel Dell smokes both. My eye went to the loaded barbecue chips. Nachos, but with smoked meat and a point of view.",
+"It's independent, owner-run, and portions run big. Two people could share a platter and still be fairly useless afterward."
+],
+"know": [
+[
+"Monday",
+"Closed."
+],
+[
+"Catering",
+"Give them a day's notice, minimum."
+],
+[
+"Sauces",
+"There are several. Get a couple on the side and run your own study."
+]
+],
+"alt": [
+[
+"city-barbeque-carmel",
+"Hickory-smoked chain with pans of sides, on Range Line"
+],
+[
+"big-hoffas-smokehouse-westfield",
+"Food truck turned 300-seater, up in Westfield"
+]
+],
+"pick": "Independent, with big portions",
+"faq": [
+[
+"Does Rackz BBQ have a vegetarian option?",
+"There's a jackfruit sandwich for people who skip meat. Ask about the sides if you're strict, since barbecue kitchens often season with meat."
+],
+[
+"Who owns Rackz BBQ in Carmel?",
+"Ryan Gregg owns and operates it."
+]
+],
+"live": "2027-01-16",
+"for": [
+"East side families",
+"An office lunch that isn't sandwiches",
+"The non-meat eater in the group, who gets a jackfruit sandwich"
 ]
 },
 "home2-suites-by-hilton-carmel-indianapolis": {
@@ -5689,6 +6800,62 @@
 "Sushi on a budget"
 ]
 },
+"the-goat-carmel": {
+"h": "Bub's Cafe's old building, now twice the size",
+"ben": [
+"If you've been in Carmel long enough, you knew this address as Bub's Cafe. Kevin and Megan Paul turned it into The GOAT, and in spring 2024 it came back from an expansion that roughly doubled the building.",
+"GOAT means Greatest of All Taverns. Bold claim. They back it with the right kind of food for it: smashburgers, thin tavern-style pizza, things to share. Nobody will hand you foam."
+],
+"st": [
+[
+"What the extra space bought",
+"Room for live music and events indoors, so winter isn't a dead season."
+],
+[
+"Trail stop",
+"It's along the Monon and a short walk from Midtown Plaza."
+]
+],
+"know": [
+[
+"Parking",
+"Street spots are limited. Use a Midtown garage and walk."
+],
+[
+"Hours",
+"Not confirmed, so ring (317) 843-4628."
+]
+],
+"heads": {
+"know": "The boring but useful part"
+},
+"alt": [
+[
+"brockway-pub",
+"The same owners' Irish pub on Old Meridian"
+],
+[
+"sun-king-carmel",
+"Brewery taproom with three food counters"
+],
+[
+"nippers-grill-and-tap",
+"Darts, pool and karaoke on 116th"
+]
+],
+"pick": "Live music and smashburgers by the trail",
+"faq": [
+[
+"What does The GOAT in Carmel stand for?",
+"Greatest of All Taverns."
+],
+[
+"What used to be where The GOAT is?",
+"Bub's Cafe. The building was expanded to about double its size and reopened in spring 2024."
+]
+],
+"live": "2027-01-16"
+},
 "homewood-suites-by-hilton-indianapolis-carmel": {
 "h": "They'll do your grocery shopping, which beats a mint on the pillow",
 "ben": [
@@ -5870,6 +7037,58 @@
 "for": [
 "Sake beginners",
 "A bite before something at Carter Green"
+]
+},
+"bru-burger-bar-carmel": {
+"h": "The burger place you can take a date to",
+"ben": [
+"Burgers usually come with a compromise: great food, sticky table. BRU is the grown-up version. Bar seating, an indoor fireplace, cocktails, a patio when it's warm.",
+"It started in Indianapolis and has spread to several cities, and the formula holds together: specialty burgers with more going on than lettuce and tomato, and vegan and gluten-free choices that are marked on the menu."
+],
+"glance": [
+[
+"Born in",
+"Indianapolis"
+],
+[
+"Drinks",
+"Beer, wine and cocktails"
+],
+[
+"Winter seat",
+"Near the fireplace"
+],
+[
+"Private parties",
+"Yes, there's space"
+]
+],
+"skip": [
+"A 12-year-old who wants the biggest burger in town. That's [Bub's](bubs-burgers-and-ice-cream)."
+],
+"check": [
+"Go early Friday and Saturday",
+"Two of you? Try the bar seats",
+"Mention allergies to your server"
+],
+"heads": {
+"skip": "Maybe not for"
+},
+"faq": [
+[
+"Does BRU Burger Bar have vegan burgers?",
+"Vegan and gluten-free options are on the menu and marked. Tell your server about any dietary needs."
+],
+[
+"Is there outdoor seating at BRU in Carmel?",
+"Yes, there's a patio for warm weather."
+]
+],
+"live": "2027-01-16",
+"for": [
+"A first date that shouldn't feel like a job interview",
+"One vegan, three carnivores",
+"Small parties"
 ]
 },
 "drury-plaza-hotel-indianapolis-carmel": {
@@ -6057,6 +7276,62 @@
 "Seafood people stuck in a landlocked state",
 "A birthday for twelve in the private room"
 ]
+},
+"wild-eggs-carmel": {
+"h": "Get in line from your couch",
+"ben": [
+"The best feature at Wild Eggs might be the waitlist. You join it online, finish getting dressed, and show up closer to your turn. Anyone who has stood in a brunch crowd with a hungry four-year-old will understand.",
+"The group comes from Louisville, and Carmel was its first restaurant in central Indiana, in 2022. Omelets use four eggs. Four! Skip lunch."
+],
+"st": [
+[
+"It's a brunch with a bar",
+"Mimosas and Bloody Marys, on a Tuesday if that's the kind of Tuesday it is."
+],
+[
+"Lunch people are fine",
+"Burgers and sandwiches share the menu with the pancakes."
+]
+],
+"know": [
+[
+"Cutoff",
+"2pm Monday to Friday, 3pm on weekends. There is no dinner."
+],
+[
+"Feeding an office",
+"The Carmel kitchen handles catering."
+]
+],
+"alt": [
+[
+"cafe-patachou-hazel-dell",
+"Indy's own, with famous cinnamon toast"
+],
+[
+"eggshell-bistro",
+"Smaller and more bistro, at City Center"
+],
+[
+"garden-table-carmel",
+"Juice and brunch, plus dinner, in Midtown"
+]
+],
+"pick": "Brunch drinks and a virtual line",
+"heads": {
+"alt": "Same meal, different room"
+},
+"faq": [
+[
+"Can you join the waitlist online at Wild Eggs Carmel?",
+"Yes, and it's the smart way to do Saturday or Sunday."
+],
+[
+"Is Wild Eggs a local restaurant?",
+"It's a Louisville-based group with restaurants in Kentucky, Indiana and Ohio. The Carmel one opened in 2022."
+]
+],
+"live": "2027-01-16"
 },
 "west-park-carmel": {
 "h": "Splash pad in July, sled hill in January, same parking lot",
@@ -6257,6 +7532,85 @@
 "Takeout for a picnic on the Monon"
 ]
 },
+"brockway-pub": {
+"h": "Still pouring Guinness after the rest of Carmel goes to bed",
+"ben": [
+"At 11:30 on a weeknight most of Carmel has turned the chairs over. Brockway is open until 1am, and 2am on Friday and Saturday.",
+"It opened in 2008, modeled on Dublin pubs, and the Guinness is the thing they're proudest of. A proper pour takes a couple of minutes. Let it settle. Tapping your watch makes it worse."
+],
+"st": [
+[
+"The house drinks are local",
+"Their beer, gin and vodka come from [Danny Boy Beer Works](danny-boy-beer-works), which shares ownership."
+],
+[
+"Real pub plates",
+"Corned beef and cabbage, shepherd's pie, and bangers with mash and Guinness gravy."
+],
+[
+"March 17",
+"Biggest day of the year here. Either commit fully or stay far away."
+]
+],
+"glance": [
+[
+"Opened",
+"2008"
+],
+[
+"Closes",
+"1am Sunday to Thursday, 2am Friday and Saturday"
+],
+[
+"Regular events",
+"Trivia and live music"
+],
+[
+"Kids menu",
+"Yes"
+]
+],
+"skip": [
+"Saturday or Sunday at 11am, because weekends open at noon"
+],
+"know": [
+[
+"Which night is trivia?",
+"The pub keeps an events page. Check it instead of guessing."
+]
+],
+"alt": [
+[
+"muldoons-on-main",
+"Since 1981, known for its tenderloin"
+],
+[
+"the-goat-carmel",
+"Same owners, Midtown, more of a tavern"
+]
+],
+"pick": "Guinness and Irish plates, late",
+"heads": {
+"glance": "Pub particulars",
+"skip": "Bad timing"
+},
+"faq": [
+[
+"What bars are open late in Carmel, Indiana?",
+"The Brockway Pub is open until 1am Sunday through Thursday and 2am Friday and Saturday. Ask when the kitchen closes if you're coming to eat."
+],
+[
+"Can you bring kids to Brockway Pub?",
+"There's a kids menu. I'd aim for earlier in the evening."
+]
+],
+"live": "2027-01-16",
+"for": [
+"Night owls",
+"Trivia teams with a history guy",
+"Anyone with opinions on Guinness"
+]
+},
 "flowing-well-park": {
 "h": "People drive here from all over to fill jugs with water",
 "ben": [
@@ -6443,6 +7797,59 @@
 "Lunch between galleries"
 ]
 },
+"danny-boy-beer-works": {
+"h": "Beer and gin from the same address",
+"ben": [
+"Plenty of breweries make beer. Danny Boy also runs a still. The spirits go into the bar's cocktails, so a beer drinker and a gin drinker can both drink something made in house.",
+"It gives the west side a proper destination, right in the Village of WestClay. If you've had the house beer at [Brockway Pub](brockway-pub), you've already had theirs. The two share owners."
+],
+"glance": [
+[
+"Brewed here",
+"All of the beer"
+],
+[
+"Distilled",
+"Gin and vodka among them"
+],
+[
+"Private events",
+"Space can be booked"
+],
+[
+"Neighborhood",
+"Village of WestClay"
+]
+],
+"check": [
+"Get a flight if you can't decide",
+"Ask which cocktails use house spirits",
+"See if there's live entertainment that night",
+"Hours aren't confirmed here, so check the website"
+],
+"alt": [
+[
+"sahms-ale-house-village-of-westclay",
+"WestClay hangout with brunch and happy hour"
+],
+[
+"union-brewing-company",
+"Cask ales by the Monon"
+]
+],
+"pick": "Brewery and distillery under one roof",
+"faq": [
+[
+"Does Danny Boy Beer Works make its own spirits?",
+"Yes, it's a distillery as well as a brewery, and the spirits go into the cocktails at the bar."
+],
+[
+"Where can you drink Danny Boy beer besides the brewery?",
+"Brockway Pub on Old Meridian Street pours its beer, gin and vodka."
+]
+],
+"live": "2027-01-16"
+},
 "founders-park-carmel": {
 "h": "Saturday soccer on one side, a fishing pond on the other",
 "ben": [
@@ -6618,6 +8025,65 @@
 "for": [
 "A Friday long lunch",
 "Tables split between grill and pasta"
+]
+},
+"ash-and-elm-cider-co-carmel": {
+"h": "Cider that's closer to wine than juice box",
+"ben": [
+"Cider has a reputation problem. Too many people had one sweet bottle in college and filed it under never again. Ash & Elm presses fresh Midwest apples, skips concentrate, and makes everything from dry to fruited. It's the place to reopen the case.",
+"Aaron and Andréa Homoya, a married couple, launched it in 2016. They say this is the largest cider selection on tap in Indiana. I can't count every tap in the state, but it's a long list.",
+"Order a flight and go driest to sweetest."
+],
+"st": [
+[
+"Gluten-free without the side-eye",
+"Cider has no grain in it, and the kitchen menu follows along with plenty of gluten-free and vegan choices."
+]
+],
+"know": [
+[
+"Mondays",
+"Dark."
+],
+[
+"Booking",
+"They take reservations, which taprooms often don't."
+],
+[
+"Getting there",
+"It's in the North End, north of the Arts & Design District."
+]
+],
+"alt": [
+[
+"peace-water-winery-carmel",
+"Wine tasting on West Main"
+],
+[
+"union-brewing-company",
+"Beer, hand-pulled, no grapes or apples involved"
+]
+],
+"pick": "Ciders from dry to fruity, lots gluten-free",
+"heads": {
+"know": "Plan around this",
+"fit": "Who I'd bring"
+},
+"faq": [
+[
+"Is hard cider gluten-free at Ash & Elm?",
+"The company says its ciders are naturally gluten-free. Many food items are too, but ask about the kitchen if you have celiac disease."
+],
+[
+"Can kids go to Ash & Elm in Carmel?",
+"Yes, the space is kid-friendly and has a large patio."
+]
+],
+"live": "2027-01-16",
+"for": [
+"Celiac friends who always get stuck with a seltzer",
+"Parents who want a patio",
+"Parties, since there are private rooms"
 ]
 },
 "river-heritage-park": {
@@ -6825,6 +8291,45 @@
 "Late dinner after a show"
 ]
 },
+"peace-water-winery-carmel": {
+"h": "Come for the Pinot, stay for a jigsaw puzzle",
+"ben": [
+"A wine room with puzzle night. I love that somebody pitched that in a meeting and nobody laughed.",
+"Peace Water has rooms in Fishers and on Mass Ave as well, but the Main Street one in Carmel lands in the middle of everything. Taste through the lineup, which includes the Sublime Pinot Noir, or pick a glass and sit. Then look at the calendar, because the events are half the personality: wine with ice cream, holiday sip and shop markets, release parties."
+],
+"skip": [
+"You need a full dinner"
+],
+"know": [
+[
+"Tickets",
+"Some events are drop-in and some are ticketed. Look online first."
+],
+[
+"Hours",
+"Mine aren't confirmed, and there's no phone on file, so the website is your friend."
+]
+],
+"heads": {
+"know": "Sort this out first"
+},
+"faq": [
+[
+"Does Peace Water Winery have events in Carmel?",
+"Yes, regularly. Past themes include wine and ice cream pairings, puzzle nights, holiday markets and new release parties."
+],
+[
+"What wine is Peace Water known for?",
+"Its Sublime Pinot Noir is one of the wines you can taste in the lineup."
+]
+],
+"live": "2027-01-16",
+"for": [
+"A girls' night with a built-in activity",
+"Gallery walkers on Main Street",
+"Wine beginners, who can ask about a guided tasting"
+]
+},
 "hazel-landing-park": {
 "h": "Launch a canoe, lose a disc, walk to Fishers",
 "ben": [
@@ -7017,6 +8522,61 @@
 "Parents with zero energy"
 ]
 },
+"barry-bagels-clay-terrace": {
+"h": "Boiled first, like a bagel should be",
+"ben": [
+"Here is the test for a bagel shop: do they boil before they bake? Skip that and you've got a roll with a hole. Barry Bagels boils, then bakes small batches through the day.",
+"The name is a real person. Barry Greenblatt started selling bagels in northwest Ohio in 1972, and the company is still family owned. Look for the door between Orvis and Old Navy."
+],
+"glance": [
+[
+"Opens",
+"6:30am, seven days"
+],
+[
+"Closes",
+"3pm"
+],
+[
+"Started",
+"1972, northwest Ohio"
+],
+[
+"Beyond breakfast",
+"Deli sandwiches"
+]
+],
+"check": [
+"Morning has the best selection",
+"Get an extra tub of flavored cream cheese",
+"Meeting trays: order online or by phone ahead of time"
+],
+"heads": {
+"alt": "More round breakfast"
+},
+"alt": [
+[
+"gables-bagels-zionsville",
+"New York style in Zionsville, with a house corned beef Reuben"
+],
+[
+"kolache-factory-116th-street",
+"Czech pastries, open at 6am most days"
+]
+],
+"pick": "Boiled bagels and a deli menu",
+"faq": [
+[
+"Are Barry Bagels boiled?",
+"Yes. They're boiled and then baked fresh in small batches during the day."
+],
+[
+"Where is Barry Bagels at Clay Terrace?",
+"Suite 120, between Orvis and Old Navy."
+]
+],
+"live": "2027-01-16"
+},
 "lawrence-w-inlow-park": {
 "h": "Sixteen acres with something for the kid who hates playgrounds",
 "ben": [
@@ -7200,6 +8760,49 @@
 "for": [
 "Coworkers on separate checks",
 "Vegans outnumbered by carnivores"
+]
+},
+"kolache-factory-116th-street": {
+"h": "Koh-LAH-chee. Now you can order",
+"ben": [
+"Czech immigrants brought the kolache to Texas, and Texans turned it into a breakfast you can drive with. Kolache Factory has been making them since 1982. Soft, slightly sweet dough, with fruit or cream cheese in some and sausage, egg and cheese in others.",
+"The math is good for a weekday: a savory one is a full breakfast in one hand, no fork, no wrapper full of crumbs in your lap. Mostly."
+],
+"skip": [
+"You want a plate and a refill"
+],
+"know": [
+[
+"Six in the morning",
+"That's opening time Monday through Saturday. Sunday sleeps in until 7am."
+],
+[
+"Done at 2pm",
+"Don't plan it for after school."
+],
+[
+"West side",
+"There's another on North Michigan Road."
+]
+],
+"heads": {
+"skip": "Hmm, maybe elsewhere"
+},
+"faq": [
+[
+"What is a kolache?",
+"A Czech pastry made with slightly sweet, soft dough and a filling. Here the fillings run from fruit and cream cheese to sausage, egg and cheese."
+],
+[
+"Where can I get breakfast at 6am in Carmel?",
+"Kolache Factory on East 116th Street opens at 6am Monday through Saturday."
+]
+],
+"live": "2027-01-16",
+"for": [
+"Commuters leaving before the sun does",
+"Office heroes carrying a mixed dozen",
+"A kid who'll only eat bread"
 ]
 },
 "meadowlark-park": {
@@ -7388,6 +8991,54 @@
 "People who remember Cancun"
 ]
 },
+"tous-les-jours-carmel": {
+"h": "French name, Korean bakery, very fluffy bread",
+"ben": [
+"The name means every day in French. The company is Korean. The result is a bakery where croissants share a shelf with milk bread, which is the softest loaf most Americans have never bought.",
+"You'll find it in Sophia Square on West Main. My order for a first-timer: one salt and butter roll, one thing you can't identify, one coffee. Cheap way to learn a new bakery."
+],
+"st": [
+[
+"Cake by the slice or whole",
+"Handy when it's somebody's birthday and you remembered at lunch."
+],
+[
+"Cloud bread",
+"Look for it. The name does most of the work."
+]
+],
+"check": [
+"Morning or midday for the fullest shelves",
+"Sophia Square garage for the car",
+"No confirmed hours on my end, so call (317) 669-2330"
+],
+"alt": [
+[
+"paris-baguette-carmel",
+"Open 6am to 9pm daily, on East 116th"
+],
+[
+"le-petit-gateau-bakery",
+"Scratch French pastry from a local shop"
+],
+[
+"bober-tea-and-mochi-dough-carmel",
+"Also in Sophia Square: boba and chewy donuts"
+]
+],
+"pick": "Milk bread and Korean-style pastry",
+"faq": [
+[
+"Is TOUS les JOURS French or Korean?",
+"It's a Korean brand that blends French and Asian baking. It came to the United States in 2004."
+],
+[
+"What should I try at TOUS les JOURS?",
+"Milk bread, cloud bread and the salt and butter rolls are good places to start."
+]
+],
+"live": "2027-01-16"
+},
 "central-dog-park": {
 "h": "Twelve acres off leash, but your dog needs a membership first",
 "ben": [
@@ -7574,6 +9225,53 @@
 "A table where someone wants queso and only queso"
 ]
 },
+"city-barbeque-carmel": {
+"h": "The pan of mac is the real reason",
+"ben": [
+"Feeding fifteen people is a logistics problem. City Barbeque is built for it. Sides and desserts come by the pan, meats are smoked over hickory, and curbside means you never have to unload a cranky car.",
+"It's an Ohio company with several restaurants around Indianapolis, so it won't win the local-underdog prize. Turkey breast and sausage are on there with the brisket and pulled pork, and every plate gets Texas toast. Two meats, two sides is how I'd start."
+],
+"know": [
+[
+"Thanksgiving and Christmas",
+"They smoke whole turkeys and hams, and those sell out. Call early in the season, or order in the store."
+],
+[
+"Hours",
+"Not confirmed here. (317) 660-8369 will sort you out."
+]
+],
+"alt": [
+[
+"rackz-bbq",
+"Owner-run, loaded fries, east side"
+],
+[
+"big-hoffas-smokehouse-westfield",
+"Bigger outing in Westfield with ice cream after"
+]
+],
+"pick": "Easy for crowds and holidays",
+"heads": {
+"know": "Mark the calendar"
+},
+"faq": [
+[
+"Does City Barbeque sell smoked turkeys for the holidays?",
+"Yes, whole smoked turkeys and hams, by phone or in the store. Reserve early because they sell out."
+],
+[
+"What wood does City Barbeque use?",
+"Hickory."
+]
+],
+"live": "2027-01-16",
+"for": [
+"Graduation parties",
+"The cousin in charge of the holiday bird who can't cook",
+"Someone who wants barbecue but not beef or pork"
+]
+},
 "cool-creek-park-and-nature-center": {
 "h": "Carmel address, Westfield side of the street, run by the county",
 "ben": [
@@ -7756,6 +9454,59 @@
 "West Carmel and Zionsville neighbors",
 "Mondays, when the sushi place next door is closed"
 ]
+},
+"sahms-ale-house-village-of-westclay": {
+"h": "WestClay's living room, with a tap list",
+"ben": [
+"Every neighborhood wants a place people can walk to without a plan. In the Village of WestClay, Sahm's is trying to be that, and the schedule backs it up: open seven days, brunch on weekends, midnight on Friday and Saturday.",
+"The Sahm family of restaurants has been around Indianapolis a long time, and the beer on tap is Big Lug, including Topanga Pale Ale and Honest Weight IPA.",
+"One odd little thing: they're known for coffee cake. At an ale house. Just order it."
+],
+"glance": [
+[
+"Happy hour",
+"Weekdays, 3pm to 5pm"
+],
+[
+"Brunch",
+"Saturday and Sunday, 10am to 3pm"
+],
+[
+"House pours",
+"Big Lug beers"
+],
+[
+"Sleeper hit",
+"Coffee cake"
+]
+],
+"check": [
+"Join the waitlist online before you leave",
+"Happy hour is only two hours",
+"Sign up for rewards if you live close"
+],
+"alt": [
+[
+"danny-boy-beer-works",
+"Makes its own beer and spirits, same village"
+],
+[
+"puccinis-pizza-pasta-west-clay",
+"Pizza and pasta nearby"
+]
+],
+"pick": "Neighborhood pub with weekend brunch",
+"faq": [
+[
+"Does Sahm's Ale House in WestClay have brunch?",
+"Yes, Saturday and Sunday from 10am to 3pm."
+],
+[
+"What beer does Sahm's serve?",
+"Big Lug beers are on tap, such as Topanga Pale Ale and Honest Weight IPA."
+]
+],
+"live": "2027-01-17"
 },
 "museum-of-miniature-houses": {
 "h": "There's a tiny copy of the museum inside the museum",
@@ -7975,6 +9726,61 @@
 "Planners"
 ]
 },
+"puccinis-pizza-pasta-west-clay": {
+"h": "Weeknight Italian, but watch the 2 to 4 gap",
+"ben": [
+"The single most useful thing I can tell you about Puccini's: on weekdays it closes from 2pm to 4pm. Show up at 2:30 with a hungry kid and you'll be staring at a locked door, rethinking your life.",
+"Outside that window it's the restaurant every subdivision needs. Specialty pizza or your own, pasta, salads, sandwiches. Saturday and Sunday run straight through from noon."
+],
+"glance": [
+[
+"Where",
+"131st and Towne Road"
+],
+[
+"Weekday lunch menu",
+"Monday to Friday"
+],
+[
+"Catering notice",
+"24 hours"
+],
+[
+"Other Carmel spot",
+"136th and Meridian"
+]
+],
+"heads": {
+"glance": "Useful numbers"
+},
+"alt": [
+[
+"rosellis-pizza",
+"Chicago deep dish at 106th and Michigan"
+],
+[
+"sahms-ale-house-village-of-westclay",
+"Pub menu and beer in the village center"
+]
+],
+"pick": "Pizza and pasta near WestClay",
+"faq": [
+[
+"Is Puccini's in West Clay open all afternoon?",
+"Not on weekdays. Monday through Friday it closes between 2pm and 4pm. Weekends have no break."
+],
+[
+"How many Puccini's are in Carmel?",
+"Two: West Clay at 131st and Towne, and another at 136th and Meridian."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Families split between pizza and pasta",
+"Weekday lunch, which has its own menu",
+"Team dinners after practice"
+]
+},
 "carmel-clay-history-museum": {
 "h": "Before the roundabouts, there were Quakers",
 "ben": [
@@ -8166,6 +9972,59 @@
 "for": [
 "Date night",
 "Anyone who's just back from Italy and won't stop talking about it"
+]
+},
+"fat-dans-deli-carmel": {
+"h": "The only Fat Dan's with a pizza oven",
+"ben": [
+"Indianapolis knows Fat Dan's for Chicago-style deli food and house-smoked meat. Carmel got all that plus something the SoBro and Mass Ave locations don't have: a wood-fired pizza menu.",
+"That leaves you with a good problem. A Chicago-inspired sandwich, a pile of wings, or a pizza you can build yourself. With three people you could cover it all. With one person, bring a cooler."
+],
+"st": [
+[
+"They'll smoke meat for you",
+"There's a smoking service for parties and tailgates. Better than finding out at 6am that your brisket stalled."
+]
+],
+"know": [
+[
+"Catering",
+"72 hours ahead, longer than most places ask."
+],
+[
+"Dessert",
+"[Stacco House](stacco-house-by-mammamia) is next door, with gelato."
+]
+],
+"alt": [
+[
+"joes-next-door",
+"Butcher shop sandwiches downtown, until late afternoon"
+],
+[
+"buffalouies-carmel",
+"If tonight is strictly about wings"
+]
+],
+"pick": "Smoked meats plus wood-fired pizza",
+"heads": {
+"st": "Worth stealing for a party"
+},
+"faq": [
+[
+"Does every Fat Dan's have pizza?",
+"No. The wood-fired pizza menu is only at the Carmel location."
+],
+[
+"What is Chicago-style deli food at Fat Dan's?",
+"The menu centers on house-smoked meats, wings and Chicago-inspired sandwiches, served in a casual deli and pub setting."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Chicago transplants",
+"Colts Sundays",
+"Families, which they say they welcome"
 ]
 },
 "cca-gallery": {
@@ -8385,6 +10244,41 @@
 "Sweet and savory on the same table"
 ]
 },
+"yats-carmel": {
+"h": "Whatever's on the board is dinner",
+"ben": [
+"Yats gives you about as many decisions as your grandmother did. A short list of Cajun and Creole dishes goes up each day, you order at the counter, you sit down. Tomorrow it's a different list.",
+"It started in Indianapolis, it's cheap, and it fills you up. In a town where a casual dinner can quietly turn into $80, that's worth knowing about."
+],
+"check": [
+"Look at the day's list online",
+"Ask if they'll do a half and half plate",
+"Ask about heat if you're spice-shy"
+],
+"skip": [
+"A craving for one exact dish, since it may not be up today"
+],
+"know": [
+[
+"Earlier than you think",
+"Doors close at 8pm Monday to Saturday and 7pm on Sunday."
+]
+],
+"heads": {
+"skip": "The catch"
+},
+"faq": [
+[
+"Does the menu at Yats change every day?",
+"Yes, a short rotating list is posted daily. Check online before you drive over."
+],
+[
+"Is Yats in Carmel expensive?",
+"No, it's known for being affordable and filling, and it's in the lowest price bracket I use."
+]
+],
+"live": "2027-01-17"
+},
 "art-on-main-gallery-and-gifts": {
 "h": "Measure the empty wall, then go talk to an artist",
 "ben": [
@@ -8563,6 +10457,79 @@
 "for": [
 "Early risers",
 "Weekend brunchers who plan"
+]
+},
+"joes-next-door": {
+"h": "What happens when a butcher makes lunch",
+"ben": [
+"A sandwich is mostly a meat decision. Joe's Next Door is the carryout counter of a butcher shop, so that decision has been handled by professionals. Same meat as the case, now between bread.",
+"The menu moves around. Past versions have included meatloaf with tomato jam, a pressed Cuban-style pork, and a chicken torta. I'd ask what's new before reading anything.",
+"Joe and Kathy Lazzara opened the shop in 2006, and it's become a Main Street fixture."
+],
+"glance": [
+[
+"Kind of place",
+"Carryout counter"
+],
+[
+"Sandwich window",
+"From 11am, until 5pm (4pm Sunday)"
+],
+[
+"Founded",
+"2006"
+],
+[
+"Next to it",
+"Full butcher and fish market"
+]
+],
+"skip": [
+"You want table service and a long sit"
+],
+"know": [
+[
+"Skip the noon line",
+"Order online and pick up."
+],
+[
+"Party trays",
+"24 to 48 hours ahead. Warm buffets are available, too."
+],
+[
+"While you're in there",
+"The shop sells seafood, sides, bread and wine, and keeps longer hours than the counter."
+]
+],
+"alt": [
+[
+"fat-dans-deli-carmel",
+"Sit-down deli with smoked meat and pizza"
+],
+[
+"barry-bagels-clay-terrace",
+"Deli sandwiches on bagels"
+]
+],
+"pick": "Carryout sandwiches from a real butcher",
+"heads": {
+"know": "Ordering like a regular"
+},
+"faq": [
+[
+"Is Joe's Next Door the same as Joe's Butcher Shop?",
+"It's the butcher shop's deli counter for sandwiches, salads and catering. The butcher shop keeps longer hours."
+],
+[
+"Does Joe's Butcher Shop cater?",
+"Yes, with sandwich trays, party trays and warm buffets. Allow 24 to 48 hours."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Desk lunches that need rescuing",
+"Picnic planners",
+"Anyone already buying steaks for the grill"
 ]
 },
 "soori-gallery": {
@@ -8758,6 +10725,49 @@
 "The indecisive group text"
 ]
 },
+"buffalouies-carmel": {
+"h": "Bloomington's wings, with a basketball star for a co-owner",
+"ben": [
+"IU grads, you can stop driving to Bloomington. Jay Lieser, a Buffalo native and IU graduate, started BuffaLouie's in 1987 and named it for his grandfather Louie.",
+"Carmel is the second restaurant ever. Nick Williams, who used to work for BuffaLouie's, opened it with Yogi Ferrell. Yes, that Yogi Ferrell. For a certain kind of Hoosier the menu could be plain toast and they'd still come."
+],
+"st": [
+[
+"Sauce to go",
+"They bottle the wing sauce. It's a better souvenir than another red sweatshirt."
+]
+],
+"alt": [
+[
+"muldoons-on-main",
+"Tenderloins and pub food, also on West Main"
+],
+[
+"fat-dans-deli-carmel",
+"Wings plus Chicago sandwiches"
+]
+],
+"pick": "IU nostalgia and Buffalo wings",
+"heads": {
+"fit": "Peak conditions"
+},
+"faq": [
+[
+"Who owns BuffaLouie's in Carmel?",
+"It was opened by Nick Williams, a former BuffaLouie's employee and IU graduate, with former Indiana basketball star Yogi Ferrell."
+],
+[
+"Is BuffaLouie's in Carmel the same as the one in Bloomington?",
+"It's the second location of the Bloomington wing restaurant that started in 1987."
+]
+],
+"live": "2027-01-17",
+"for": [
+"March",
+"Alumni with a long memory",
+"The friend who wants a burger while you get wings"
+]
+},
 "kuaba-gallery": {
 "h": "Local artists hung beside names from a lot farther away",
 "ben": [
@@ -8947,6 +10957,63 @@
 "Couples with a babysitter on the clock"
 ]
 },
+"mellow-mushroom-carmel": {
+"h": "Pizza night when somebody's vegan",
+"ben": [
+"Ordering pizza with a vegan usually ends with them eating a salad and being nice about it. Mellow Mushroom has dairy-free cheese and plant-based protein to swap in, so they get an actual pizza. Gluten-free diners are looked after, too.",
+"It's a chain that began in Atlanta, known for its dough and for hanging art all over the place. The Carmel one is at Merchants Square, off East 116th."
+],
+"check": [
+"Say vegan, not just vegetarian, when you order",
+"Ask which crusts are gluten-free",
+"Get a pretzel for the table",
+"Patio if it's nice out"
+],
+"glance": [
+[
+"Hometown",
+"Atlanta"
+],
+[
+"Can swap in",
+"Dairy-free cheese, plant protein"
+],
+[
+"Outside",
+"Patio"
+],
+[
+"Delivery",
+"Yes"
+]
+],
+"alt": [
+[
+"crafters-pizza-and-drafthouse",
+"Cauliflower crust and lots of beer"
+],
+[
+"greek-tonys-pizza-and-sub-shop",
+"Old-school family shop, also on 116th"
+],
+[
+"bazbeaux-pizza-carmel",
+"Unusual toppings on Main Street"
+]
+],
+"pick": "Easiest pizza for vegans",
+"faq": [
+[
+"Does Mellow Mushroom in Carmel have vegan pizza?",
+"Yes, you can substitute dairy-free cheese and plant-based protein."
+],
+[
+"Where is Mellow Mushroom in Carmel?",
+"In Merchants Square, off East 116th Street."
+]
+],
+"live": "2027-01-17"
+},
 "carmel-arts-council-childrens-art-gallery": {
 "h": "Six hours a week, and every artist has homework",
 "ben": [
@@ -9116,6 +11183,53 @@
 "for": [
 "Night owls",
 "A group that's half sushi, half steak"
+]
+},
+"ben-and-jerrys-carmel": {
+"h": "You know the pints. This is the scoop version",
+"ben": [
+"You can buy Ben & Jerry's at any gas station. So why drive to a shop? Waffle cones made on site, sundaes, shakes, and flavors in the case that you won't always find in the freezer aisle.",
+"The bigger reason is the non-dairy section. It's certified vegan, and it's a real choice of flavors instead of one lonely sorbet. The brand is from Vermont, but the shop itself is locally owned and operated."
+],
+"know": [
+[
+"Noon start",
+"Nothing before 12pm, any day."
+],
+[
+"Ordering",
+"Takeout orders can go in online. For catering, call (317) 825-4101."
+]
+],
+"alt": [
+[
+"graeters-ice-cream-carmel",
+"Cincinnati classic at City Center"
+],
+[
+"handels-homemade-ice-cream-carmel",
+"Made in the store on 146th"
+]
+],
+"pick": "Best known for vegan-friendly scoops",
+"heads": {
+"alt": "The rest of the ice cream debate"
+},
+"faq": [
+[
+"Does Ben & Jerry's in Carmel have vegan ice cream?",
+"Yes, certified vegan non-dairy flavors are in the dipping case."
+],
+[
+"Is the Carmel Ben & Jerry's a franchise?",
+"The shop is locally owned and operated, serving the Vermont brand's ice cream."
+]
+],
+"live": "2027-01-17",
+"for": [
+"A mixed vegan and dairy household",
+"Office parties, because they cater",
+"A milkshake, no spoon required"
 ]
 },
 "art-studio-of-carmel": {
@@ -9300,6 +11414,50 @@
 "Visitors you want to impress a little",
 "Grits skeptics who deserve one good try"
 ]
+},
+"paris-baguette-carmel": {
+"h": "Forgot the cake? Open until 9",
+"ben": [
+"It's 7pm. The party is tomorrow. You were in charge of the cake. Paris Baguette keeps cakes in the case, ready to buy, and it's open from 6am to 9pm every single day. Your secret is safe.",
+"On calmer days it's a bakery cafe from an international brand: pastries, breads, Lavazza coffee, and salads and sandwiches you can grab on the run. The company lists this as its only Indiana shop."
+],
+"st": [
+[
+"Fifteen hours a day",
+"Few bakeries cover both the dawn coffee and the after-dinner slice."
+]
+],
+"glance": [
+[
+"Coffee",
+"Lavazza"
+],
+[
+"Lunch",
+"Grab-and-go salads and sandwiches"
+],
+[
+"Indiana locations listed",
+"This one"
+]
+],
+"skip": [
+"You need a custom design. Ask [this North End cake studio](le-petit-gateau-bakery), with plenty of notice."
+],
+"heads": {
+"st": "The quiet advantage"
+},
+"faq": [
+[
+"Can I buy a birthday cake the same day at Paris Baguette?",
+"There are cakes in the case ready to buy. If you need a certain one, call (317) 324-1000 first."
+],
+[
+"Are there other Paris Baguette locations in Indiana?",
+"The Carmel shop is the only one the company lists."
+]
+],
+"live": "2027-01-17"
 },
 "conner-prairie": {
 "h": "Pioneer life takes one chapter in school and most of a day here",
@@ -9511,6 +11669,59 @@
 "Out-of-towners who need an Indiana lesson",
 "Early dinner people"
 ]
+},
+"big-hoffas-smokehouse-westfield": {
+"h": "From one food truck to 300 seats and a barn",
+"ben": [
+"Adam Hoffman was selling barbecue out of a truck in 2003, well before that was a business plan people put on slides. Three years later he had a restaurant in Westfield. In 2020 he moved into the current building: 300 seats, two patios, its own ice cream shop.",
+"That size is the selling point. If you've got a ball team, a reunion, or one of those families that arrives in four cars, you can stop calling around."
+],
+"st": [
+[
+"The 1855 barn",
+"It's restored, rents for events, and holds up to 80. Rehearsal dinner with smoked meat is a strong concept."
+],
+[
+"Ice cream on site",
+"Leave room. I know, it's barbecue. Try."
+]
+],
+"know": [
+[
+"Drive",
+"Westfield is a short trip north of Carmel."
+],
+[
+"Mondays off",
+"Tuesday is the first day back."
+],
+[
+"Carryout",
+"Online orders stop about half an hour before closing."
+]
+],
+"alt": [
+[
+"rackz-bbq",
+"Smaller, owner-run, at Main and Hazel Dell"
+],
+[
+"city-barbeque-carmel",
+"Quick pickup on Range Line Road"
+]
+],
+"pick": "Big groups, patios, ice cream after",
+"faq": [
+[
+"Can you rent the barn at Big Hoffa's?",
+"Yes. The restored 1855 barn holds up to 80 guests for things like rehearsal dinners and graduation parties."
+],
+[
+"How did Big Hoffa's get started?",
+"Owner Adam Hoffman began with a food truck in 2003 and moved into a permanent Westfield spot three years later."
+]
+],
+"live": "2027-01-17"
 },
 "topgolf-fishers": {
 "h": "The golf where being bad at golf doesn't ruin it",
@@ -9728,6 +11939,49 @@
 "Chicken salad loyalists"
 ]
 },
+"grand-junction-brewing-westfield": {
+"h": "Where the sideline parents regroup",
+"ben": [
+"Grand Park hosts a lot of youth tournaments, and tournaments have a lot of dead time. Grand Junction's taproom is close by, up in Westfield. You can see where this is going.",
+"It's a sports crowd in general. They do watch parties and open early for big games. On tap you'll find seasonals like Shamrock Irish Red and collaboration IPAs, so the board won't look the same twice."
+],
+"know": [
+[
+"Weekdays start late",
+"4pm Tuesday through Thursday, 2pm Friday. Saturday and Sunday open at noon."
+],
+[
+"Mondays",
+"Closed."
+],
+[
+"Early openings",
+"Follow the brewery's social pages to catch them."
+]
+],
+"skip": [
+"You want a big dinner menu. [Four Day Ray](four-day-ray-brewing-fishers) has a scratch kitchen."
+],
+"heads": {
+"know": "Kickoff times"
+},
+"faq": [
+[
+"Is there a brewery near Grand Park in Westfield?",
+"Yes, Grand Junction Brewing Co. on East 181st Street is close to the sports complex."
+],
+[
+"Does Grand Junction Brewing show games?",
+"It hosts watch parties and sometimes opens early for big games and tournaments. Check its social pages for dates."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Soccer parents between games",
+"IPA people",
+"A watch party you don't have to clean up after"
+]
+},
 "ruoff-music-center": {
 "h": "Still Klipsch to half the people you'll ask for directions",
 "ben": [
@@ -9930,6 +12184,65 @@
 "Gluten-free brunchers"
 ]
 },
+"four-day-ray-brewing-fishers": {
+"h": "Tuesday's beer does some good",
+"ben": [
+"Breweries love saying they're about community. Four Day Ray put it on the calendar: every Tuesday evening is Tapped for a Cause, which supports local organizations. So there's your excuse to go out on a Tuesday.",
+"The food is a bigger deal than at most breweries. It's a gastropub with a scratch kitchen, and the menu borrows from around the world. They've been brewing in downtown Fishers since 2016, in the middle of the Nickel Plate District."
+],
+"glance": [
+[
+"Brewing since",
+"2016"
+],
+[
+"District",
+"Nickel Plate, downtown Fishers"
+],
+[
+"Kitchen",
+"Scratch, globally inspired"
+],
+[
+"Good cause night",
+"Tuesday"
+],
+[
+"Reservations",
+"Accepted"
+]
+],
+"check": [
+"Book online for a weekend dinner",
+"Ask who Tuesday's event supports",
+"Need a private room? They have event space"
+],
+"alt": [
+[
+"grand-junction-brewing-westfield",
+"Sports-minded taproom by Grand Park"
+],
+[
+"upland-carmel-tap-house",
+"Stay in Carmel, with sours and a tenderloin"
+]
+],
+"pick": "The brewery with a serious kitchen",
+"heads": {
+"check": "Three quick ones"
+},
+"faq": [
+[
+"What is Tapped for a Cause at Four Day Ray?",
+"A program held every Tuesday evening that supports local organizations."
+],
+[
+"Can you make a reservation at Four Day Ray Brewing?",
+"Yes, reservations are accepted, and weekends are when I'd want one."
+]
+],
+"live": "2027-01-17"
+},
 "grand-park-sports-campus": {
 "h": "Get the field number before you get in the car",
 "ben": [
@@ -10127,6 +12440,58 @@
 "Loyal Le Peep customers, confused but reassured"
 ]
 },
+"stacco-house-by-mammamia": {
+"h": "It was a gelato stand. Then came the lasagna",
+"ben": [
+"Some restaurants add dessert. Stacco House added dinner. Lucio Romani and Stefano Gangitano had a little gelato stand in 2016, a proper shop on West Main the next summer, and by 2020 they'd remodeled, renamed it and started serving lasagna Bolognese.",
+"So don't treat the sweets as an afterthought. Cannoli, tiramisu, butter cookies, handmade gelato. The Roman-style pizza is good cover for why you're really there."
+],
+"st": [
+[
+"Part grocery",
+"Specialty Italian items and carryout wine. Dinner at home, half done."
+],
+[
+"Whole pies",
+"Order about 24 hours ahead and let people assume you baked."
+]
+],
+"check": [
+"Not on Monday, they're closed",
+"Ask which gelato is newest",
+"Takeout and curbside are both options"
+],
+"alt": [
+[
+"puccinis-pizza-pasta-west-clay",
+"Broader family pizza and pasta menu"
+],
+[
+"graeters-ice-cream-carmel",
+"American-style scoops at City Center"
+]
+],
+"pick": "Italian sweets with dinner attached",
+"heads": {
+"st": "Take some of it home"
+},
+"faq": [
+[
+"Is Stacco House the same as Mammamia Gelato?",
+"Yes. Mammamia Gelato remodeled and rebranded as Stacco House by Mammamia in 2020, adding Italian food, groceries and wine."
+],
+[
+"Does Stacco House serve meals or just dessert?",
+"Both. There's lasagna Bolognese, Roman-style pizza and a meatball sandwich along with the gelato and pastry."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Dessert after [Fat Dan's](fat-dans-deli-carmel), which is next door",
+"Hosting without cooking",
+"Anyone who believes gelato counts as a course"
+]
+},
 "grand-junction-plaza": {
 "h": "Westfield built a downtown park where you're supposed to get in the creek",
 "ben": [
@@ -10311,6 +12676,57 @@
 "for": [
 "Breakfast before the office",
 "Vegans who miss going out for brunch"
+]
+},
+"le-petit-gateau-bakery": {
+"h": "When the croissants are gone, they're gone",
+"ben": [
+"No restocking at 2pm. Le Petit Gateau bakes from scratch, puts it out, and when a tray empties, that's the day. I find this stressful and also correct.",
+"The first shop opened in late November 2023 in the North End. There's French pastry, breads from baguettes to sourdough, bagels, and a custom cake studio on top of it."
+],
+"know": [
+[
+"Use the back",
+"Parking and the accessible entrance are both behind the building."
+],
+[
+"Custom cakes",
+"Ask about lead time early. Well before the event, not the week of."
+],
+[
+"Hours",
+"Not confirmed here, and I have no phone number, so check the website."
+]
+],
+"heads": {
+"fit": "Rewards these people"
+},
+"alt": [
+[
+"tous-les-jours-carmel",
+"Korean take on French baking, on Main Street"
+],
+[
+"the-cake-bake-shop-carmel-city-center",
+"Showpiece cakes in a showpiece room"
+]
+],
+"pick": "Scratch pastry, first come first served",
+"faq": [
+[
+"Does Le Petit Gateau sell out?",
+"Yes, pastries aren't restocked once they're gone, so go early."
+],
+[
+"Does Le Petit Gateau make custom cakes?",
+"Yes, it's a custom cake studio as well as a bakery. Order well ahead."
+]
+],
+"live": "2027-01-17",
+"for": [
+"Early risers",
+"Sourdough and sandwich people",
+"Planners with a cake to order"
 ]
 },
 "traders-point-creamery": {
@@ -10524,6 +12940,51 @@
 "A 10pm dinner"
 ]
 },
+"pana-donuts-carmel": {
+"h": "A donut shop with sofas",
+"ben": [
+"Donut shops are usually designed to get rid of you. Counter, bag, goodbye. PANA has sofas.",
+"It makes sense once you see the menu. Yeast and cake donuts and fritters, yes, but also boba, milk tea, smoothies with real fruit, breakfast sandwiches and lunch sandwiches. One kid gets sprinkles, one gets popping pearls, and you get a coffee and eleven quiet minutes.",
+"PANA is local. It began on the south side of Indianapolis in 2019."
+],
+"know": [
+[
+"Spot it",
+"East 116th near Merchants Square, next to Einstein Bros."
+],
+[
+"Timing",
+"I don't have confirmed hours. Look them up before an afternoon run."
+]
+],
+"alt": [
+[
+"bober-tea-and-mochi-dough-carmel",
+"Chewy mochi donuts instead of the classic kind"
+],
+[
+"kolache-factory-116th-street",
+"Filled pastries, savory ones included"
+]
+],
+"pick": "Classic donuts, boba and a couch",
+"faq": [
+[
+"Does PANA Donuts have boba?",
+"Yes, milk teas and boba are made to order, with popping pearls and jellies available."
+],
+[
+"Is PANA Donuts a local business?",
+"Yes, it's a locally owned group that started on the south side of Indianapolis in 2019."
+]
+],
+"live": "2027-01-18",
+"for": [
+"After-school bribery",
+"Morning meetings that need a dozen",
+"Teenagers who live on boba"
+]
+},
 "carmel-city-center-shops": {
 "h": "How to shop City Center without circling for a parking spot",
 "ben": [
@@ -10715,6 +13176,57 @@
 "Leaving work early on purpose",
 "Beer drinkers dining with non-beer drinkers"
 ]
+},
+"bober-tea-and-mochi-dough-carmel": {
+"h": "Chewy on purpose",
+"ben": [
+"First bite of a mochi donut, people stop and look at it. Rice flour does that. It's stretchy and bouncy where a regular donut is cakey, and you'll know within ten seconds which side you're on.",
+"This was the brand's first shop in Indiana. It closed for a bit, and new local owners reopened it in July 2024 with a fresher room and a few extras, including Korean-style egg drop sandwiches and Vietnamese coffee."
+],
+"glance": [
+[
+"Donut base",
+"Rice flour"
+],
+[
+"New flavors",
+"Every week"
+],
+[
+"Sold",
+"In sets, not singles"
+],
+[
+"Savory option",
+"Egg drop sandwich"
+],
+[
+"Under current owners since",
+"July 2024"
+]
+],
+"check": [
+"Peek at this week's flavors on social",
+"Bring a friend, since it's a set",
+"Ask about toppings if you're new to bubble tea"
+],
+"skip": [
+"You only want one plain glazed. Try [PANA](pana-donuts-carmel)."
+],
+"heads": {
+"glance": "The chew report"
+},
+"faq": [
+[
+"What is a mochi donut?",
+"A donut made with rice flour, which gives it a chewy, stretchy texture."
+],
+[
+"Did Bober Tea in Carmel close?",
+"Only briefly. It reopened in July 2024 under new local owners."
+]
+],
+"live": "2027-01-18"
 },
 "indiana-design-center": {
 "h": "No, you don't need a decorator to get in",
@@ -10909,6 +13421,52 @@
 "West Carmel couples who can skip downtown"
 ]
 },
+"nippers-grill-and-tap": {
+"h": "A bar bar, smoke and all",
+"ben": [
+"You should know this first: people can smoke inside. For some of you that ends the conversation. For others it's the reason you're reading.",
+"Nippers is an old-style neighborhood bar on East 116th, for adults. Pool leagues, dart leagues, poker, karaoke on the weekend. In a city full of polished patios, it isn't trying to be one of them, and the weekly calendar stays full. Burgers, quesadillas and sandwiches keep everybody upright."
+],
+"skip": [
+"Kids are with you",
+"Smoke bothers you, though the patio helps in good weather"
+],
+"check": [
+"Afternoon opening, so not a lunch spot",
+"Ask about joining a league",
+"Warn your friends before signing them up to sing"
+],
+"alt": [
+[
+"the-goat-carmel",
+"Tavern food and live bands in Midtown"
+],
+[
+"brockway-pub",
+"Trivia, music and late hours"
+]
+],
+"pick": "Darts, pool, karaoke, no frills",
+"heads": {
+"fit": "Your people"
+},
+"faq": [
+[
+"Can you smoke at Nippers in Carmel?",
+"Yes, smoking is permitted indoors."
+],
+[
+"Where can I do karaoke in Carmel, Indiana?",
+"Nippers Grill & Tap on East 116th Street has karaoke on weekend nights."
+]
+],
+"live": "2027-01-18",
+"for": [
+"League players",
+"Karaoke people who know their song and their key",
+"Cheap burger and a beer"
+]
+},
 "silver-in-the-city-carmel": {
 "h": "It's 7:15, the party's at 7:30, and you have no gift",
 "ben": [
@@ -11092,6 +13650,69 @@
 "Double dates",
 "Anniversaries with a small drive built in"
 ]
+},
+"rads-restaurant": {
+"h": "Named for a WWII vet who loved breakfast",
+"ben": [
+"Rad Bailey was chef Josh Hall's wife's grandfather, a World War II veteran, and a breakfast man. Hall put his name on the building. I can't think of a better tribute than biscuits and gravy.",
+"It's small, about 40 seats inside plus a patio, and the menu is short. That's a good sign to me. The challah French toast is what comes up most in recommendations, and breakfast runs until they close at 2pm."
+],
+"st": [
+[
+"Both kinds of breakfast person",
+"Omelets and gravy for one, acai bowls and avocado toast for the other. Breakfast tacos for the swing voters."
+]
+],
+"glance": [
+[
+"Chef",
+"Josh Hall"
+],
+[
+"Seats inside",
+"About 40"
+],
+[
+"Breakfast",
+"All day, to 2pm"
+],
+[
+"Near",
+"126th and Gray Road"
+]
+],
+"know": [
+[
+"Weekends",
+"Forty chairs fill fast. Be early."
+],
+[
+"Kids and cars",
+"Kid friendly, and parking is easy."
+]
+],
+"alt": [
+[
+"cafe-patachou-hazel-dell",
+"A bigger name, known for cinnamon toast"
+],
+[
+"just-love-coffee-cafe-carmel",
+"Waffle-iron everything on Old Meridian"
+]
+],
+"pick": "Small, personal, great French toast talk",
+"faq": [
+[
+"Why is it called Rad's?",
+"It's named for Rad Bailey, the chef's wife's grandfather, a World War II veteran who loved breakfast."
+],
+[
+"Does Rad's serve breakfast all day?",
+"Yes, until closing at 2pm, along with lunch sandwiches and salads."
+]
+],
+"live": "2027-01-18"
 },
 "indiana-artisan-gifts-and-gallery": {
 "h": "Somebody judged this candy before it got on the shelf",
@@ -11283,6 +13904,56 @@
 "Westfield lunch breaks"
 ]
 },
+"king-dough-carmel": {
+"h": "Neapolitan pizza waits for no one",
+"ben": [
+"Neapolitan-style pies cook fast and hot, with a soft middle and blistered edge. They're also at their best for about ten minutes. So this is one pizza I'd rather eat at the restaurant than out of a box on the couch.",
+"King Dough's flagship is on North Highland Avenue, near downtown Indianapolis, and Old Meridian is number two. You may have seen the name at the [Sun King taproom](sun-king-carmel), where they run the pizza counter. Here it's a whole restaurant."
+],
+"know": [
+[
+"Weekday dinner only",
+"5pm Tuesday to Thursday, 4pm Friday. Lunch is a Saturday and Sunday thing."
+],
+[
+"No Mondays",
+"Closed."
+],
+[
+"Gluten-free",
+"Choices are marked on the menu. Ask about the crust itself."
+]
+],
+"heads": {
+"know": "When to go"
+},
+"alt": [
+[
+"rosellis-pizza",
+"The opposite: Chicago deep dish"
+],
+[
+"bazbeaux-pizza-carmel",
+"Thin or thick, unusual toppings, open for lunch"
+],
+[
+"fat-dans-deli-carmel",
+"Wood-fired, with wings on the side"
+]
+],
+"pick": "Neapolitan-style, best eaten there",
+"faq": [
+[
+"What kind of pizza is King Dough?",
+"Neapolitan-style, which usually means a thin, soft center and a puffy, charred rim."
+],
+[
+"Is King Dough in Carmel the same one that's in Sun King?",
+"Same company, two setups. The restaurant is on Old Meridian Street, and King Dough is also a food partner inside the Sun King taproom in Midtown."
+]
+],
+"live": "2027-01-18"
+},
 "the-olive-mill-carmel": {
 "h": "The fastest way to make a boring salad somebody else's problem",
 "ben": [
@@ -11471,6 +14142,51 @@
 "for": [
 "Sunday dinner without dishes",
 "Westfield's east side"
+]
+},
+"gables-bagels-zionsville": {
+"h": "Worth crossing a town line for a bagel",
+"ben": [
+"The dog gets one too. Gables sells a bagel treat for dogs, and I'm mentioning it ahead of the human food because I know my readers.",
+"For the rest of us: boiled New York style bagels from a shop that got its start in Bloomington. The Reuben, with house corned beef on rye, is the lunch I'd circle. And it's on Zionsville's brick Main Street, which makes a nice Saturday out of what could've been an errand."
+],
+"st": [
+[
+"The frozen dozen",
+"Take them home, bake as needed, and look like someone who has it together."
+]
+],
+"check": [
+"Order online on a weekend morning",
+"Closed by 2pm daily",
+"Walk Main Street after",
+"Dog treat"
+],
+"heads": {
+"st": "Future you says thanks"
+},
+"alt": [
+[
+"barry-bagels-clay-terrace",
+"Boiled bagels without leaving Carmel, open at 6:30am"
+]
+],
+"pick": "Bagels plus a Main Street stroll",
+"faq": [
+[
+"Does Gables Bagels sell frozen bagels?",
+"Yes, a frozen dozen with instructions for baking at home."
+],
+[
+"Where did Gables Bagels start?",
+"In Bloomington, where it has two shops. The Zionsville location is at 270 S Main Street."
+]
+],
+"live": "2027-01-18",
+"for": [
+"IU alumni who remember the Bloomington shops",
+"Reuben people",
+"West siders, for whom it's a short drive"
 ]
 },
 "joes-butcher-shop-and-fish-market": {
@@ -11686,6 +14402,49 @@
 "Mother's Day, every other day of the year included"
 ]
 },
+"zing-cafe-village-of-westclay": {
+"h": "The cafe where the regulars have a standing meeting",
+"ben": [
+"On weekday mornings, neighborhood groups take over a few tables at Zing. You can't franchise that. It takes the same people showing up over and over.",
+"It's small and locally owned, and it was started to give the Village of WestClay somewhere to gather. Coffee, smoothies, scones, hot breakfast sandwiches, then wraps and salads at lunch. Milkshakes too, in case the morning goes badly."
+],
+"know": [
+[
+"Afternoons",
+"I have no confirmed hours or phone number. Check Zing's social pages before a late visit."
+]
+],
+"alt": [
+[
+"just-love-coffee-cafe-carmel",
+"Bigger food menu, open to 4pm"
+],
+[
+"java-house-midtown-carmel",
+"Cold brew specialists in Midtown"
+]
+],
+"pick": "Small, social, very WestClay",
+"heads": {
+"know": "One caution"
+},
+"faq": [
+[
+"Is there a coffee shop in the Village of WestClay?",
+"Yes, Zing! Cafe is on Meeting House Road in the village's commercial center."
+],
+[
+"Does Zing! Cafe serve lunch?",
+"It does: sandwiches, salads and wraps, plus hot breakfast sandwiches in the morning."
+]
+],
+"live": "2027-01-18",
+"for": [
+"New neighbors who want to meet the old ones",
+"Laptop mornings on the free Wi-Fi",
+"An outdoor table and nothing to do"
+]
+},
 "bash-boutique-carmel": {
 "h": "A whole outfit, purse included, without a department store",
 "ben": [
@@ -11886,6 +14645,72 @@
 "South Carmel, since 96th Street is right there"
 ]
 },
+"greek-tonys-pizza-and-sub-shop": {
+"h": "Same corner since June 1984",
+"ben": [
+"Ronald Reagan was in his first term when Hugh and Sally Harris opened Greek Tony's at 116th and Range Line. It hasn't moved, and it's still in the family. Think about how much of that intersection has changed since.",
+"Nobody has modernized the charm out of it. Pizza, hot subs, gyros, salads, breadsticks. Regulars treat the breadsticks as mandatory, and I'd take their word.",
+"Not in a pizza mood? Steak sub."
+],
+"glance": [
+[
+"Opened",
+"June 1984"
+],
+[
+"Founders",
+"Hugh and Sally Harris"
+],
+[
+"Regulars say",
+"Get the breadsticks"
+],
+[
+"Plan B",
+"The steak sub"
+],
+[
+"Shopping center",
+"Woodland Shoppes"
+]
+],
+"check": [
+"Call ahead at dinner, waits can get long",
+"Ask when they close, since I don't have hours",
+"Outdoor tables are seasonal and few"
+],
+"alt": [
+[
+"greeks-pizzeria-carmel-main-street",
+"Unrelated, despite the name. Hand-tossed on East Main"
+],
+[
+"mellow-mushroom-carmel",
+"Artsy chain with vegan swaps"
+]
+],
+"pick": "Family-owned throwback on 116th",
+"heads": {
+"glance": "Four decades, short version",
+"fit": "You'll get it if"
+},
+"faq": [
+[
+"How old is Greek Tony's in Carmel?",
+"It opened in June 1984 and has been in the Woodland Shoppes ever since."
+],
+[
+"Is Greek Tony's still family owned?",
+"Yes."
+]
+],
+"live": "2027-01-18",
+"for": [
+"Anyone who grew up in Carmel",
+"Friday carryout",
+"First-job nostalgia, since generations of locals have worked there"
+]
+},
 "ctyzn-records": {
 "h": "A father and son gave Carmel its first record store",
 "ben": [
@@ -12083,6 +14908,69 @@
 "Groups who share",
 "Kimchi people"
 ]
+},
+"rosellis-pizza": {
+"h": "Deep dish from a homesick Chicagoan",
+"ben": [
+"A Chicago native lands near Indianapolis, misses the pizza from back home, and in 1995 opens a pizzeria to fix it. That's the most Chicago thing I've ever heard.",
+"You've got deep dish and double crust, plus thin if you're in a hurry. And that's the trade: a deep pie takes its time in the oven. Order ahead, or start with the fried ravioli and settle in."
+],
+"st": [
+[
+"The Roselli's Monster",
+"One of the specialty combinations. I'd show up hungry for something with that name."
+],
+[
+"Can't choose?",
+"Specialty pizzas can be split half and half."
+],
+[
+"Beyond pizza",
+"Baked lasagna, calzones and mostaccioli, which is how you know a Chicagoan wrote the menu."
+]
+],
+"know": [
+[
+"Where it is",
+"106th and Michigan, near the Zionsville line and easy from I-465."
+],
+[
+"Hours",
+"Call (317) 228-9090, mine aren't confirmed."
+]
+],
+"skip": [
+"Lunch has to be done in twenty minutes"
+],
+"alt": [
+[
+"king-dough-carmel",
+"Soft, quick Neapolitan-style instead"
+],
+[
+"greek-tonys-pizza-and-sub-shop",
+"Family shop with subs and gyros at 116th and Range Line"
+],
+[
+"puccinis-pizza-pasta-west-clay",
+"Pizza and pasta, closer to WestClay"
+]
+],
+"pick": "Chicago deep dish on the west side",
+"heads": {
+"know": "Logistics"
+},
+"faq": [
+[
+"Where can I get Chicago deep dish near Carmel?",
+"Roselli's at 106th and Michigan makes deep-dish and double-crust pizzas, along with thin crust."
+],
+[
+"Does Roselli's deliver to Zionsville?",
+"The restaurant serves the Carmel and Zionsville area with delivery and carryout. Confirm your address when you order."
+]
+],
+"live": "2027-01-18"
 },
 "macarthur-books": {
 "h": "Not on the shelf? They'll order it. They do that daily.",
